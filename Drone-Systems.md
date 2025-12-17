@@ -1,0 +1,32 @@
+# Drone Systems
+
+Kategori ini mencakup UAV, loitering munitions, dan sistem drone otonom yang digunakan dalam operasi militer Israel.
+
+---
+
+## Heron TP
+UAV kelas MALE (Medium Altitude Long Endurance) yang digunakan untuk pengawasan jarak jauh dan misi intelijen.
+
+## Orbiter 4
+Drone taktis dengan kemampuan lepas landas cepat dan durasi terbang panjang.
+
+## Harop
+Loitering munition yang dapat mencari target secara mandiri sebelum melakukan serangan.
+
+## SkyStriker
+Loitering munition ringan yang dirancang untuk misi presisi.
+
+## Rotem
+Drone quadcopter bersenjata yang digunakan untuk operasi urban.
+
+## FireFly
+Drone kecil untuk operasi infanteri, dirancang untuk mobilitas tinggi dan pengintaian.
+
+## MAGNI
+Drone mini untuk operasi taktis dengan kemampuan swarm.
+
+## Viper
+Drone kecil untuk pengintaian jarak dekat.
+
+## Eiten
+Sistem drone baru yang dikembangkan untuk operasi pengawasan dan dukungan tempur.
