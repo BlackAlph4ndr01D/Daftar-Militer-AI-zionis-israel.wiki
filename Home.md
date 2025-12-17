@@ -4,7 +4,7 @@ Wiki ini berisi penjelasan ringkas untuk setiap kategori dan sistem AI militer I
 
 ## Kategori
 - [[Air Defense Systems]]
-- [[Drone Systems]]# ## ### `_**![alt](url)**_`
+- [[Drone Systems]] 
 - [[Ground Robots]]
 - [[Surveillance AI]]
 - [[Targeting AI]]
