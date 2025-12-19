@@ -1,30 +1,30 @@
  Kategori ini mencakup sistem pertahanan udara berbasis AI dan sensor cerdas. Halaman ini berisi ringkasan singkat; penjelasan lengkap tersedia di halaman masing-masing sistem.
  
 ---
-  [[Arrow 3 ]]  [[Arrow 4 ]]
+ - [[Arrow 3 ]]  [[Arrow 4 ]]
 
-  [[Barak-8 ]]   [[Barak MX ]]
+ - [[Barak-8 ]]   [[Barak MX ]]
  
- [[PAC-3 ]]
+ - [[PAC-3 ]]
 
-  [[SM-3 ]]
+- [[SM-3 ]]
 
-  [[THAAD ]]
+- [[THAAD ]]
    
-  [[ Stunner ]]
+-  [[ Stunner ]]
  
-  [[Iron Dome AI ]]  [[ Iron Beam ]]
+-  [[Iron Dome AI ]]  [[ Iron Beam ]]
  
-  [[Iron Beam Lite ]] [[ Iron Beam Naval ]]
+-  [[Iron Beam Lite ]] [[ Iron Beam Naval ]]
  
- [[ C-Dome ]]  [[ C-Dome Advanced ]]
+- [[ C-Dome ]]  [[ C-Dome Advanced ]]
 
-  [[ Spyder ]] [[ Spyder All-Weather ]]
+-  [[ Spyder ]] [[ Spyder All-Weather ]]
   
-  [[ SkySonic ]]  [[ SkySonic Hypersonic ]]
+-  [[ SkySonic ]]  [[ SkySonic Hypersonic ]]
 
-  [[ Trophy APS ]]  [[ Trophy Active ]]
+-  [[ Trophy APS ]]  [[ Trophy Active ]]
  
- [[ Python-5 ]]
+- [[ Python-5 ]]
   [[ Derby ]]
  [[ AEGIS ]]
