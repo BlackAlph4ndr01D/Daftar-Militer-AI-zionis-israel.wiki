@@ -10,3 +10,8 @@ Wiki ini berisi penjelasan ringkas untuk setiap kategori dan sistem AI militer I
 - [[Targeting AI]]
 - [[Strategic AI]]
 - [[PsyOps AI]]
+
+## Catatan 
+- [[Tentang Wiki Ini]]
+- [[Framing Etis]]
+- [[Disclaimer]]
