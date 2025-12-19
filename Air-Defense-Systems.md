@@ -1,7 +1,5 @@
-# Air Defense Systems
-
-Kategori ini mencakup sistem pertahanan udara berbasis AI dan sensor cerdas. Halaman ini berisi ringkasan singkat; penjelasan lengkap tersedia di halaman masing-masing sistem.
-   
+ Kategori ini mencakup sistem pertahanan udara berbasis AI dan sensor cerdas. Halaman ini berisi ringkasan singkat; penjelasan lengkap tersedia di halaman masing-masing sistem.
+ 
 ---
   [[Arrow 3 ]]  [[Arrow 4 ]]
 
