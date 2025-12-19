@@ -1,6 +1,9 @@
 # Military AI Systems — Public Documentation
-
-Wiki ini berisi penjelasan ringkas untuk setiap kategori dan sistem AI militer Israel yang didokumentasikan dalam repository. Semua informasi berasal dari sumber terbuka dan tidak memuat detail teknis, operasional, atau informasi sensitif.
+ 
+* Wiki ini disusun sebagai arsip publik untuk memahami bagaimana sistem AI militer dikembangkan 
+ dan digunakan dalam konteks nyata. Fokus utama diarahkan pada penggunaannya terhadap masyarakat  sipil Palestina, terutama di Gaza dan Tepi Barat serta keterkaitannya dengan laboratorium senjata yang terus bereksperimen dengan teknologi baru. 
+ 
+*  Wiki ini berisi penjelasan  untuk setiap kategori dan sistem AI militer Israel yang didokumentasikan dalam repository. Semua informasi berasal dari sumber terbuka dan tidak memuat detail teknis, operasional, atau informasi sensitif.
 
 ## Kategori
 - [[Air Defense Systems]]
