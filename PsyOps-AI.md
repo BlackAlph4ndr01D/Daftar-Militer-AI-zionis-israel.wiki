@@ -18,3 +18,8 @@ Sistem identifikasi dan kontrol populasi berbasis biometrik.
 
 ## Wolf Pack
 Platform analitik yang menggabungkan beberapa sistem pengawasan untuk pemetaan populasi.
+
+## Andromeda
+AI Otomate MetaAI (Instgram)
+
+>> [[home]] << 
