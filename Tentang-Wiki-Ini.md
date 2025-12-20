@@ -1,7 +1,16 @@
- Wiki ini dibuat sebagai dokumentasi publik mengenai sistem militer AI zionist Israel. 
+ * Wiki ini berfokus pada Palestina. Dokumentasi ini disusun untuk menyoroti bagaimana sistem 
+AI militer Israel digunakan dalam operasi yang menargetkan rakyat Palestina, serta 
+keterkaitannya dengan laboratorium senjata yang terus mengembangkan teknologi baru. 
+
+* Tujuan utama Wiki ini adalah memberikan transparansi publik, menegaskan bahwa teknologi 
+militer bukanlah netral, dan menunjukkan bagaimana AI dipakai sebagai instrumen 
+penghapusan etnis dalam proyek kolonial terhadap Palestina.
+
+* Wiki ini dibuat sebagai dokumentasi publik mengenai sistem militer AI zionist Israel. 
 Tujuannya adalah menyediakan informasi yang ringkas, terstruktur, dan mudah diakses 
 bagi masyarakat umum, peneliti, jurnalis, maupun aktivis yang ingin memahami 
 perkembangan teknologi militer berbasis AI.
+
 
 ## Prinsip Utama
 - Semua informasi berasal dari sumber terbuka (open sources).
