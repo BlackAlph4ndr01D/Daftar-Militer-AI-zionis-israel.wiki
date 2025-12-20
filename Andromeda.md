@@ -37,4 +37,4 @@ Kesimpulan
 
 
 
->> [home]] <<
+>> [[Psyops AI]] -- [[home]] <<
