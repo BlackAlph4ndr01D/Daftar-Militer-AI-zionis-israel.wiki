@@ -19,3 +19,5 @@ perkembangan teknologi militer berbasis AI.
 ## Disclaimer
 Dokumentasi ini tidak dimaksudkan sebagai dukungan, promosi, atau pembenaran atas penggunaan 
 sistem militer. Semua konten hanya bersifat arsip publik untuk transparansi dan diskusi etis.
+
+>> [[home]] 
