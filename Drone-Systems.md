@@ -30,6 +30,7 @@ Drone kecil untuk pengintaian jarak dekat.
  [[Eiten]]
 Sistem drone baru yang dikembangkan untuk operasi pengawasan dan dukungan tempur.
 
->> [[home]] <<
+>> [[home]] <<  
+[[https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list]]
 
 <img width="1024" height="1024" alt="Gemini_Generated_Image_9vr29x9vr29x9vr2" src="https://github.com/user-attachments/assets/02098160-589b-4d0e-ae5d-fe91f7398cd6" />
