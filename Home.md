@@ -1,4 +1,4 @@
-# Military AI Systems — Public Documentation
+# Zionist Israel Military AI Systems — Public Documentation
  
 * Wiki ini disusun sebagai arsip publik untuk memahami bagaimana sistem AI militer dikembangkan 
  dan digunakan dalam konteks nyata. Fokus utama diarahkan pada penggunaannya terhadap masyarakat  sipil Palestina, terutama di Gaza dan Tepi Barat serta keterkaitannya dengan laboratorium senjata yang terus bereksperimen dengan teknologi baru. 
