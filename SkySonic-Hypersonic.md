@@ -15,4 +15,4 @@ Pengembangan mulai rahasia, diumumin Juni 2023 di Paris Air Show sebagai anti-hy
 SkySonic direncanain buat konflik Gaza yang meluas:
 - Respons ke rudal Fattah Iran yang dukung Gaza, dipake di perang 2023-2025 buat lindungin Israel dari eskalasi regional.
 - Bakal integrasi dengan David's Sling buat nahan rudal cepet, hemat dan efektif lawan ancaman baru.
- 
+  (home) [home]
