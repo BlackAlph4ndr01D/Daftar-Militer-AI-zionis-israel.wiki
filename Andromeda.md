@@ -26,14 +26,15 @@ Ada tiga poin utama mengapa sistem Andromeda dan kebijakan DOI Meta dianggap ber
 
 AspekMasalah UtamaBias AlgoritmaAI cenderung mengklasifikasikan ekspresi perlawanan atau duka warga Palestina sebagai "dukungan terhadap terorisme" karena batasan kaku dalam database Andromeda.Intervensi PemerintahAdanya unit siber khusus (seperti Israel Cyber Unit) yang dilaporkan memiliki akses atau jalur khusus untuk meminta Meta menghapus konten tertentu melalui sistem otomatisasi ini.Efek "Chilling Effect"Pengguna Palestina atau pendukungnya merasa diawasi secara digital, menyebabkan ketakutan untuk menyuarakan kondisi di lapangan karena risiko akun dihapus secara permanen.4. Respons Meta
 
-Meta secara resmi menyatakan bahwa kebijakan mereka didasarkan pada standar hukum internasional (terutama hukum AS mengenai organisasi teroris). Namun, laporan independen dari BSR (Business for Social Responsibility) yang dipesan oleh Meta sendiri pada tahun 2021 mengonfirmasi bahwa tindakan Meta selama konflik Gaza:
+Meta secara resmi menyatakan bahwa kebijakan mereka didasarkan pada standar hukum internasional (terutama hukum AS mengenai organisasi teroris). Namun, laporan independen dari BSR (Business for Social Responsibility) yang dipesan oleh Meta sendiri pada tahun 2021 mengonfirmasi bahwa tindakan Meta selama Genosida Gaza:
 
-Memiliki dampak negatif terhadap hak asasi manusia bagi pengguna Palestina.
-
-Mencederai hak atas kebebasan berekspresi dan berkumpul.
-
-Menunjukkan bias yang tidak disengaja namun nyata dalam sistem AI mereka.
+# Memiliki dampak negatif terhadap hak asasi manusia bagi pengguna Palestina.
+# Mencederai hak atas kebebasan berekspresi dan berkumpul.
+# Menunjukkan bias yang tidak disengaja namun nyata dalam sistem AI mereka.
 
 Kesimpulan
+ Andromeda adalah "pedang bermata dua". Di satu sisi, ia adalah alat keamanan untuk mencegah konten terorisme. Namun secara objektif, dalam konteks Palestina, sistem ini terbukti menjadi instrumen sensor digital massal akibat daftar entitas yang tidak seimbang dan algoritma yang gagal membedakan antara dukungan terhadap kekerasan dengan pelaporan realitas di lapangan. 
 
-Andromeda adalah "pedang bermata dua". Di satu sisi, ia adalah alat keamanan untuk mencegah konten terorisme. Namun secara objektif, dalam konteks Palestina, sistem ini terbukti menjadi instrumen sensor digital massal akibat daftar entitas yang tidak seimbang dan algoritma yang gagal membedakan antara dukungan terhadap kekerasan dengan pelaporan realitas di lapangan. 
+
+
+>> [home]] <<
