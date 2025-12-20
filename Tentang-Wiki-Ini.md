@@ -1,4 +1,6 @@
- * Wiki ini berfokus pada Palestina. Dokumentasi ini disusun untuk menyoroti bagaimana sistem 
+[Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list) 
+
+* Wiki ini berfokus pada Palestina. Dokumentasi ini disusun untuk menyoroti bagaimana sistem 
 AI militer Israel digunakan dalam operasi yang menargetkan rakyat Palestina, serta 
 keterkaitannya dengan laboratorium senjata yang terus mengembangkan teknologi baru. 
 
