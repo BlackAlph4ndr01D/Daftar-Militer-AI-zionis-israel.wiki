@@ -17,4 +17,4 @@ Trophy Active dipake intensif di konflik Gaza:
 - Di perang Gaza 2023-2025, bantu nahan serangan anti-tank dari Hamas/Hizbullah, termasuk drone explosif. Sistem ini selamatin banyak kru, tapi kritiknya tingkatkan operasi darat tanpa risiko.
 - Di Lebanon dan Gaza, Trophy amass lebih dari 1 juta jam operasional dan intercept banyak ancaman sejak 2011.
 
->> [[hom]] << 
+>> [[home]] << 
