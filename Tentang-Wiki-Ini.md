@@ -1,6 +1,4 @@
-# Tentang Wiki Ini
-
-Wiki ini dibuat sebagai dokumentasi publik mengenai sistem militer AI zionist Israel. 
+ Wiki ini dibuat sebagai dokumentasi publik mengenai sistem militer AI zionist Israel. 
 Tujuannya adalah menyediakan informasi yang ringkas, terstruktur, dan mudah diakses 
 bagi masyarakat umum, peneliti, jurnalis, maupun aktivis yang ingin memahami 
 perkembangan teknologi militer berbasis AI.
