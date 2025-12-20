@@ -20,4 +20,4 @@ Unit 8200 telah bertransformasi menjadi pabrik AI. LLM bagi mereka bukan sekadar
 
 Ironinya adalah: infrastruktur yang digunakan oleh militer (Unit 8200) dan infrastruktur yang digunakan oleh perusahaan sosial media (Meta) berasal dari penyedia yang sama (NVIDIA) dan sering kali dirancang oleh orang-orang dengan latar belakang pelatihan yang sama. Hal inilah yang menciptakan apa yang oleh para ahli disebut sebagai "Military-Tech Complex" yang sangat berpengaruh terhadap apa yang boleh muncul di layar ponsel kita terkait Palestina.
 
- >> [[home]] << 
+ >> [[Strategic AI]] -- [[home]] << 
