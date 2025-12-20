@@ -16,5 +16,7 @@ Python-5 dipake di konflik Gaza dan regional:
 - Pertama kali combat: Mei 2021, dipake F-16 Israel buat nahan drone Shahed Hamas dengan AI seeker.
 - Di perang Gaza 2023-2025, bantu tangani drone dan ancaman udara dari Hamas/Hizbullah, termasuk di operasi lintas batas. Hemat dan efektif lawan ancaman murah.
 
+>> [[home]] <<  
+
 Untuk visual komponen Python-5 (rudal dan sistem):
 <img width="263" height="169" alt="Screenshot 2025-12-20 3 18 34 PM" src="https://github.com/user-attachments/assets/2d9dc4dd-5db3-42ee-9e82-3db10a9be894" />
