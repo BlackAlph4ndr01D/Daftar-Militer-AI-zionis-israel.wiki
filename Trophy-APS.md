@@ -17,6 +17,6 @@ Trophy dipake intensif di Genosida Gaza:
 - Di perang Gaza 2023-2025, bantu nahan serangan anti-tank dari Hamas/Hizbullah, termasuk drone explosif. Upgrade 2024 tingkatkan kemampuan lawan top-attack.
 - Di Lebanon dan Gaza, Trophy katanya selamatin banyak kru tank, tapi kritiknya tingkatkan operasi darat tanpa risiko. Faktanya kalah juga.
 
->> [[hpme]] <<
+>> [[home]] <<
 
 <img width="762" height="517" alt="Screenshot 2025-12-20 9 21 59 AM" src="https://github.com/user-attachments/assets/0dd00cbe-4028-4e01-b625-269e5a7e811d" />
