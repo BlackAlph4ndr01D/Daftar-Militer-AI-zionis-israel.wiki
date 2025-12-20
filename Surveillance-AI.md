@@ -19,6 +19,6 @@ Sistem yang mendeteksi lokasi suara tembakan atau aktivitas tertentu menggunakan
 [[Social Media AI]]
 Alat analisis media sosial untuk pemetaan jaringan dan identifikasi pola aktivitas.
 
-[[Moderasi Bahasa ARaB]]
+[[Moderasi Bahasa Arab]]
  
 >>  [[home]] <<
