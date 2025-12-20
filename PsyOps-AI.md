@@ -12,7 +12,9 @@
  
  [[Wolf Pack]]
  
- [[Andromeda]] [[Andromeda Grace Hopper]]
+ [[Andromeda]] [[Andromeda NVIDIA]] 
+
+[[Grace Hopper Superchip]]
  
 
 >>  [[home]] << 
