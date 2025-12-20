@@ -2,19 +2,19 @@
 
 ---
 
-## [[Unit 8200 LLM]]
+#  [[Unit 8200 LLM]]
 Model bahasa besar yang digunakan untuk analisis intelijen dalam skala besar.
 
-## [[Project Nimbus AI]]
+ # [[Project Nimbus AI]]
 Proyek cloud dan AI yang dikembangkan bersama Google dan Amazon untuk pemerintah Israel.
 
-## [[Project Maven]]
+#  [[Project Maven]]
 Program analitik berbasis AI untuk pengolahan citra dan video.
 
-## [[Palantir Gotham]]
+#  [[Palantir Gotham]]
 Platform analitik data besar yang digunakan untuk intelijen dan operasi keamanan.
 
-## [[Anduril]]
+#  [[Anduril]]
 Sistem AI dan sensor untuk pertahanan perbatasan dan pengawasan.
 
 >> [[home]] <<   
