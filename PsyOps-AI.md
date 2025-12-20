@@ -1,4 +1,4 @@
-# PsyOps AI
+
 
 Kategori ini mencakup sistem AI yang digunakan untuk operasi psikologis, analisis populasi, dan pemodelan perilaku.
 
@@ -22,7 +22,7 @@ Platform analitik yang menggabungkan beberapa sistem pengawasan untuk pemetaan p
 ## [[Andromeda]]
 AI Otomate MetaAI (Instgram)
 
->> [[home]] << 
+>>  [[home]] << 
 
 https://github.com/user-attachments/assets/95f791ec-0744-449e-9375-c0e1f50da85d
 
