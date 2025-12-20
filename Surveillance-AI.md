@@ -1,6 +1,4 @@
- 
-
-Kategori ini mencakup sistem pengawasan berbasis AI, termasuk pengenalan wajah, analisis media sosial, dan sensor cerdas.
+ Kategori ini mencakup sistem pengawasan berbasis AI, termasuk pengenalan wajah, analisis media sosial, dan sensor cerdas.
 
 ---
 [[Blue Wolf]]
@@ -21,5 +19,6 @@ Sistem yang mendeteksi lokasi suara tembakan atau aktivitas tertentu menggunakan
 [[Social Media AI]]
 Alat analisis media sosial untuk pemetaan jaringan dan identifikasi pola aktivitas.
 
+[[Moderasi Bahasa ARaB]]
  
->> [[Surveillance AI]] -- [[home]] <<
+>>  [[home]] <<
