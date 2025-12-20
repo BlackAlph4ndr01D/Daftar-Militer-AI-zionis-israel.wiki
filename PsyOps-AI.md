@@ -4,22 +4,25 @@ Kategori ini mencakup sistem AI yang digunakan untuk operasi psikologis, analisi
 
 ---
 
-## Lavender
+## [[Lavender]]
 Sistem analitik yang dilaporkan digunakan untuk identifikasi target berdasarkan data populasi.
 
-## Gospel (Habsora)
+## [[Gospel]]  Habsora 
 Sistem rekomendasi target berbasis data yang disebut dalam laporan investigatif.
 
-## White Wolf
+## [[White Wolf]]
 Sistem pengawasan dan analitik untuk operasi populasi.
 
-## Red Wolf
+## [[Red Wolf]]
 Sistem identifikasi dan kontrol populasi berbasis biometrik.
 
-## Wolf Pack
+## [[Wolf Pack]]
 Platform analitik yang menggabungkan beberapa sistem pengawasan untuk pemetaan populasi.
 
-## Andromeda
+## [[Andromeda]]
 AI Otomate MetaAI (Instgram)
 
 >> [[home]] << 
+
+https://github.com/user-attachments/assets/95f791ec-0744-449e-9375-c0e1f50da85d
+
