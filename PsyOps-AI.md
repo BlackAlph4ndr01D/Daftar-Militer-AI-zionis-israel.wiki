@@ -12,10 +12,10 @@
  
  [[Wolf Pack]]
  
- [[Andromeda]] [[Andromeda Grace Hopper)
+ [[Andromeda]] [[Andromeda Grace Hopper]]
  
 
->>  [[home]] << 
+>> [[Psyops AI]] -- [[home]] << 
 
 https://github.com/user-attachments/assets/95f791ec-0744-449e-9375-c0e1f50da85d
 
