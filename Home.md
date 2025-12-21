@@ -28,3 +28,5 @@ melainkan bagian dari proyek kolonial dan penghapusan etnis.
 - [[Tentang Wiki Ini]]
 - [[Framing Etis]]
 - [[Disclaimer]]
+
+[Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
