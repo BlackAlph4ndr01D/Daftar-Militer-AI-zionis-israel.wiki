@@ -16,13 +16,13 @@ melainkan bagian dari proyek kolonial dan penghapusan etnis.
 *  Wiki ini berisi penjelasan  untuk setiap kategori dan sistem AI militer Israel yang didokumentasikan dalam repository. Semua informasi berasal dari sumber terbuka dan tidak memuat detail teknis, operasional, atau informasi sensitif.
 
 ## Kategori
-- [[Air Defense Systems]]
-- [[Drone Systems]] 
-- [[Ground Robots]]
-- [[Surveillance AI]]
-- [[Targeting AI]]
-- [[Strategic AI]]
-- [[PsyOps AI]]
+1 [[Air Defense Systems]]
+2 [[Drone Systems]] 
+3 [[Ground Robots]]
+4 [[Surveillance AI]]
+5 [[Targeting AI]]
+6 [[Strategic AI]]
+7 [[PsyOps AI]]
 
 ## Catatan 
 - [[Tentang Wiki Ini]]
