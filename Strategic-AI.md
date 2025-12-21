@@ -17,4 +17,15 @@ Platform analitik data besar yang digunakan untuk intelijen dan operasi keamanan
  [[Anduril]]
 Sistem AI dan sensor untuk pertahanan perbatasan dan pengawasan.
 
->> [[home]] << 
+===
+ ## Sinergi Teknologi: Hubungan Terakhir
+ Melihat gambaran besar dari semua teknologi 
+
+NVIDIA: Menyediakan daya komputasi (GPU) untuk melatih AI.
+ Meta (Andromeda): Mengontrol arus informasi dan data sosial.
+ Google/Amazon (Nimbus): Menyediakan infrastruktur penyimpanan data (Cloud).
+ Palantir (Gotham): Menganalisis data intelijen untuk menemukan target.
+ Anduril (Lattice): Mengeksekusi penargetan tersebut dengan drone dan sensor otonom di lapangan.
+
+
+>> [[home]] <<  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list) 
