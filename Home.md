@@ -1,3 +1,5 @@
+[Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
+
 # Zionist Israel Military AI Systems — Public Documentation
 
 * Dokumentasi ini disusun untuk menyoroti penggunaan sistem AI militer Israel 
