@@ -1,5 +1,4 @@
-# Framing Etis
-
+  
 Dokumentasi ini dibuat dengan tujuan transparansi publik, bukan untuk tujuan militer atau teknis. 
 Semua informasi berasal dari sumber terbuka dan disusun agar masyarakat dapat memahami perkembangan 
 sistem AI militer tanpa harus masuk ke detail operasional.
@@ -18,3 +17,5 @@ sistem AI militer tanpa harus masuk ke detail operasional.
 ## Catatan
 Wiki ini adalah arsip publik. Ia tidak dimaksudkan sebagai manual teknis, 
 bukan promosi, dan bukan pembenaran atas penggunaan sistem militer.
+
+>> [[home]] <<  
