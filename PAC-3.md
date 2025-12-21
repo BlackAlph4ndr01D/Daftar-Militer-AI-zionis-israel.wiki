@@ -17,4 +17,4 @@ PAC-3 dipake di konflik Gaza dan sekitarnya:
 - Di 2023-2025, dipake lawan rudal balistik dari Houthi dan Iran terkait perang Gaza, termasuk di "Missile War" di mana AI bantu evolusi kemampuan.
 - Secara luas, bantu lindungin Israel dari eskalasi regional, tapi kritiknya tingkatkan operasi di Gaza tanpa risiko.
 
- >> [[Air Defense Systems]] >> [[home] >> [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
+ >> [[Air Defense Systems]] >> [[home]] >> [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
