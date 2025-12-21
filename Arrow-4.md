@@ -17,3 +17,4 @@ Arrow 4 belum sepenuhnya operasional di 2025, tapi dirancang buat konflik kayak 
 - Bakal integrasi dengan sistem lain buat lindungin Israel dari eskalasi Gaza, kayak serangan balistik terkait operasi di Gaza/Lebanon.
 - Di konflik Gaza, ini tambah kekuatan pertahanan, bantu Israel fokus ofensif tanpa takut rudal jauh.
  
+>> [[home]] << [[Air Defense Systems]] >> Lihat juga [[Drone Systems]]
