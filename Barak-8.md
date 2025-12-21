@@ -1,6 +1,6 @@
 ### Barak-8: Sistem Rudal Pertahanan Udara Jarak Menengah-Panjang
 
-Barak-8 adalah sistem rudal pertahanan udara jarak menengah-panjang (surface-to-air missile/SAM) yang dikembangin bareng India's Defence Research & Development Organisation (DRDO) dan Israel Aerospace Industries (IAI). Dirancang buat nahan ancaman kayak rudal cruise, pesawat, drone, dan rudal anti-kapal, bisa dipasang di kapal atau darat. Ini bagian dari kerjasama India-Israel buat tingkatkan kemampuan pertahanan, dan diproduksi di Israel.
+[Barak-8](https://grok.com/c/6b9bffdd-522a-45ec-93e7-3d8a4965f29c?rid=489ce397-ee0a-4b78-94b8-db078a766b70#:~:text=nationalinterest.org-,twz.com,-jpost.com) adalah sistem rudal pertahanan udara jarak menengah-panjang (surface-to-air missile/SAM) yang dikembangin bareng India's Defence Research & Development Organisation (DRDO) dan Israel Aerospace Industries (IAI). Dirancang buat nahan ancaman kayak rudal cruise, pesawat, drone, dan rudal anti-kapal, bisa dipasang di kapal atau darat. Ini bagian dari kerjasama India-Israel buat tingkatkan kemampuan pertahanan, dan diproduksi di Israel.
 
 #### Detail Teknis Utama
 - **Desain Rudal**: Rudal dua tahap dengan panjang 4,5 meter, massa 275 kg, dan hulu ledak 60 kg. Pakai panduan radar aktif (fire-and-forget), kecepatan Mach 2 (mach 5,5 di versi upgrade). Bisa lawan target di ketinggian 0,5-30 km.
@@ -17,4 +17,4 @@ Barak-8 dipake di konflik Gaza dan sekitarnya, terutama versi naval:
 - Versi C-Dome (naval Iron Dome) integrasi Barak-8, dipake April 2024 buat intercept drone di Gaza.
 - Di konflik luas, bantu lindungin kapal Israel dari ancaman anti-kapal, termasuk di perang Gaza yang meluas ke Laut Merah (lawan Houthi).
 
- 
+ >> [[home]] << [[Air Defense Systems]]
