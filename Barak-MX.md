@@ -1,6 +1,6 @@
 ### Barak MX: Sistem Pertahanan Udara Modular Canggih
 
-Barak MX adalah sistem pertahanan udara dan rudal integrasi yang dikembangin oleh Israel Aerospace Industries (IAI), perusahaan aerospace dan pertahanan Israel. Ini adalah solusi network-centric sepenuhnya dengan arsitektur sistem terbuka dan desain modular, bisa tangani berbagai ancaman seperti pesawat, rudal cruise, drone, dan rudal balistik. Barak MX adalah evolusi dari Barak-8, dan pertama kali jadi sistem multi-domain yang bisa dipasang di darat atau kapal.
+[Barak MX](https://grok.com/c/6b9bffdd-522a-45ec-93e7-3d8a4965f29c?rid=489ce397-ee0a-4b78-94b8-db078a766b70#:~:text=en.wikipedia.org-,army%2Dtechnology.com,-breakingdefense.com) adalah sistem pertahanan udara dan rudal integrasi yang dikembangin oleh Israel Aerospace Industries (IAI), perusahaan aerospace dan pertahanan Israel. Ini adalah solusi network-centric sepenuhnya dengan arsitektur sistem terbuka dan desain modular, bisa tangani berbagai ancaman seperti pesawat, rudal cruise, drone, dan rudal balistik. Barak MX adalah evolusi dari Barak-8, dan pertama kali jadi sistem multi-domain yang bisa dipasang di darat atau kapal.
 
 #### Detail Teknis Utama
 - **Desain Rudal**: Sistem modular dengan tiga jenis interceptor: Barak MRAD (jarak menengah), Barak LRAD (jarak panjang), dan Barak ER (jarak ekstra panjang). Rudal punya panjang sekitar 4-5 meter, massa 275-400 kg, dan hulu ledak 60 kg. Pakai panduan radar aktif untuk fire-and-forget (tembak dan lupain).
@@ -17,4 +17,4 @@ Barak MX dipake di konflik Gaza dan sekitarnya, terutama versi naval:
 - Versi darat tangani ancaman di Gaza, seperti rudal cruise dari Hamas atau Houthi. Di perang Gaza 2023-2025, bantu lindungin kapal dan basis darat dari serangan anti-kapal di Laut Merah.
 - Secara luas, tingkatkan pertahanan Israel dari eskalasi regional terkait Gaza.
 
- 
+ >> [[home]] >> [[Air Defense Systems]] >> [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
