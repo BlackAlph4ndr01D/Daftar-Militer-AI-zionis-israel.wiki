@@ -1,6 +1,6 @@
-### Arrow 4: Sistem Pertahanan Anti-Rudal Balistik Canggih Masa Depan
+ ### Arrow 4: Sistem Pertahanan Anti-Rudal Balistik Canggih Masa Depan
 
-Arrow 4 adalah sistem interceptor rudal balistik canggih yang sedang dikembangin bareng Israel Aerospace Industries (IAI) dan Boeing, di bawah pengawasan Kementerian Pertahanan Israel dan Missile Defense Agency AS. Ini upgrade dari Arrow 3, dirancang buat nahan ancaman lebih maju kayak rudal hipersonik (super cepet dan susah diprediksi). Arrow 4 bakal jadi lapisan atas baru di jaringan pertahanan rudal multi-lapis Israel, gantiin atau tambahin Arrow 3, bareng David's Sling (menengah) dan Iron Dome (pendek).
+[arrow 4](https://grok.com/c/6b9bffdd-522a-45ec-93e7-3d8a4965f29c?rid=489ce397-ee0a-4b78-94b8-db078a766b70#:~:text=reuters.com-,calcalistech.com,-missiledefenseadvocacy.org) adalah sistem interceptor rudal balistik canggih yang sedang dikembangin bareng Israel Aerospace Industries (IAI) dan Boeing, di bawah pengawasan Kementerian Pertahanan Israel dan Missile Defense Agency AS. Ini upgrade dari Arrow 3, dirancang buat nahan ancaman lebih maju kayak rudal hipersonik (super cepet dan susah diprediksi). Arrow 4 bakal jadi lapisan atas baru di jaringan pertahanan rudal multi-lapis Israel, gantiin atau tambahin Arrow 3, bareng David's Sling (menengah) dan Iron Dome (pendek).
 
 #### Detail Teknis Utama
 - **Desain Interceptor**: Rudal inovatif dengan kemampuan lebih tinggi, termasuk interceptor maju buat ancaman beragam di wilayah Timur Tengah. Detail spesifik seperti panjang, massa, atau kecepatan masih rahasia, tapi fokus ke hit-to-kill (nabrak langsung tanpa ledak) dengan panduan multi-mode (radar aktif + sensor lain).
