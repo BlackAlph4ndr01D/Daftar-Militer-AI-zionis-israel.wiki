@@ -20,13 +20,13 @@ Sistem AI dan sensor untuk pertahanan perbatasan dan pengawasan.
 
 1. NVIDIA: Menyediakan daya komputasi (GPU) untuk melatih AI.
 
-2. Meta (Andromeda): Mengontrol arus informasi dan data sosial.
+2. Meta [[Andromeda]]: Mengontrol arus informasi dan data sosial.
 
-3. Google/Amazon (Nimbus): Menyediakan infrastruktur penyimpanan data (Cloud).
+3. Google/Amazon [[Nimbus]]: Menyediakan infrastruktur penyimpanan data (Cloud).
 
-4. Palantir (Gotham): Menganalisis data intelijen untuk menemukan target.
+4. [[Palantir]] (Gotham): Menganalisis data intelijen untuk menemukan target.
 
-5. Anduril (Lattice): Mengeksekusi penargetan tersebut dengan drone dan sensor otonom di lapangan.
+5. [[Anduril]] (Lattice): Mengeksekusi penargetan tersebut dengan drone dan sensor otonom di lapangan.
 
 
 >> [[home]] <<  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list) Lihat juga >>  [[Psyops AI]]
