@@ -22,7 +22,7 @@ Sistem AI dan sensor untuk pertahanan perbatasan dan pengawasan.
 
 2. Meta [[Andromeda]]: Mengontrol arus informasi dan data sosial.
 
-3. Google/Amazon [[Nimbus]]: Menyediakan infrastruktur penyimpanan data (Cloud).
+3. Google/Amazon [[Project Nimbus]]: Menyediakan infrastruktur penyimpanan data (Cloud).
 
 4. [[Palantir]] (Gotham): Menganalisis data intelijen untuk menemukan target.
 
