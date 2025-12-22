@@ -1,7 +1,7 @@
-# Kategori ini mencakup sistem pengawasan berbasis AI, termasuk pengenalan wajah, analisis media sosial, dan sensor cerdas.
+### Kategori ini mencakup sistem pengawasan berbasis AI, termasuk pengenalan wajah, analisis media sosial, dan sensor cerdas.
 
 ---
-# Tabel Komparatif — Sistem Pengawasan, Targeting, dan AI
+### Tabel Komparatif — Sistem Pengawasan, Targeting, dan AI
 
 | Sistem              | Kategori / Jenis                | Fungsi Utama                                                                 | Basis Teknologi / Infrastruktur         | Kritik / Dampak |
 |---------------------|---------------------------------|------------------------------------------------------------------------------|-----------------------------------------|-----------------|
