@@ -20,5 +20,5 @@ Red Wolf dipake di Gaza dan West Bank buat surveillance massal:
 - Di checkpoint Hebron/Gaza, scan wajah Palestinians otomatis, tambahin ke database buat predictive policing (tangkap sebelum kejahatan).
 - Di perang Gaza 2023-2025, bantu identifikasi target dan restriksi gerak, termasuk doxxing keluarga. Kritik dari UN/HRW sebagai invasi privasi dan tool apartheid, tingkatkan diskriminasi.
 
->> [[Surveillance Systems]] >> [[home]] >> [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
+>> [[Surveillance AI]] >> [[home]] >> [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
 <img width="272" height="207" alt="Screenshot 2025-12-22 8 44 12 AM" src="https://github.com/user-attachments/assets/27a00367-cca2-4409-b410-22b5f438eb3d" />
