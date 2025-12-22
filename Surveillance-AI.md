@@ -20,4 +20,4 @@ Alat analisis media sosial untuk pemetaan jaringan dan identifikasi pola aktivit
 
 [[Moderasi Bahasa Arab]]
  
->>  [[home]] << [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list) >> Lihat juga [[Psyops AI]] >> Lihat juga [[Psyops AI]]
+>>  [[home]] << [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list) >> Lihat juga [[Psyops AI]] >>  
