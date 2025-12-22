@@ -29,6 +29,27 @@
 
 ---
 
+# AI Orbiter 4 — Tactical UAV Intelligence Module
+
+**Ringkasan:**  
+*AI Orbiter 4* adalah modul AI untuk UAV taktis Orbiter 4 buatan Aeronautics Defense Systems. Fokus pada pengawasan jarak menengah dan integrasi data real-time.
+
+## Fungsi & Kemampuan AI
+- Autonomous flight control → menjaga stabilitas penerbangan.  
+- Payload management → memilih sensor aktif sesuai misi.  
+- Real-time data fusion → menggabungkan citra visual dan radar.  
+
+## Komponen Utama
+| Modul | Fungsi |
+|-------|--------|
+| Flight control AI | Navigasi taktis |
+| Payload manager | Manajemen sensor ganda |
+| Data fusion engine | Integrasi intelijen real-time |
+
+---
+
+
+
 ## Komponen Utama
 | Komponen | Fungsi | Catatan |
 |----------|--------|---------|
