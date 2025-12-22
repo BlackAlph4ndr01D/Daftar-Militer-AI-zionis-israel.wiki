@@ -27,6 +27,26 @@
   - **Peluncuran:** dari peluncur tabung portabel atau kendaraan  
   - **Pemandu:** sensor EO/IR untuk identifikasi target visual  
 
+ 
+
+# AI SkyStriker — Kamikaze UAV Intelligence Module
+
+**Ringkasan:**  
+*AI SkyStriker* adalah modul AI yang mengendalikan UAV kamikaze SkyStriker buatan Elbit Systems. Sistem ini ringan, fleksibel, dan digunakan untuk serangan presisi.
+
+## Fungsi & Kemampuan AI
+- Target acquisition → sensor EO/IR dengan algoritma pengenalan pola.  
+- Loitering optimization → AI mengatur jalur patroli agar hemat energi.  
+- Strike decision support → rekomendasi kapan menabrak target.  
+
+## Komponen Utama
+| Modul | Fungsi |
+|-------|--------|
+| EO/IR recognition | Identifikasi target visual |
+| Loitering optimizer | Jalur patroli hemat energi |
+| Strike decision support | Rekomendasi eksekusi serangan |
+
+
 ---
 
 ## Komponen Utama
