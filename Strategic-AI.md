@@ -1,4 +1,4 @@
-##  Kategori ini mencakup sistem AI tingkat strategis yang digunakan untuk analisis data besar, perencanaan operasi, dan dukungan intelijen.
+> ##  Kategori ini mencakup sistem AI tingkat strategis yang digunakan untuk analisis data besar, perencanaan operasi, dan dukungan intelijen.
 
 ---
 
@@ -24,7 +24,7 @@ Sistem AI dan sensor untuk pertahanan perbatasan dan pengawasan.
 
 3. Google/Amazon [[Project Nimbus]]: Menyediakan infrastruktur penyimpanan data (Cloud).
 
-4. [[Palantir]] (Gotham): Menganalisis data intelijen untuk menemukan target.
+4. [[Palantir Gotham]] : Menganalisis data intelijen untuk menemukan target.
 
 5. [[Anduril]] (Lattice): Mengeksekusi penargetan tersebut dengan drone dan sensor otonom di lapangan.
 
