@@ -1,25 +1,25 @@
- Kategori ini mencakup sistem pengawasan berbasis AI, termasuk pengenalan wajah, analisis media sosial, dan sensor cerdas.
+# Kategori ini mencakup sistem pengawasan berbasis AI, termasuk pengenalan wajah, analisis media sosial, dan sensor cerdas.
 
 ---
-[[Blue Wolf]] Sistem pengenalan wajah yang digunakan untuk identifikasi populasi dalam operasi keamanan.
-[[Red Wolf]] Versi lanjutan Blue Wolf dengan integrasi database yang lebih besar. 
-[[White Wolf]] [[Wolf Pack]]
+# Tabel Komparatif — Sistem Pengawasan, Targeting, dan AI
 
- 
-[[ HeartPrint]]
-Teknologi identifikasi berbasis detak jantung menggunakan sensor jarak jauh.
+| Sistem              | Kategori / Jenis                | Fungsi Utama                                                                 | Basis Teknologi / Infrastruktur         | Kritik / Dampak |
+|---------------------|---------------------------------|------------------------------------------------------------------------------|-----------------------------------------|-----------------|
+| **[[Blue Wolf]]**       | Facial Recognition              | Identifikasi populasi Palestina dalam operasi keamanan                       | Database wajah, kamera lapangan          | Pelanggaran privasi, kontrol populasi |
+| **[[Red Wolf]]**        | Facial Recognition (lanjutan)   | Versi lanjutan Blue Wolf dengan integrasi database lebih besar               | Database wajah skala besar               | Lebih invasif, memperluas kontrol |
+| **[[White Wolf]]**      | Facial Recognition              | Bagian dari sistem *Wolf Pack* untuk pengawasan                              | Integrasi dengan sistem keamanan IDF     | Risiko diskriminasi sistematis |
+| **[[Wolf Pack]]**       | Sistem pengawasan gabungan      | Integrasi Blue/Red/White Wolf untuk kontrol populasi                         | Multi-database + kamera                  | Sentralisasi data, kontrol massal |
+| **[[HeartPrint]]**      | Biometric Identification        | Identifikasi individu berbasis detak jantung jarak jauh                      | Sensor jarak jauh, biometric AI          | Risiko salah identifikasi, pelanggaran privasi |
+| **[[Edge 360]]**        | AI Surveillance Cameras         | Kamera + analitik AI untuk pengawasan area luas                              | Kamera 360°, analitik AI                 | Pengawasan massal, bias algoritmik |
+| **[[Audio Location AI]]** | Acoustic Surveillance         | Deteksi lokasi suara tembakan / aktivitas tertentu                           | Sensor akustik, analitik AI              | Risiko salah deteksi, eskalasi konflik |
+| **[[Social Media AI]]** | OSINT / Network Analysis        | Analisis media sosial untuk pemetaan jaringan & pola aktivitas               | Data scraping, analitik AI               | Penyalahgunaan data publik, profiling |
+| **[[Pegasus]]**         | Spyware                         | Memata‑matai perangkat individu (pemerintah, aktivis, jurnalis)              | NSO Group spyware, exploit perangkat     | Pelanggaran privasi global, represi politik |
+| **[[Predator]]**        | Spyware                         | Alternatif Pegasus, digunakan untuk memata‑matai target politik & sipil      | Cytrox spyware, exploit perangkat        | Sama berbahaya, penyalahgunaan oleh negara |
+| **[[Iron Dome Digital]]** | Defense System (AI-enhanced)  | Sistem pertahanan udara dengan integrasi AI untuk deteksi & intersepsi roket | Radar, sensor, AI targeting              | Efektif militer, tapi memperkuat ketimpangan konflik |
+| **[[Morpheus]]**        | AI Targeting / Monitoring       | Monitoring internal prajurit IDF di media sosial                             | Analitik media sosial, AI profiling      | Kontrol internal, pelanggaran privasi prajurit |
+| **[[Moderasi Bahasa Arab]]** | AI Moderation Tool         | Moderasi konten berbahasa Arab di platform digital                           | NLP AI, analisis bahasa                  | Bias linguistik, represi ekspresi politik |
 
-[[ Edge 360]]
-Sistem kamera dan analitik berbasis AI untuk pengawasan area luas.
 
-[[Audio Location AI]]
-Sistem yang mendeteksi lokasi suara tembakan atau aktivitas tertentu menggunakan sensor akustik.
 
-[[Social Media AI]]
-Alat analisis media sosial untuk pemetaan jaringan dan identifikasi pola aktivitas.
-
-[[Pegasus]] [[Predator]] [[Iron Dome Digital]] [[Morpheus]]  
-
-[[Moderasi Bahasa Arab]]
  
 >>  [[home]] << [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list) >> Lihat juga [[Psyops AI]] >>  
