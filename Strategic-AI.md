@@ -4,10 +4,7 @@
 
  [[Unit 8200 LLM]]
 Model bahasa besar yang digunakan untuk analisis intelijen dalam skala besar.
-
- [[Project Nimbus AI]]
-Proyek cloud dan AI yang dikembangkan bersama Google dan Amazon untuk pemerintah Israel.
-
+ 
  [[Project Maven]]
 Program analitik berbasis AI untuk pengolahan citra dan video.
 
