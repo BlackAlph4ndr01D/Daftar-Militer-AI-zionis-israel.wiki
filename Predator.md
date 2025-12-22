@@ -1,4 +1,4 @@
-Predator adalah perangkat lunak mata-mata (spyware) yang sering disebut sebagai "saudara kembar" atau pesaing terberat Pegasus. Jika Pegasus dikembangkan oleh NSO Group, Predator dikembangkan oleh perusahaan bernama Cytrox, yang merupakan bagian dari aliansi Intellexa.
+Predator adalah perangkat lunak mata-mata (spyware) yang sering disebut sebagai "saudara kembar" atau pesaing terberat [[Pegasus]]. Jika Pegasus dikembangkan oleh NSO Group, Predator dikembangkan oleh perusahaan bernama Cytrox, yang merupakan bagian dari aliansi Intellexa.
 
   Jika Pegasus dikontrol ketat oleh lisensi ekspor Israel, Predator mewakili fase "liar" dari teknologi intelijen Israel yang mencoba menghindari pengawasan internasional.
 
