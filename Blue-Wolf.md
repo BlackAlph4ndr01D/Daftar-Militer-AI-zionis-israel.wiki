@@ -1,6 +1,6 @@
-### Blue Wolf: Sistem Pengawasan Facial Recognition Militer Israel
+## Blue Wolf: Sistem Pengawasan Facial Recognition Militer Zionist Israel
 
-Blue Wolf adalah aplikasi pengawasan facial recognition yang dikembangin oleh angkatan darat Israel (IDF) buat monitor Palestinians di West Bank dan Gaza. Ini app mobile yang sambung ke database Wolf Pack, buat identifikasi dan kumpulin data pribadi tanpa consent, termasuk foto, lokasi rumah, dan status wanted. Blue Wolf adalah bagian dari ekosistem surveillance yang disebut "automated apartheid" oleh Amnesty International, karena automate restriksi gerak dan hak asasi.
+[Blue Wolf](https://puc.overheid.nl/mrt/doc/PUC_794610_11/) adalah aplikasi pengawasan facial recognition yang dikembangin oleh angkatan darat Israel (IDF) buat monitor Palestinians di West Bank dan Gaza. Ini app mobile yang sambung ke database Wolf Pack, buat identifikasi dan kumpulin data pribadi tanpa consent, termasuk foto, lokasi rumah, dan status wanted. Blue Wolf adalah bagian dari ekosistem surveillance yang disebut "automated apartheid" oleh Amnesty International, karena automate restriksi gerak dan hak asasi.
 
 //sumber:
 [incidentdatabase](https://incidentdatabase.ai/cite/368/)
@@ -21,7 +21,7 @@ Dikembangin oleh Unit 8200 IDF sebagai bagian ekosistem surveillance, mulai seki
 Blue Wolf dipake di West Bank dan Gaza buat surveillance massal:
 - Di Hebron, soldier wajib kumpulin 50 foto Palestinians per shift, buat bangun database biometrik.
 - Di perang Gaza 2023-2025, bantu identifikasi target dan restriksi gerak, termasuk predictive arrest (tangkap sebelum kejahatan). Kritik dari UN/HRW sebagai tool apartheid digital, tingkatkan pelanggaran hak seperti privasi dan kebebasan gerak.
-- Di 2025, integrasi dengan Lavender buat tingkatkan targeting, tapi disebut "automated apartheid" karena repress activism dan sosial life Palestinians.
+- Di 2025, integrasi dengan [[Lavender]] buat tingkatkan targeting, tapi disebut "automated apartheid" karena repress activism dan sosial life Palestinians.
 
 >> [[Surveillance AI]] >> [[home]] >> [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
 
