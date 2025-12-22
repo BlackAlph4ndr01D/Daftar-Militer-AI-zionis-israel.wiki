@@ -15,7 +15,7 @@ White Wolf adalah aplikasi pengawasan yang diluncurkan Israel pada 2016, tersedi
 - **Integrasi AI**: White Wolf pake AI buat analisis foto dan data real-time, prediksi risiko, dan identifikasi otomatis. Ini mirip [[Red Wolf]] yang scan wajah dengan color-coded alerts (kuning: tahan, merah: tangkap, hijau: lewat).
 
 #### Sejarah Pengembangan
-Dikembangin sebagai bagian industri spionase Israel, yang jual tech kayak Pegasus dan Predator ke pemerintah dunia. White Wolf lahir dari kolaborasi pemerintah-swasta, contohnya AnyVision (rebranded Oosto) yang kerjasama dengan pemerintah buat Better Tomorrow, sistem monitor Palestinians di West Bank. Fokus ke surveillance sipil buat kontrol populasi sejak 2016.
+Dikembangin sebagai bagian industri spionase Israel, yang jual tech kayak [[Pegasus]] dan [[Predator]] ke pemerintah dunia. White Wolf lahir dari kolaborasi pemerintah-swasta, contohnya AnyVision (rebranded Oosto) yang kerjasama dengan pemerintah buat Better Tomorrow, sistem monitor Palestinians di West Bank. Fokus ke surveillance sipil buat kontrol populasi sejak 2016.
 
 #### Penggunaan dalam Konflik
 White Wolf dipake di konflik Israel-Palestina, termasuk Gaza:
