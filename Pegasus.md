@@ -1,3 +1,7 @@
+Pegasus adalah perangkat lunak mata-mata (spyware) paling canggih di dunia yang dikembangkan oleh perusahaan intelijen siber asal Israel, NSO Group.
+
+Berbeda dengan aplikasi mata-mata biasa, Pegasus dikategorikan sebagai "senjata siber" yang dirancang untuk menyusup ke ponsel pintar secara diam-diam dan mengambil kendali penuh atas perangkat tersebut.
+ 
 Hubungan antara Pegasus (dan teknologi pengawasan Israel lainnya) dengan  Palestina sering disebut oleh para ahli keamanan sebagai "laboratorium terbuka" bagi industri teknologi militer dan intelijen Israel.
 
 //Sumber : 
@@ -49,7 +53,6 @@ Warga Palestina sering kali melakukan "sensor diri" dalam percakapan telepon ata
 
 Ringkasan Hubungan
 
- Palestina dalam Ekosistem Pegasus Menjadi subjek pengujian utama untuk menemukan celah keamanan baru.ValidasiKeberhasilan pengawasan di Tepi Barat/Gaza menjadi "brosur pemasaran" bagi pembeli internasional.IntelijenMenghancurkan privasi aktivis untuk melumpuhkan gerakan perlawanan atau pengaduan HAM internasional.DiplomasiTeknologi yang disempurnakan di Palestina digunakan sebagai "alat tukar" dalam perjanjian diplomatik dengan negara lain.
-
-Strategi ini menunjukkan bahwa keamanan siber global dan isu Palestina sangat berkaitan. Teknologi yang hari ini digunakan untuk memantau warga di Ramallah atau Gaza, sering kali adalah teknologi yang sama yang beberapa bulan kemudian dibeli oleh pemerintah lain untuk memantau warga mereka sendiri.
+ Palestina dalam Ekosistem Pegasus Menjadi subjek pengujian utama untuk menemukan celah keamanan baru.Validasi Keberhasilan pengawasan di Tepi Barat/Gaza menjadi "brosur pemasaran" bagi pembeli internasional.Intelijen Menghancurkan privasi aktivis untuk melumpuhkan gerakan perlawanan atau pengaduan HAM internasional. Diplomasi Teknologi yang disempurnakan di Palestina digunakan sebagai "alat tukar" dalam perjanjian diplomatik dengan negara lain.
  
+ >> [[Surveillance AI]] >> [[home]] >> [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
