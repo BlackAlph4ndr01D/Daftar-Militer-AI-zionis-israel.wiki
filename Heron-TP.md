@@ -39,6 +39,22 @@ Heron TP (*Eitan*) adalah drone tempur jarak jauh buatan Israel Aerospace Indust
 
 ---
 
+##*AI Heron TP* adalah modul kecerdasan buatan yang mengendalikan UAV Heron TP (Eitan) buatan Israel Aerospace Industries (IAI). Sistem AI ini mendukung penerbangan jarak jauh, pengawasan strategis, dan integrasi data intelijen.
+
+## Fungsi & Kemampuan AI
+- Autonomous flight control → menjaga stabilitas hingga 36 jam terbang.  
+- Sensor fusion → menggabungkan data EO/IR, radar, dan komunikasi.  
+- Target recognition → mendukung serangan presisi dengan analisis visual.  
+
+## Komponen Utama
+| Modul | Fungsi |
+|-------|--------|
+| Flight control AI | Navigasi jarak jauh |
+| Sensor fusion engine | Integrasi data multi-sensor |
+| Targeting support | Rekomendasi target strategis |
+
+---
+
 ## Konteks Penggunaan
 - **Lokasi/operasi:** Gaza, Lebanon, dan operasi lintas batas.  
 - **Unit/korps terkait:** Israeli Air Force (IAF).  
