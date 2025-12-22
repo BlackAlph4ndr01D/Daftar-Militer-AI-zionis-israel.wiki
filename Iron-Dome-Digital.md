@@ -62,7 +62,7 @@ Iron Dome Digital adalah lapisan perangkat lunak berbasis AI yang mengintegrasik
 
 ## Sumber
 - **Resmi:** Rafael Advanced Defense Systems, IDF statements  
-- **Media arus utama:** Haaretz, [The Times of Israel] (https://www.timesofisrael.com/spotlight/digital-iron-dome-ai-technology-countering-anti-israel-disinformation/), BBC, Al Jazeera  
+- **Media arus utama:** Haaretz, [The Times of Israel](https://www.timesofisrael.com/spotlight/digital-iron-dome-ai-technology-countering-anti-israel-disinformation/)  , BBC, Al Jazeera  
 - **NGO/riset:** Human Rights Watch, B’Tselem, RAND Corporation  
  
 
