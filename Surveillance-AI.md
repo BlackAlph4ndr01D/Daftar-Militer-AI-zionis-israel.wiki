@@ -18,7 +18,7 @@ Sistem yang mendeteksi lokasi suara tembakan atau aktivitas tertentu menggunakan
 [[Social Media AI]]
 Alat analisis media sosial untuk pemetaan jaringan dan identifikasi pola aktivitas.
 
-[[Pegasus]] [[Predator]] [[Iron Dome Digital]] [[Morpheus]] [[Gospel]]
+[[Pegasus]] [[Predator]] [[Iron Dome Digital]] [[Morpheus]]  
 
 [[Moderasi Bahasa Arab]]
  
