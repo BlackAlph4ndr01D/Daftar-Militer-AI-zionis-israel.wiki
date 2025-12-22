@@ -42,4 +42,5 @@ FiturMeta AndromedaProject NimbusPenyediaMeta (Facebook/Instagram)Google & Amazo
 
 Kesimpulan: Project Nimbus adalah "panggung" di mana semua teknologi AI tingkat tinggi (LLM, deteksi wajah, dan analisis data) dijalankan secara terintegrasi untuk memperkuat kontrol keamanan dan militer di wilayah Palestina.
 
- >> [[Strategic AI]] -- [[home]]
+ >> [[Strategic AI]] -- [[home]] >> Lihat juga [[Surveillance AI]] >>
+ [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
