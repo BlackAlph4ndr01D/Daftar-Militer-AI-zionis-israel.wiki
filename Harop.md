@@ -30,7 +30,30 @@
   - **Peluncuran:** dari kontainer/truk peluncur  
   - **Pemandu:** sensor EO/IR, pencari radar pasif  
 
+## AI Harop — Autonomous Targeting Module
+ 
+#  Fungsi & Kemampuan AI
+- **Target acquisition:**  
+  - Algoritma pencari radar pasif → mendeteksi emisi radar musuh.  
+  - Sensor EO/IR → identifikasi target visual sebelum tabrakan.  
+
+- **Autonomous strike logic:**  
+  - AI dapat mengunci target dan mengeksekusi serangan tanpa intervensi manusia langsung.  
+  - Memberikan opsi serangan presisi terhadap sistem radar atau target darat.  
+
+- **Loitering optimization:**  
+  - AI mengatur jalur patroli agar hemat energi.  
+  - Durasi terbang hingga 6 jam dengan jangkauan ±1.000 km.  
+
 ---
+
+## Komponen Utama (AI Modules)
+| Modul | Fungsi | Catatan |
+|-------|--------|---------|
+| **Radar seeker AI** | Mendeteksi emisi radar musuh | Fokus pada sistem pertahanan udara |
+| **EO/IR recognition** | Identifikasi target visual | Memberi opsi serangan presisi |
+| **Strike decision engine** | Menentukan kapan menabrak target | Tingkat otonomi tinggi, minim verifikasi manusia |
+| **Flight optimization** | Mengatur jalur patroli | Hemat energi, memperpanjang durasi loitering |
 
 ## Komponen Utama
 | Komponen | Fungsi | Catatan |
@@ -39,24 +62,22 @@
 | **EO/IR sensor** | Identifikasi target visual | Memberi opsi serangan presisi |
 | **Warhead** | Hulu ledak eksplosif | Menabrak target untuk menghancurkan |
 | **Launcher** | Kontainer peluncur | Bisa dipasang di truk atau kapal |
-
+ 
 ---
 
+## Dampak & Kritik
+- **Keunggulan:** kombinasi UAV pengintaian dan senjata kamikaze dengan AI otonom.  
+- **Kritik:** tingkat otonomi tinggi → risiko serangan tanpa verifikasi manusia.  
+- **Etika:** memperluas penggunaan AI dalam senjata kamikaze, menimbulkan perdebatan hukum humaniter.  
+- **Preseden:** salah satu sistem UAV kamikaze paling terkenal di dunia, diadopsi oleh beberapa negara.  
+
+---
+ 
 ## Konteks Penggunaan
 - **Lokasi/operasi:** Gaza, Lebanon, dan apartheid regional.  
 - **Unit/korps terkait:** Israeli Air Force (IAF).  
 - **Catatan verifikasi:** digunakan untuk menghancurkan radar musuh dan target darat.  
-
----
-
-## Dampak & Kritik
-- **Keunggulan:** kombinasi UAV pengintaian dan senjata kamikaze.  
-- **Kritik:** penggunaan di Gaza menimbulkan korban sipil.  
-- **Etika:** memperluas penggunaan loitering munition dalam konflik asimetris.  
-- **Preseden:** salah satu sistem UAV kamikaze paling terkenal di dunia, diadopsi oleh beberapa negara.  
-
----
-
+ 
 ## Sumber
 - [Wikipedia – IAI Harop](https://en.wikipedia.org/wiki/IAI_Harop)  
 - [Israel Aerospace Industries – Harop](https://www.iai.co.il/p/harop)  
