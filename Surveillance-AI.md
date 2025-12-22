@@ -18,6 +18,8 @@ Sistem yang mendeteksi lokasi suara tembakan atau aktivitas tertentu menggunakan
 [[Social Media AI]]
 Alat analisis media sosial untuk pemetaan jaringan dan identifikasi pola aktivitas.
 
+[[Pegasus]] [[Predator]]
+
 [[Moderasi Bahasa Arab]]
  
 >>  [[home]] << [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list) >> Lihat juga [[Psyops AI]] >>  
