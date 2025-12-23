@@ -39,9 +39,9 @@
 ---
 
 ## 📎 Fakta Hubungan dengan Palestina
-- **Penggunaan:** Z-MAG digunakan oleh IDF dalam operasi di Gaza dan Tepi Barat, terutama untuk mobilitas pasukan dan logistik ringan.  
-- **Fungsi di lapangan:** mendukung patroli, pengangkutan personel, dan operasi khusus di wilayah urban Palestina.  
-- **Kontroversi:** kehadiran Z-MAG memperkuat mobilitas militer Israel dalam konflik, sehingga dikaitkan dengan eskalasi operasi di Palestina.  
+- **Penggunaan:** Z-MAG digunakan oleh IDF dalam agresi militer di Gaza dan Tepi Barat, terutama untuk mobilitas pasukan dan logistik ringan.  
+- **Fungsi di lapangan:** mendukung patroli, pengangkutan personel, dan operasi khusus di wilayah yang dijajah Palestina.  
+- **Kontroversi:** kehadiran Z-MAG memperkuat mobilitas militer Israel dalam agresi militer, sehingga dikaitkan dengan Genosida Gaza dan penyerangan warga  Palestina di Tepi Barat.  
 - **Implikasi:** meningkatkan efisiensi IDF, tetapi menimbulkan kritik internasional terkait penggunaan kendaraan militer dalam operasi di wilayah pendudukan.  
 
 ---
