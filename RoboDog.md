@@ -31,9 +31,9 @@ Robodog (atau DogBot) adalah **robot anjing taktis berbasis AI** yang dikembangk
 | Sistem   | Fungsi Utama             | Integrasi AI/AR                  | Status |
 |----------|--------------------------|----------------------------------|--------|
 | **Robodog/DogBot** | Patroli, pengintaian, pelacakan terowongan | AI navigation, sensor GPR, modular payload | Uji coba & aktif |
-| Dogo     | Anti-teror urban         | Semi-otonom, Point & Shoot system | Aktif |
-| Amstaf   | Patroli & perlindungan   | AI, modular, operasi 48 jam       | Aktif |
-| Jaguar   | Patroli perbatasan       | Semi-otonom, bersenjata           | Aktif |
+| [[Dogo]]     | Anti-teror urban         | Semi-otonom, Point & Shoot system | Aktif |
+| [[Amstaf]]   | Patroli & perlindungan   | AI, modular, operasi 48 jam       | Aktif |
+| [[Jaguar]]   | Patroli perbatasan       | Semi-otonom, bersenjata           | Aktif |
 
 ---
 
