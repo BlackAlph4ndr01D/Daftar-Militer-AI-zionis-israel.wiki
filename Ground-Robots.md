@@ -11,7 +11,7 @@
 | [[Guardium]]    | Kendaraan otonom| Patroli dan pengintaian jarak jauh     | Kendali jarak jauh, semi-otonom                | Aktif, digunakan IDF |
 | [[Carmel]]      | Platform futuristik | Kendaraan tempur masa depan           | Integrasi AI, sistem otonom, konsep generasi baru | Prototipe, tahap pengembangan |
 | [[Amstaf]]      | UGV taktis      | Operasi urban, pengintaian             | Ringkas, fleksibel untuk kota                  | Aktif, digunakan IDF |
-| [[ARCAS]]       | Sistem senjata  | Dukungan infanteri                     | Senjata dipasang pada platform robotik         | Aktif, tahap uji coba |
+| [[ARCAS]] [[Dogo Robot]]       | Sistem senjata  | Dukungan infanteri                     | Senjata dipasang pada platform robotik         | Aktif, tahap uji coba |
 
 
 >> [[home]] << >> [[Air Defense Systems]] << [[Drone Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
