@@ -30,7 +30,7 @@
 - **[[Project Maven]]** → fokus pada citra & video, terutama untuk deteksi target militer.  
 - **[[Palantir Gotham]]** → menghubungkan data besar dari berbagai sumber untuk intelijen.  
 - **[[Anduril]]** → eksekusi lapangan dengan sensor & drone otonom.  
-- **Sinergi:** NVIDIA (komputasi), Meta (informasi sosial), Google/Amazon (cloud), [[Palantir]] (analisis), Anduril (eksekusi).  
+- **Sinergi:** NVIDIA (komputasi), Meta (informasi sosial), Google/Amazon (cloud), [[Palantir Gotham]] (analisis), [[Anduril]] (eksekusi).  
 - **[[MOderasi Bahasa Arab]]**
 
 ---
