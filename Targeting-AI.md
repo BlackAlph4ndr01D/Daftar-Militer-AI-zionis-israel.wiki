@@ -54,13 +54,7 @@
 - Sinergi antara **militer dan industri startup** semakin kuat setelah konflik regional.  
 - Israel bertransformasi dari “cyber nation” menjadi “defense-tech nation”.  
 
----
  
-## 📎 Catatan Objektif
-- Israel semakin **memusatkan AI sebagai inti strategi militer**.  
-- Fokus pada **autonomi, integrasi sensor, dan senjata energi**.  
-- Hubungan dengan Palestina: teknologi ini diuji dan digunakan dalam agresi militer  di Gaza & Tepi Barat, menimbulkan kritik internasional.  
-
 ---
 
 👉 Jadi, kategori sistem AI pertahanan kini berkembang ke arah **AI Brigade, senjata hipersonik, drone hidrogen, dan laser defense**, dengan dukungan ekosistem startup dan kolaborasi internasional.  
