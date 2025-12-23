@@ -18,7 +18,7 @@
 | **[[Iron Beam Lite]]** | Versi ringan Iron Beam            | Laser jarak dekat untuk UAV & roket kecil      | AI compact targeting      | Konsep / uji coba |
 | **[[Iron Beam Naval]]**| Versi kapal Iron Beam             | Pertahanan laser berbasis kapal                |  AI naval integration       | Dalam pengembangan |
 | **[[C-Dome]]**         | Naval Iron Dome                   | Intersep roket & rudal dari kapal              |  AI battle management       | Aktif (Israel Navy) |
-| **[[C-Dome]] Advanced**| Versi upgrade C-Dome              | Kapabilitas multi-layer di laut                | AI sensor fusion          | Dalam pengembangan |
+| **[[C-Dome Advanced]]**| Versi upgrade C-Dome              | Kapabilitas multi-layer di laut                | AI sensor fusion          | Dalam pengembangan |
 | **[[Spyder]]**         | SAM jarak pendek/menengah         | Intersep pesawat, UAV, rudal jelajah           | AI command & control      | Aktif (Israel, ekspor) |
 | **[[Spyder All-Weather]]** | Versi cuaca ekstrem           | Operasi penuh di segala kondisi cuaca          | AI adaptive radar         | Aktif |
 | **[[SkySonic]]**       | Anti-hipersonik interceptor       | Intersep rudal hipersonik                      | AI hypersonic tracking    | Dalam pengembangan |
