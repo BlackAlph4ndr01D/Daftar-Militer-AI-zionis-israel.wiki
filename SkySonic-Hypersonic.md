@@ -16,4 +16,4 @@ SkySonic direncanain buat konflik Gaza yang meluas:
 - Respons ke rudal Fattah Iran yang dukung Gaza, dipake di perang 2023-2025 buat lindungin Israel dari eskalasi regional.
 - Bakal integrasi dengan David's Sling buat nahan rudal cepet, hemat dan efektif lawan ancaman baru.
    
- [[home]]
+ [[home]] >>  [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
