@@ -10,9 +10,9 @@ MAGNI adalah micro unmanned aerial system (UAS) multi-rotor yang dikembangin ole
 #### Detail Teknis Utama
 - **Desain Drone**: Multi-rotor VTOL dengan payload day/night camera, massa ringan (sekitar 3 kg), dan bisa loiter sampe 30 menit. Bisa diluncurkan dari kendaraan tempur tanpa persiapan panjang.
 - **Jarak dan Ketinggian**: Jangkauan 500 m (urban) sampe 1,5 km (terbuka), ketinggian sampe 1.200 m (4000 ft), kecepatan max 40 km/h.
-- **Komponen Pendukung**: Kamera EO/IR, pusat komando portable, dan integrasi dengan kendaraan. Sistem ini rugged, tahan cuaca, dan bisa swarm (banyak drone sekaligus).
+- **Komponen Pendukung**: Kamera EO/IR, pusat komando portable, dan integrasi dengan kendaraan. Sistem ini rugged, tahan cuaca, dan bisa swarm (banyak drone sekaligus).  tapi gak tahan mujahidin...hehehehe 
 
-## **Integrasi AI**: MAGNI pake AI buat navigasi otomatis, deteksi ancaman real-time, dan analisis gambar. Ini tingkatkan kemampuan di lingkungan rumit kayak kota Gaza.
+## **Integrasi AI**: MAGNI pake AI buat navigasi otomatis, deteksi ancaman real-time, dan analisis gambar. Ini tingkatkan kemampuan di lingkungan 'rumit" seperti kota Gaza.
 
 #### Sejarah Pengembangan
 Pengembangan mulai sekitar 2019 oleh Elbit Systems buat IDF, diumumin sebagai tool transform kendaraan jadi platform intel. Versi MAGNI-X (upgrade VTOL) diperkenalin 2023, dan di 2025 diekspor ke Austria (315 unit senilai jutaan dolar) dan Inggris. Ini kolaborasi dengan IDF buat misi urban, fokus ke autonomy buat kurangi beban soldier.
