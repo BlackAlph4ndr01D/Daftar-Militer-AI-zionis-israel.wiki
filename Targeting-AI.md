@@ -14,8 +14,16 @@
 
   IDF membentuk “AI Brigade” untuk mengonsolidasikan semua unit AI, mempercepat integrasi teknologi otonom, dan menguji senjata baru seperti sistem anti-laser, drone hidrogen, serta rudal hipersonik SkySonic. Israel juga memperkuat kolaborasi dengan AS dalam keamanan rantai pasok AI.**  
 
+## 📊 Ringkasan  
+| Bidang                | Inovasi Terbaru (2025)                  | Dampak |
+|------------------------|------------------------------------------|--------|
+| **[[AI Brigade]]**         | Konsolidasi unit AI IDF                 | Efisiensi & skala operasi |
+| **Senjata AI baru**    | [[Anti-Laser]] Laser defense, drone hidrogen [[Drone Raider]], [[SkySonic]] | Teknologi generasi berikut |
+| **Kolaborasi AS**      | Keamanan rantai pasok AI                | Perlindungan data & algoritma |
+| **Defense-Tech Startups** | Integrasi langsung ke IDF            | Inovasi cepat di medan tempur |
+ 
 ---
-
+ 
 ## 🔥 Perkembangan Terbaru (2025)
 
  1. **AI Brigade – Divisi Bina**
@@ -47,19 +55,7 @@
 - Israel bertransformasi dari “cyber nation” menjadi “defense-tech nation”.  
 
 ---
-
-## 📊 Ringkasan Tren
-| Bidang                | Inovasi Terbaru (2025)                  | Dampak |
-|------------------------|------------------------------------------|--------|
-| **[[AI Brigade]]**         | Konsolidasi unit AI IDF                 | Efisiensi & skala operasi |
-| **Senjata AI baru**    | [[Anti-Laser]] Laser defense, drone hidrogen [[Drone Raider]], [[SkySonic]] | Teknologi generasi berikut |
-| **Kolaborasi AS**      | Keamanan rantai pasok AI                | Perlindungan data & algoritma |
-| **Defense-Tech Startups** | Integrasi langsung ke IDF            | Inovasi cepat di medan tempur |
-
-  
-
----
-
+ 
 ## 📎 Catatan Objektif
 - Israel semakin **memusatkan AI sebagai inti strategi militer**.  
 - Fokus pada **autonomi, integrasi sensor, dan senjata energi**.  
