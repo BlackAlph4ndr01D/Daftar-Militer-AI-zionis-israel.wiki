@@ -24,6 +24,8 @@ Drone kecil untuk operasi infanteri, dirancang untuk mobilitas tinggi dan pengin
  [[MAGNI]]
 Drone mini untuk operasi taktis dengan kemampuan swarm.
 
+[[Hermes 900]] Drone untuk pengintaian, pengawasan, dan serangan
+
  [[Viper]]
 Drone kecil untuk pengintaian jarak dekat.
 
