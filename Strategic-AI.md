@@ -2,31 +2,45 @@
 
 ---
 
- [[Unit 8200 LLM]]
-Model bahasa besar yang digunakan untuk analisis intelijen dalam skala besar.
- 
- [[Project Maven]]
-Program analitik berbasis AI untuk pengolahan citra dan video.
+# Tabel Komparatif Sistem Intelijen & Pertahanan AI
 
- [[Palantir Gotham]]
-Platform analitik data besar yang digunakan untuk intelijen dan operasi keamanan.
+| Sistem / Program       | Jenis / Kategori                  | Fungsi Utama                                      | Integrasi AI / Teknologi | Status Operasional |
+|------------------------|-----------------------------------|--------------------------------------------------|--------------------------|--------------------|
+| **[[Unit 8200 LLM]]**      | Model bahasa besar (Israel)       | Analisis intelijen skala besar, pemrosesan data teks | LLM + NLP AI             | Aktif (IDF) |
+| **[[Project Maven]]**      | Program analitik (AS)             | Pengolahan citra & video untuk deteksi target     | Computer Vision + ML      | Aktif (DoD AS) |
+| **[[Palantir Gotham]]**    | Platform analitik data besar      | Analisis intelijen, operasi keamanan, integrasi data | Big Data + AI analytics   | Aktif (AS, sekutu) |
+| **[[Anduril]] (Lattice)**  | Sistem AI & sensor pertahanan     | Pengawasan perbatasan, drone otonom, sensor fusion | AI sensor + autonomous ops | Aktif (AS, sekutu) |
 
- [[Anduril]]
-Sistem AI dan sensor untuk pertahanan perbatasan dan pengawasan.
+---
 
-===
- ## Sinergi Teknologi: Hubungan Terakhir
- Melihat gambaran besar dari semua teknologi : 
+# Sinergi Teknologi: Hubungan Terakhir
 
-1. NVIDIA: Menyediakan daya komputasi (GPU) untuk melatih AI.
+| Teknologi / Platform         | Peran dalam Ekosistem AI Pertahanan |
+|------------------------------|--------------------------------------|
+| **NVIDIA**                   | Menyediakan daya komputasi (GPU) untuk melatih model AI besar |
+| **Meta [[Andromeda]]**           | Mengontrol arus informasi & data sosial, analisis pola komunikasi |
+| **Google/Amazon [[Project Nimbus]]** | Menyediakan infrastruktur cloud untuk penyimpanan & pemrosesan data intelijen |
+| **[[Palantir Gotham]]**          | Menganalisis data intelijen untuk menemukan target strategis |
+| **[[Anduril]] (Lattice)**        | Mengeksekusi penargetan dengan drone & sensor otonom di lapangan |
 
-2. Meta [[Andromeda]]: Mengontrol arus informasi dan data sosial.
+---
 
-3. Google/Amazon [[Project Nimbus]]: Menyediakan infrastruktur penyimpanan data (Cloud).
+## 📎 Catatan Objektif
+- **[[Unit 8200 LLM]]** → fokus pada analisis teks & komunikasi dalam skala besar.  
+- **[[Project Maven]]** → fokus pada citra & video, terutama untuk deteksi target militer.  
+- **[[Palantir Gotham]]** → menghubungkan data besar dari berbagai sumber untuk intelijen.  
+- **[[Anduril]]** → eksekusi lapangan dengan sensor & drone otonom.  
+- **Sinergi:** NVIDIA (komputasi), Meta (informasi sosial), Google/Amazon (cloud), [[Palantir]] (analisis), Anduril (eksekusi).  
+- **[[MOderasi Bahasa Arab]]**
 
-4. [[Palantir Gotham]] : Menganalisis data intelijen untuk menemukan target.
+---
 
-5. [[Anduril]] (Lattice): Mengeksekusi penargetan tersebut dengan drone dan sensor otonom di lapangan.
+## 📚 Sumber
+- [US Department of Defense – Project Maven](https://www.defense.gov)  
+- [Palantir Gotham Official](https://www.palantir.com/platforms/gotham)  
+- [Anduril Industries – Lattice AI](https://www.anduril.com)  
+- [NVIDIA AI Defense Applications](https://www.nvidia.com)  
+- [Project Nimbus – Google/Amazon Cloud](https://www.haaretz.com/israel-news/project-nimbus)  
 
 
 >> [[home]] <<  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list) Lihat juga >>  [[Psyops AI]]
