@@ -2,22 +2,18 @@
 
 ---
 
-## [[RoBattle]]
-UGV modular untuk operasi tempur, dapat dipasangi berbagai payload.
+# Tabel Komparatif Ground Robots / UGV
 
-## [[Jaguar]]
-Robot patroli bersenjata yang digunakan untuk pengawasan perbatasan.
+| Nama Sistem | Kategori        | Fungsi Utama                           | Karakteristik Khusus                          | Status Operasional |
+|-------------|-----------------|----------------------------------------|-----------------------------------------------|--------------------|
+| [[RoBattle]]    | UGV modular     | Operasi tempur, dukungan infanteri     | Modular, bisa dipasangi berbagai payload       | Aktif, digunakan IDF |
+| [[Jaguar]]      | Robot patroli   | Pengawasan perbatasan, keamanan        | Bersenjata, otonom untuk patroli               | Aktif, digunakan di perbatasan Gaza |
+| [[Guardium]]    | Kendaraan otonom| Patroli dan pengintaian jarak jauh     | Kendali jarak jauh, semi-otonom                | Aktif, digunakan IDF |
+| [[Carmel]]      | Platform futuristik | Kendaraan tempur masa depan           | Integrasi AI, sistem otonom, konsep generasi baru | Prototipe, tahap pengembangan |
+| [[Amstaf]]      | UGV taktis      | Operasi urban, pengintaian             | Ringkas, fleksibel untuk kota                  | Aktif, digunakan IDF |
+| [[ARCAS]]       | Sistem senjata  | Dukungan infanteri                     | Senjata dipasang pada platform robotik         | Aktif, tahap uji coba |
 
-## [[Guardium]]
-Kendaraan otonom untuk patroli dan pengintaian jarak jauh.
 
-## [[Carmel]]
-Platform kendaraan tempur masa depan dengan integrasi AI dan sistem otonom.
+>> [[home]] << >> [[Air Defense Systems]] << [[Drone Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel]
 
-## [[Amstaf]]
-UGV taktis untuk operasi urban dan pengintaian.
-
-## [[ARCAS]]
-Sistem senjata yang dipasang pada platform robotik untuk dukungan infanteri.
-
->> [[home]] <<
+(https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
