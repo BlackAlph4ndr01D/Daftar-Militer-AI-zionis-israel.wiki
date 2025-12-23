@@ -14,7 +14,9 @@ Pengembangan mulai dari C-Dome di 2014, versi advanced diumumin sebagai upgrade 
 #### Penggunaan dalam Konflik
 C-Dome Advanced dipake di konflik Gaza dan laut:
 - Pertama kali operasional: April 2024, intercept drone di Laut Merah dari Houthi dukung Gaza.
-- Di akhir 2025, bantu lindungin kapal Israel dari eskalasi Gaza, termasuk serangan Houthi. Hemat dan efektif lawan ancaman murah kayak drone Hamas.
+- Di akhir 2025, bantu lindungin kapal Israel dari eskalasi Gaza, termasuk serangan Houthi. Hemat dan efektif lawan ancaman  drone Hamas.
+
+>> [[home]]  >> [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
 
 Untuk visual komponen C-Dome Advanced (peluncur rudal dan radar):
 <img width="696" height="521" alt="Screenshot 2025-12-18 7 33 11 PM" src="https://github.com/user-attachments/assets/68068544-58d9-4e8f-902b-2d5eeccd7bf6" />
