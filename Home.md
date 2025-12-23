@@ -2,7 +2,7 @@
  
 ## Hubungan dengan PALESTINA: teknologi militer AI zionist israel  di uji-coba dan juga digunakan dalam agresi militer di Gaza & Tepi Barat (genosida dan pencaplokan wilayah Palestina). Penggunaan Militer AI ini, dipandang bukan  sebagai inovasi, tetapi juga sebagai **alat perang yang curang**. 
 
-# Sehingga menimbulkan **kritik internasional** karena dianggap memperkuat penjajahan zionist Israel dengan mengunakan militer dengan cara yang **tidak adil terhadap rakyat Palestina**.
+ * Sehingga menimbulkan **kritik internasional** karena dianggap memperkuat penjajahan zionist Israel dengan mengunakan militer dengan cara yang **tidak adil terhadap rakyat Palestina**.
  
  >> 📎 Catatan  : 
 * Zionist Israel semakin **memusatkan AI sebagai inti strategi militer**.  
