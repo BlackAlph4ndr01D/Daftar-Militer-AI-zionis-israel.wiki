@@ -1,8 +1,8 @@
-  Kategori ini mencakup kendaraan darat otonom dan robot tempur yang digunakan untuk patroli, pengintaian, dan dukungan operasi.
+## Kategori ini mencakup kendaraan darat otonom dan robot tempur yang digunakan untuk patroli, pengintaian, dan dukungan operasi.
 
 ---
 
-# Tabel Komparatif Ground Robots / UGV
+ Tabel Komparatif Ground Robots / UGV
 
 | Nama Sistem | Kategori        | Fungsi Utama                           | Karakteristik Khusus                          | Status Operasional |
 |-------------|-----------------|----------------------------------------|-----------------------------------------------|--------------------|
