@@ -20,6 +20,6 @@ RoBattle dipake di konflik Gaza buat misi tempur urban:
 - Di perang Gaza 2023-2025, dipake IDF buat eksplor terowongan Hamas, logistik di area bahaya, dan lindungin pasukan. Bagian dari "first robotics war" di Gaza, bantu kurangi korban soldier.
 - Efektif lawan ancaman murah, tapi kritik dari HRW sebagai automate perang yang tingkatkan korban sipil.
 
->> [[home]]  >> [[Air Defense Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
+>> [[home]]  >> [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
  
 <img width="785" height="181" alt="Screenshot 2025-12-23 2 36 09 PM" src="https://github.com/user-attachments/assets/5ae0d478-b65e-4511-b650-806bcc220eeb" />
