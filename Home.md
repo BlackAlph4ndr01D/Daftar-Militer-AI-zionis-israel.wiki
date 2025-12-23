@@ -18,7 +18,18 @@ melainkan bagian dari proyek kolonial dan penghapusan etnis.
 *  Wiki ini berisi penjelasan  untuk setiap kategori dan sistem AI militer Israel yang didokumentasikan dalam repository. Semua informasi berasal dari sumber terbuka dan tidak memuat detail teknis, operasional, atau informasi sensitif.
 
 ## Kategori
-  [[Air Defense Systems]] >> [[Drone Systems]] >> [[Ground Robots]] >> [[Surveillance AI]] >>[[Targeting AI]] >>  [[Strategic AI]]  >>  [[PsyOps AI]]
+ # Tabel Komparatif Sistem Pertahanan & AI
+
+| Kategori             | Nama Sistem     | Fungsi Utama                                | Karakteristik Khusus                        | Status Operasional |
+|----------------------|-----------------|---------------------------------------------|---------------------------------------------|--------------------|
+| [[Air Defense Systems]]  | Iron Dome       | Pertahanan udara jarak pendek                | Intersep roket/artileri dengan rudal Tamir   | Aktif, digunakan luas di Israel |
+| [[Drone Systems]]        | Hermes 900      | Pengintaian, pengawasan, serangan            | UAV MALE, endurance >30 jam, multi-sensor    | Aktif, diekspor ke berbagai negara |
+| [[Ground Robots]]        | Dogo Robot      | Operasi urban, dukungan infanteri            | Robot kecil bersenjata, kendali jarak jauh   | Aktif, digunakan IDF |
+| [[Surveillance AI]]      | Skystar System  | Pengawasan udara dengan balon tethered       | AI analisis video real-time                  | Aktif, digunakan di Gaza |
+| [[Targeting AI]]         | Fire Weaver     | Sistem targeting jaringan                    | AI integrasi sensor & senjata, real-time     | Aktif, digunakan IDF |
+| [[Strategic AI]]         | C4I Systems     | Komando, kontrol, komunikasi, intelijen      | AI integrasi data multi-domain               | Aktif, backbone militer Israel |
+| [[PsyOps AI]]            | Advanced PsyOps | Operasi psikologis & propaganda digital      | AI analisis media sosial, kampanye otomatis  | Aktif, digunakan dalam operasi informasi |
+
  
 ## Catatan 
 - [[Tentang Wiki Ini]]
