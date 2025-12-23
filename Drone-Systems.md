@@ -1,36 +1,23 @@
   
-Kategori ini mencakup UAV, loitering munitions, dan sistem drone otonom yang digunakan dalam operasi militer Israel.
+Kategori ini mencakup UAV, loitering munitions, dan sistem drone otonom yang digunakan dalam agresi militer Israel di Palestina khususnya di Gaza dan Tepi Barat.
 
 ---
 
- [[Heron TP]]
-UAV kelas MALE (Medium Altitude Long Endurance) yang digunakan untuk pengawasan jarak jauh dan misi intelijen.
- 
-  [[Orbiter 4]]
-Drone taktis dengan kemampuan lepas landas cepat dan durasi terbang panjang.
+ # Tabel Komparatif Sistem Drone
 
- [[Harop]]
-Loitering munition yang dapat mencari target secara mandiri sebelum melakukan serangan.
+| Nama Sistem   | Kategori                        | Fungsi Utama                                | Karakteristik Khusus                  |
+|---------------|---------------------------------|---------------------------------------------|---------------------------------------|
+| [[Heron TP]]      | UAV MALE (Medium Altitude Long Endurance) | Pengawasan jarak jauh, intelijen             | Endurance tinggi, misi strategis       |
+| [[Orbiter 4]]     | Drone taktis                    | Lepas landas cepat, pengawasan               | Durasi terbang panjang, fleksibel      |
+| [[Harop]]         | Loitering munition              | Cari target mandiri, serangan                | Kamikaze drone, target otomatis        |
+| [[SkyStriker]]    | Loitering munition ringan       | Serangan presisi                             | Ringan, dirancang untuk misi akurat    |
+| [[Rotem]]         | Quadcopter bersenjata           | Operasi urban                                | VTOL, senjata onboard untuk kota       |
+| [[FireFly]]       | Drone kecil infanteri           | Mobilitas tinggi, pengintaian                | Portable, mendukung unit infanteri     |
+| [[MAGNI]]         | Drone mini swarm                | Operasi taktis swarm                         | Bisa beroperasi dalam kelompok besar   |
+| [[Hermes 900]]    | UAV MALE                        | Pengintaian, pengawasan, serangan            | Endurance >30 jam, multi-sensor        |
+| [[Viper]]         | Drone kecil                     | Pengintaian jarak dekat                      | Ringkas, jarak pendek                  |
+| [[Eiten]]         | Sistem drone baru               | Pengawasan, dukungan tempur                  | Generasi terbaru, masih dikembangkan   |
 
- [[SkyStriker]]
-Loitering munition ringan yang dirancang untuk misi presisi.
-
- [[Rotem]]
-Drone quadcopter bersenjata yang digunakan untuk operasi urban.
-
- [[FireFly]]
-Drone kecil untuk operasi infanteri, dirancang untuk mobilitas tinggi dan pengintaian.
-
- [[MAGNI]]
-Drone mini untuk operasi taktis dengan kemampuan swarm.
-
-[[Hermes 900]] Drone untuk pengintaian, pengawasan, dan serangan
-
- [[Viper]]
-Drone kecil untuk pengintaian jarak dekat.
-
- [[Eiten]]
-Sistem drone baru yang dikembangkan untuk operasi pengawasan dan dukungan tempur.
 
 >> [[home]] << [[Air Defense Systems]] >> [[Surveillance AI]] >> [[Strategic AI]] >> [[Psyops AI]]
 
