@@ -14,6 +14,5 @@
 | [[ARCAS]]       | Sistem senjata  | Dukungan infanteri                     | Senjata dipasang pada platform robotik         | Aktif, tahap uji coba |
 
 
->> [[home]] << >> [[Air Defense Systems]] << [[Drone Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel]
+>> [[home]] << >> [[Air Defense Systems]] << [[Drone Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
 
-(https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
