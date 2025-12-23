@@ -4,6 +4,19 @@
 * Zionist Israel semakin **memusatkan AI sebagai inti strategi militer**.  
 
 ## Hubungan dengan Palestina: teknologi ini diuji dan digunakan dalam agresi militer  di Gaza & Tepi Barat, menimbulkan kritik internasional.  
+ 
+## Kategori
+ # Tabel Komparatif Sistem Pertahanan & AI
+
+| Kategori             | Nama Sistem     | Fungsi Utama                                | Karakteristik Khusus                        | Status Operasional |
+|----------------------|-----------------|---------------------------------------------|---------------------------------------------|--------------------|
+| [[Air Defense Systems]]  | Iron Dome       | Pertahanan udara jarak pendek                | Intersep roket/artileri dengan rudal Tamir   | Aktif, digunakan luas di Israel |
+| [[Drone Systems]]        | Hermes 900      | Pengintaian, pengawasan, serangan            | UAV MALE, endurance >30 jam, multi-sensor    | Aktif, diekspor ke berbagai negara |
+| [[Ground Robots]]        | Dogo Robot      | Operasi urban, dukungan infanteri            | Robot kecil bersenjata, kendali jarak jauh   | Aktif, digunakan IDF |
+| [[Surveillance AI]]      | Skystar System  | Pengawasan udara dengan balon tethered       | AI analisis video real-time                  | Aktif, digunakan di Gaza |
+| [[Targeting AI]]         | Fire Weaver     | Sistem targeting jaringan                    | AI integrasi sensor & senjata, real-time     | Aktif, digunakan IDF |
+| [[Strategic AI]]         | C4I Systems     | Komando, kontrol, komunikasi, intelijen      | AI integrasi data multi-domain               | Aktif, backbone militer Israel |
+| [[PsyOps AI]]            | Advanced PsyOps | Operasi psikologis & propaganda digital      | AI analisis media sosial, kampanye otomatis  | Aktif, digunakan dalam operasi informasi |
 
 * Dokumentasi ini disusun untuk menyoroti penggunaan sistem AI militer Israel 
 yang secara nyata diarahkan pada praktik penghapusan etnis terhadap rakyat Palestina. 
@@ -21,19 +34,6 @@ melainkan bagian dari proyek kolonial dan penghapusan etnis.
 *  Wiki ini berisi penjelasan  untuk setiap kategori dan sistem AI militer Israel yang didokumentasikan dalam repository. Semua informasi berasal dari sumber terbuka dan tidak memuat detail teknis, operasional, atau informasi sensitif.
 
 * Zionist ISrael yang berkolaborasi dengan Amerika Serikat, saat ini fokus pada **autonomi, integrasi sensor, dan senjata energi**. Bahwa autonomi, sensor, dan senjata energi bukan sekadar konsep teknologi, melainkan sudah menjadi alat nyata dalam agresi militer pasukan zionist Israel [IDF] di Gaza dan Tepi Barat, yang menggunakan militer sebagai senjata penjajahan Israel sekaligus memicu kritik Internasioal.
-
-## Kategori
- # Tabel Komparatif Sistem Pertahanan & AI
-
-| Kategori             | Nama Sistem     | Fungsi Utama                                | Karakteristik Khusus                        | Status Operasional |
-|----------------------|-----------------|---------------------------------------------|---------------------------------------------|--------------------|
-| [[Air Defense Systems]]  | Iron Dome       | Pertahanan udara jarak pendek                | Intersep roket/artileri dengan rudal Tamir   | Aktif, digunakan luas di Israel |
-| [[Drone Systems]]        | Hermes 900      | Pengintaian, pengawasan, serangan            | UAV MALE, endurance >30 jam, multi-sensor    | Aktif, diekspor ke berbagai negara |
-| [[Ground Robots]]        | Dogo Robot      | Operasi urban, dukungan infanteri            | Robot kecil bersenjata, kendali jarak jauh   | Aktif, digunakan IDF |
-| [[Surveillance AI]]      | Skystar System  | Pengawasan udara dengan balon tethered       | AI analisis video real-time                  | Aktif, digunakan di Gaza |
-| [[Targeting AI]]         | Fire Weaver     | Sistem targeting jaringan                    | AI integrasi sensor & senjata, real-time     | Aktif, digunakan IDF |
-| [[Strategic AI]]         | C4I Systems     | Komando, kontrol, komunikasi, intelijen      | AI integrasi data multi-domain               | Aktif, backbone militer Israel |
-| [[PsyOps AI]]            | Advanced PsyOps | Operasi psikologis & propaganda digital      | AI analisis media sosial, kampanye otomatis  | Aktif, digunakan dalam operasi informasi |
 
  
 ## Catatan 
