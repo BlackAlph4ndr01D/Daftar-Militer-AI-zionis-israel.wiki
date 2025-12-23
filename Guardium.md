@@ -4,7 +4,8 @@ Guardium adalah unmanned ground vehicle (UGV) autonomous yang dikembangin oleh G
 
 // sumber :
 [defensenews](https://www.defensenews.com/unmanned/2022/06/17/elbit-unveils-new-armed-robotic-vehicle-that-israel-will-test-in-2023/)
-[tradoc](https://odin.tradoc.army.mil/WEG/Asset/46bde755c68a993980ead2dd5a01fcb8
+
+[tradoc](https://odin.tradoc.army.mil/WEG/Asset/46bde755c68a993980ead2dd5a01fcb8)
 [armyrecognition](https://armyrecognition.com/military-products/army/unmanned-systems/unmanned-ground-vehicles/guardium-ugv-israel-uk)
 
 #### Detail Teknis Utama
