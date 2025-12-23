@@ -18,9 +18,9 @@ Eitan (juga dikenal sebagai Heron TP) adalah unmanned aerial vehicle (UAV) mediu
 Pengembangan mulai sebagai evolusi Heron series di 2000-an, operasional pertama 2010 di IDF. Di 2025, Eitan lagi diekspor dan upgrade buat misi lebih panjang, termasuk di perang 'Iron Swords' 2023. Ini kolaborasi IAI dengan IDF, fokus ke MALE UAS buat intel gathering dan strike.
 
 #### Penggunaan dalam Konflik
-Eitan dipake di konflik Gaza buat reconnaissance dan strike:
-- Di perang Gaza 2023-2025, bantu intel gathering dan surveillance di area urban, termasuk deteksi terowongan Hamas. Keluarga Heron punya impact krusial di 'Iron Swords' War.
-- Efektif lawan ancaman murah, tapi kritik dari HRW sebagai bagian automate perang yang tingkatkan korban sipil.
+Eitan dipake di Genosida Gaza buat reconnaissance dan strike:
+- Di Genosida Gaza 2023-2025, bantu intel gathering dan surveillance di area urban, termasuk deteksi terowongan Hamas. Keluarga Heron punya impact krusial di 'Iron Swords' War.
+- Efektif lawan ancaman Hamas, tapi kritik dari HRW sebagai bagian automate perang yang tingkatkan korban sipil.
  
 >> [[home]] << [[Drone Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
 
