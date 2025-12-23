@@ -22,6 +22,6 @@ FireFly dipake di Genosida Gaza buat serangan presisi:
 - Di  Gaza 2023-2025, dipake soldier IDF buat narget Hamas di bangunan dan terowongan, termasuk agresi militer di Gaza City.
 - Efektif lawan ancaman  drone Hamas, tapi kritik dari HRW sebagai automate pembunuhan sipil di area padat.
 
->> [[home]] [[Strategic AI]] [[Psyops AI]]
+>> [[home]] << [[Drone Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
  
 <img width="264" height="203" alt="Screenshot 2025-12-23 11 31 08 AM" src="https://github.com/user-attachments/assets/92dbf640-2373-4158-a0e7-2c6bbbe39305" />
