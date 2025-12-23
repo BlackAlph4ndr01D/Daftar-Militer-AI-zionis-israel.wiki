@@ -1,9 +1,9 @@
 # Zionist Israel Military AI Systems — Public Documentation >> [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
  
-## 📎 Catatan  : 
-- Israel semakin **memusatkan AI sebagai inti strategi militer**.  
-- Fokus pada **autonomi, integrasi sensor, dan senjata energi**.  
-- Hubungan dengan Palestina: teknologi ini diuji dan digunakan dalam agresi militer  di Gaza & Tepi Barat, menimbulkan kritik internasional.  
+#  📎 Catatan  : 
+* Zionist Israel semakin **memusatkan AI sebagai inti strategi militer**.  
+
+## Hubungan dengan Palestina: teknologi ini diuji dan digunakan dalam agresi militer  di Gaza & Tepi Barat, menimbulkan kritik internasional.  
 
 * Dokumentasi ini disusun untuk menyoroti penggunaan sistem AI militer Israel 
 yang secara nyata diarahkan pada praktik penghapusan etnis terhadap rakyat Palestina. 
@@ -19,6 +19,8 @@ melainkan bagian dari proyek kolonial dan penghapusan etnis.
  dan digunakan dalam konteks nyata. Fokus utama diarahkan pada penggunaannya terhadap masyarakat  sipil Palestina, terutama di Gaza dan Tepi Barat serta keterkaitannya dengan laboratorium senjata yang terus bereksperimen dengan teknologi baru. 
  
 *  Wiki ini berisi penjelasan  untuk setiap kategori dan sistem AI militer Israel yang didokumentasikan dalam repository. Semua informasi berasal dari sumber terbuka dan tidak memuat detail teknis, operasional, atau informasi sensitif.
+
+* Zionist ISrael yang berkolaborasi dengan Amerika Serikat, saat ini fokus pada **autonomi, integrasi sensor, dan senjata energi**. Bahwa autonomi, sensor, dan senjata energi bukan sekadar konsep teknologi, melainkan sudah menjadi alat nyata dalam agresi militer pasukan zionist Israel [IDF] di Gaza dan Tepi Barat, yang menggunakan militer sebagai senjata penjajahan Israel sekaligus memicu kritik Internasioal.
 
 ## Kategori
  # Tabel Komparatif Sistem Pertahanan & AI
