@@ -11,7 +11,8 @@ FireFly adalah micro loitering munition drone (drone kamikaze kecil) yang dikemb
 - **Desain Drone**: Drone kecil (panjang 15 cm, massa 400 gram), dengan hulu ledak 350 gram high-explosive. Quadcopter yang bisa loiter (menggantung) sampe 15 menit, dan nabrak target seperti kamikaze.
 - **Jarak dan Ketinggian**: Jangkauan 500 meter (versi urban) sampe 1,5 km (area terbuka), ketinggian sampe 300 meter, kecepatan 18 km/jam.
 - **Komponen Pendukung**: Kamera full-color, pusat komando portable, dan sistem navigasi. Bisa diluncurkan dari tabung, tahan angin dan hujan.
-- **Integrasi AI**: FireFly pake AI buat tracking target real-time, prediksi gerak, dan identifikasi otomatis. Ini tingkatkan presisi di lingkungan rumit kayak kota Gaza.
+
+## **Integrasi AI**: FireFly pake AI buat tracking target real-time, prediksi gerak, dan identifikasi otomatis. Ini tingkatkan presisi di lingkungan rumit kayak kota Gaza.
 
 #### Sejarah Pengembangan
 Pengembangan mulai 2018 sebagai kolaborasi Rafael dengan pasukan Zionist Israel (IDF), operasional pertama 2023 di Genosida Gaza. Di 2025, lagi upgrade buat kemampuan swarm (banyak drone sekaligus), dan ekspor ke negara sekutu. Ini bagian dari tren micro drone buat perang urban.
