@@ -3,8 +3,8 @@
 MAGNI adalah micro unmanned aerial system (UAS) multi-rotor yang dikembangin oleh Elbit Systems (Israel). Ini drone kecil VTOL (vertical takeoff and landing) yang fully autonomous, dirancang buat reconnaissance jarak pendek di area urban, seperti intel gathering dari combat vehicle. MAGNI bagian dari arsenal UAS taktis Israel, efektif buat operasi darat di konflik kayak Gaza, dengan kemampuan deploy cepet dan lindungin soldier dari risiko.
 
 //sumber :
-[army-technology](https://www.army-technology.com/projects/magni-multi-rotor-micro-uas/
-[defensenews](https://www.defensenews.com/unmanned/2023/01/13/elbit-to-supply-british-army-with-magni-x-drones/
+[army-technology](https://www.army-technology.com/projects/magni-multi-rotor-micro-uas/)
+[defensenews](https://www.defensenews.com/unmanned/2023/01/13/elbit-to-supply-british-army-with-magni-x-drones/)
 [nationalinterest](https://nationalinterest.org/blog/buzz/meet-israels-new-magni-micro-drone-game-changer-103097/)
  
 #### Detail Teknis Utama
