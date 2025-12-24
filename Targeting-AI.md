@@ -9,7 +9,7 @@
 | **[[Smart Shooter]]** | Sistem peningkatan akurasi senjata | Meningkatkan akurasi tembakan dengan sensor & algoritma | AI targeting + sensor fusion     | Aktif (Israel, ekspor) |
 | **[[Fire Weaver]]**   | Sistem jaringan tempur            | Menghubungkan unit untuk berbagi target real-time | AI networking + AR interface     | Aktif (Israel) |
 | **[[Deep Target]]**   | Platform analitik intelijen       | Identifikasi target berbasis data besar           | AI data analytics + ML models    | Dalam pengembangan / uji coba |
-| **[[Spike AI]]**      | Rudal berpemandu pintar           | Rudal Spike dengan pengenalan target otomatis     | AI image recognition + guidance  | Aktif (Israel) |
+| **[[Spike AI]]**      | [[Rudal Spike]] berpemandu pintar           | Rudal Spike dengan pengenalan target otomatis     | AI image recognition + guidance  | Aktif (Israel) |
 | **[[Fire Factory]]**  | Sistem perencanaan serangan       | Otomatisasi perencanaan serangan dari data intelijen | AI decision support + C4I        | Dalam pengembangan |
 
   IDF membentuk “[[AI Brigade - Eng]]” untuk mengonsolidasikan semua unit AI, mempercepat integrasi teknologi otonom, dan menguji senjata baru seperti sistem anti-laser, drone hidrogen, serta rudal hipersonik SkySonic. Israel juga memperkuat kolaborasi dengan AS dalam keamanan rantai pasok AI.**  
