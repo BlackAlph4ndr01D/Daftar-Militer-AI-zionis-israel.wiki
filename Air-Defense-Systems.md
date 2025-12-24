@@ -29,4 +29,4 @@
 | **[[Derby]]**          | Air-to-air missile (BVR)          | Rudal jarak menengah dengan radar aktif        | AI radar seeker           | Aktif |
 | **[[AEGIS]]**          | US Navy combat system             | Multi-layer air & missile defense              | AI C2 + sensor fusion     | Aktif (AS, NATO) |
 
->> [[home]] >> [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list) >> Lihat juga : [[Surveillance AI]]
+>> [[home]] >> >> [[Targeting AI]]  >> [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list) [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)  
