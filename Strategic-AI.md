@@ -43,4 +43,4 @@
 - [Project Nimbus – Google/Amazon Cloud](https://www.haaretz.com/israel-news/project-nimbus)  
 
 
->> [[home]] <<  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list) Lihat juga >>  [[Psyops AI]]
+>> [[home]] <<   [[Targeting AI]]  >> [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)[Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list) 
