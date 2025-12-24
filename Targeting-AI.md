@@ -12,7 +12,7 @@
 | **[[Spike AI]]**      | Rudal berpemandu pintar           | Rudal Spike dengan pengenalan target otomatis     | AI image recognition + guidance  | Aktif (Israel) |
 | **[[Fire Factory]]**  | Sistem perencanaan serangan       | Otomatisasi perencanaan serangan dari data intelijen | AI decision support + C4I        | Dalam pengembangan |
 
-  IDF membentuk “AI Brigade” untuk mengonsolidasikan semua unit AI, mempercepat integrasi teknologi otonom, dan menguji senjata baru seperti sistem anti-laser, drone hidrogen, serta rudal hipersonik SkySonic. Israel juga memperkuat kolaborasi dengan AS dalam keamanan rantai pasok AI.**  
+  IDF membentuk “[[AI Brigade - Eng]]” untuk mengonsolidasikan semua unit AI, mempercepat integrasi teknologi otonom, dan menguji senjata baru seperti sistem anti-laser, drone hidrogen, serta rudal hipersonik SkySonic. Israel juga memperkuat kolaborasi dengan AS dalam keamanan rantai pasok AI.**  
 
 ## 📊 Ringkasan  
 | Bidang                | Inovasi Terbaru (2025)                  | Dampak |
