@@ -1,0 +1,16 @@
+The AI Brigade, officially known as the "Bina" division (Hebrew for "intelligence"), is a newly established operational-tech unit within the Israel Defense Forces (IDF), announced on December 2, 2025. It serves as a centralized hub for developing and integrating artificial intelligence (AI) capabilities across the military, focusing on transforming conventional warfare through AI-driven enhancements like turning a single tank into the equivalent of 100 by amplifying its operational effectiveness. This brigade was created in response to the failures of October 7, 2023, and the ongoing Gaza conflict, aiming to bridge experts from tech companies and the military to accelerate AI adoption for intelligence, targeting, and electronic warfare.
+
+### Key Technical Details
+- **Structure and Focus**: The brigade consolidates nearly all existing IDF AI units under one command, emphasizing real-time transcription of communications, predictive analytics for threats, and autonomous systems. It operates as a "living bridge" between military needs and tech innovation, with capabilities in electronic warfare, data processing, and AI-assisted decision-making.
+- **AI Integration**: Core features include AI for rapid data analysis (e.g., transcribing IDF networks in seconds), threat prediction, and enhancing combat efficiency. It builds on tools like Lavender (AI targeting) and Habsora (Gospel) for automated operations, but with a broader scope for multi-domain warfare.
+- **Components**: Includes specialized divisions for AI research, electronic warfare restructuring, and integration with existing systems like Unit 8200's signals intelligence.
+
+### Development History
+Development stems from lessons learned post-October 7, 2023, where AI shortcomings were evident. The brigade was formally established in early December 2025 as part of a broader restructuring of the IDF's Computer Service Directorate, led by figures like Brig. Gen. Avihai Socher. It aligns with Israel's Ministry of Defense (MOD) push for AI and autonomy, including a new administration announced in January 2025 to centralize capabilities. This builds on prior AI systems like Habsora and Lavender, which were deployed extensively in Gaza since 2023.
+
+### Use in Conflicts
+The AI Brigade is poised for deployment in ongoing and future conflicts, particularly enhancing operations in Gaza:
+- In the Gaza war (2023-2025), it aims to address gaps by automating targeting and intelligence, building on systems like Lavender (which generated 37,000 targets with minimal oversight) and Habsora (an "AI factory" for mass strikes). Critics, including human rights groups, argue it enables "ethnic cleansing" through automated warfare with high civilian collateral.
+- Future goals include turning conventional units into amplified forces (e.g., "one tank into 100") via AI, preparing for multi-front wars with Iran or Hezbollah.
+
+>> [[home]]  >> [[Targeting AI]] >> [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
