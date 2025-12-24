@@ -24,4 +24,4 @@ Deep Target dipake di perang Gaza 2023-2025 buat targeting mendalam:
 - Bantu identifikasi target tersembunyi seperti di terowongan Hamas, integrasi dengan [[Lavender]] buat bombing otomatis.
 - Tingkatkan operasi darat dengan prediksi ancaman, tapi kritik dari UN/HRW sebagai tool genosida, tingkatkan korban sipil dengan automate serangan.
  
->> [[home]]  >> [[Targeting AO]] >> [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
+>> [[home]]  >> [[Targeting AI]] >> [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
