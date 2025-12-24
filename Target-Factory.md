@@ -1,6 +1,6 @@
- # Fire Factory: Otak Logistik Doktrin Militer AI Israel
+# Target Factory: Ekosistem AI Serangan Militer Israel
 
-**Fire Factory** adalah komponen krusial dari doktrin militer berbasis AI Israel yang digunakan secara intensif dalam operasi di Jalur Gaza. Jika sistem seperti **The Gospel (Habsora)** atau **Lavender** berfungsi sebagai "mata" (menemukan target), maka Fire Factory adalah "otak logistik" yang merencanakan eksekusi serangan tersebut.
+**[[Fire Factory]]** adalah komponen krusial dari doktrin militer berbasis AI Israel yang digunakan secara intensif dalam operasi di Jalur Gaza. Jika sistem seperti **The [[Gospel]] (Habsora)** atau **[[Lavender]]** berfungsi sebagai "mata" (menemukan target), maka Fire Factory adalah "otak logistik" yang merencanakan eksekusi serangan tersebut.
 
 Berikut adalah detail mendalam mengenai cara kerja dan peran Fire Factory:
 
@@ -28,9 +28,9 @@ Fire Factory adalah bagian dari ekosistem yang disebut militer Israel sebagai "T
 
 ---
 
-### 3. Operasi di Jalur Gaza
+### 3. Agresi Militer di Jalur Gaza
 
-Sejak konflik 2023 hingga akhir 2025, Fire Factory telah digunakan untuk memproses ribuan serangan dengan kecepatan yang belum pernah terjadi sebelumnya dalam sejarah perang modern.
+Sejak Genosida Gaza 2023 hingga akhir 2025, Fire Factory telah digunakan untuk memproses ribuan serangan dengan kecepatan yang belum pernah terjadi sebelumnya dalam sejarah perang modern.
 
 * **Efisiensi vs. Moralitas:** Militer Israel mengklaim sistem ini membuat serangan lebih akurat. Namun, para kritikus dan peneliti internasional (seperti laporan dari *+972 Magazine*) mencatat bahwa kecepatan sistem ini menghasilkan "banjir target" yang membuat manusia di dalam rantai komando (*human-in-the-loop*) hanya memiliki waktu beberapa detik untuk memverifikasi serangan, sehingga meningkatkan risiko kesalahan fatal.
 
