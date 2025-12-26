@@ -26,4 +26,4 @@ Kritik tajam dari organisasi internasional: AI bukan netral, tapi enabler pelang
 #### 4. Dampak Jangka Panjang dan Kesimpulan
 Tajam: AI militer Israel beri keunggulan (kurangi korban Israel, tingkatkan kecepatan), tapi mendalamnya: Jadi katalis genosida Gaza (40.000+ sipil tewas) dan pencaplokan Tepi Barat (apartheid digital), dengan risiko global seperti proliferasi AI perang bias. Objektif: Keuntungan strategis nyata, tapi kritik dominan dari overreliance dan pelanggaran. Lugas: Tanpa regulasi, AI ini bisa perpetuasi konflik abadi, tapi dengan oversight internasional, bisa jadi tool damai. Analisis ini berdasarkan fakta 2025, tapi konflik dinamis butuh update.
 
->> [[home]]  >> [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [[Daftar MIliter AI zionist Israel]]  
+>> [[home]]  >> [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel)   
