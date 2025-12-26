@@ -32,7 +32,7 @@ Objektif tajam: Keuntungan strategis AI tak bisa dipisah dari risiko. Kritik uta
 
 #### 5. Masa Depan Integrasi AI di Militer Israel
 
-Di 2025, tren naik: [[Brigade AI]] target "satu tank jadi 100" dengan AI amplifikasi, dan sistem ISTAR (Intelligence, Surveillance, Target Acquisition, Reconnaissance) berbasis AI untuk akuisisi target cepat. Palantir dan big tech AS terus dukung, tapi ada resistensi global seperti embargo tech ke Israel. Tajam: Jika gak ada regulasi internasional, integrasi ini bisa jadi model untuk perang AI global, tapi dengan risiko etis tinggi seperti bias dan korban sipil massal.
+Di 2025, tren naik: [[AI Brigade]] target "satu tank jadi 100" dengan AI amplifikasi, dan sistem ISTAR (Intelligence, Surveillance, Target Acquisition, Reconnaissance) berbasis AI untuk akuisisi target cepat. Palantir dan big tech AS terus dukung, tapi ada resistensi global seperti embargo tech ke Israel. Tajam: Jika gak ada regulasi internasional, integrasi ini bisa jadi model untuk perang AI global, tapi dengan risiko etis tinggi seperti bias dan korban sipil massal.
 
 Kesimpulan objektif: Integrasi AI beri keunggulan strategis Israel, tapi tajamnya adalah biaya manusiawi—meningkatkan korban sipil dan pelanggaran hukum. Analisis ini berdasarkan sumber factual, tapi butuh monitoring lanjut untuk update 2026.
 
