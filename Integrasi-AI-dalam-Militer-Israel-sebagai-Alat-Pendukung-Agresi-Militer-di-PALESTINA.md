@@ -36,4 +36,16 @@ Di 2025, tren naik: [[AI Brigade]] target "satu tank jadi 100" dengan AI amplifi
 
 Kesimpulan objektif: Integrasi AI beri keunggulan strategis Israel, tapi tajamnya adalah biaya manusiawi—meningkatkan korban sipil dan pelanggaran hukum. Analisis ini berdasarkan sumber factual, tapi butuh monitoring lanjut untuk update 2026.
 
+//Sumber  : 
+[neuron](https://neuron.expert/news/future-weapons-battlefield-ai/12609/id/)
+[mssdefence](https://mssdefence.com/id/blog/tren-utama-pertahanan-2025-yang-mendorong-inovasi/)
+[cyberhub](https://cyberhub.id/berita/iran-vs-israel-cyber-kinetic-warfare)
+[aa](https://www.aa.com.tr/id/dunia/sistem-ai-israel-yang-digunakan-dalam-serangan-gaza-sudah-ada-sejak-puluhan-tahun-lalu/3439241)
+[islamtimes](https://www.islamtimes.com/id/news/1185923/washington-post-melaporkan-google-bantu-militer-pendudukan-israel-dengan-teknologi-ai)
+[mssdefence](https://mssdefence.com/id/blog/tren-utama-pertahanan-2025-yang-mendorong-inovasi/)
+[tribunnews](https://m.tribunnews.com/internasional/2025/01/23/washington-post-google-fasilitasi-peralatan-ai-untuk-militer-israel-selama-perang-di-gaza?page=all&s=paging_new)
+
+
+
+
 >> [[home]]  >> [[Targeting AI]] >> [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel]
