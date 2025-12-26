@@ -29,4 +29,4 @@ Tajam: Keuntungan AI (efisiensi, presisi) tak sebanding dengan risiko—bias dat
 
 Kesimpulan objektif: Integrasi AI beri keunggulan militer Israel, tapi tajamnya adalah kontribusi ke genosida Gaza (otomatisasi pembunuhan massal) dan pencaplokan Tepi Barat (surveillance apartheid). Analisis ini berdasarkan fakta, tapi butuh pemantauan lanjut untuk update 2026.
 
-[[Integrasi AI]] >> [[home]]  >> [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel]
+[[Integrasi AI dalam Militer Israel sebagai Alat Pendukung Agresi Militer di PALESTINA]] >> [[home]]  >> [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel]
