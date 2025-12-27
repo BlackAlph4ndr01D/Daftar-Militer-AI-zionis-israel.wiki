@@ -30,7 +30,7 @@ Google sediakan infrastruktur cloud dan AI untuk IDF, termasuk Vertex AI untuk m
 Ini automate "mass assassination factory", naikkan serangan dari 50/tahun ke 100/hari, dengan collateral diizinkan 15-20 sipil/target. Jujur: Google klaim "tidak untuk militer sensitif", tapi laporan The Guardian 2025 ungkap [[wink rahasia]] untuk bypass, izinkan IDF pakai untuk melakukan pembunuhan massal terhadap rakyat Palestina baik di Gaza maupun di Tepi Barat .
 
 #### 3. Keterlibatan dalam Agresi Militer Gaza dan Tepi Barat
-Di Gaza, Project Nimbus dukung genosida (disebut begitu oleh UN karena hancurin sistematis populasi), dengan AI Google bantu bombing otomatis. Tajam: Pasca-7 Oktober, Google rush sediakan AI terbaru, tingkatkan serangan IDF yang sebabkan 70.000+ korban sipil yang tewas, termasuk bombing rumah dengan collateral tinggi. 
+Di Gaza, Project Nimbus dukung genosida (disebut  oleh UN karena hancurin sistematis populasi), dengan AI Google bantu bombing otomatis. Tajam: Pasca-7 Oktober, Google rush sediakan AI terbaru, tingkatkan serangan IDF yang sebabkan 70.000+ korban sipil yang tewas, termasuk bombing rumah dengan collateral tinggi. 
 [[AI Vertex]] proses data untuk Lavender, yang scan sosmed Palestina untuk target, tapi bias sebabkan false positive 10%, automate pembunuhan sipil.
 
 Di Tepi Barat, AI dukung pencaplokan (aneksasi) dengan surveillance massal, seperti [[Wolf Pack]] yang scan wajah untuk restriksi gerak.  Ini "[[digital apartheid]]", di mana AI Google bantu kontrol populasi Palestina, tingkatkan kekerasan pemukim ilegal zionist israel (1.000+ insiden 2025).   Cloud Google simpan data biometrik dari checkpoint, prediksi arrest, dan dukung pemukiman ilegal, langgar hukum hak asasi manusia.
@@ -40,13 +40,14 @@ Di Tepi Barat, AI dukung pencaplokan (aneksasi) dengan surveillance massal, sepe
 #### 4. Risiko dan Kritik
 - **Risiko**: Overreliance AI sebabkan error fatal (false positive tingkatkan korban sipil), kerawanan cyber (Iran hack Nimbus 2024), dan bias data (AI latih data pro-Israel, abaikan konteks sipil).  
 Ini risiko eksistensial—AI automate genosida tanpa empati manusia, seperti di Gaza di mana collateral diizinkan tinggi.   
-Risiko global: Google fasilitasi "battle-tested AI" untuk ekspor, tapi bisa picu [[perang AI]] dengan bias rasial.
-- **Kritik**: HRW dan Amnesty sebut Google "abetting genosida" melalui Nimbus, langgar IHL soal distinction sipil-militan.  Karyawan Google (1.000+ mundur) protes complicity, dan UN panggil Google untuk transparansi.  Kritik hukum: Langgar prinsip proporsionalitas, dengan AI tingkatkan korban sipil 70.000+ di Gaza.  Kritik etis: Google klaim etis (tolak Maven 2018), tapi Nimbus buat "digital apartheid" di Tepi Barat, dukung pencaplokan.
+Risiko global: Google fasilitasi "[[battle-tested AI]]" untuk ekspor, tapi bisa picu [[perang AI]] dengan bias rasial.
+- **Kritik**: HRW dan Amnesty sebut Google "abetting genosida" melalui Nimbus, langgar IHL soal distinction sipil-militan.  Karyawan Google (1.000+ mundur) protes complicity, dan UN panggil Google untuk transparansi.  Kritik hukum: Langgar prinsip proporsionalitas, dengan AI tingkatkan korban sipil 70.000+ di Gaza.  Kritik etis: Google klaim etis (tolak Maven 2018), tapi Nimbus buat "[[digital apartheid]]" di Tepi Barat, dukung pencaplokan wilayah.
 
 #### 5. Implikasi Jangka Panjang dan Kesimpulan
-Tajam: Keterlibatan Google di Nimbus tingkatkan keunggulan Israel, tapi  Ini complicit di genosida Gaza (automate mass killing) dan pencaplokan Tepi Barat (surveillance apartheid), dengan risiko reputasi dan hukum untuk Google (potensi gugatan ICJ). 
+Tajam: Keterlibatan Google di Nimbus tingkatkan keunggulan Israel, tapi  Ini complicit di genosida Gaza (automate mass killing) dan pencaplokan Tepi Barat ([[surveillance apartheid]]), dengan risiko reputasi dan hukum untuk Google (potensi gugatan ICJ). 
 Jangka panjang, bisa sebabkan boikot global dan regulasi AI militer, tapi Google tetap lanjut meski protes internal. 
 Keuntungan bisnis nyata ($600 juta), tapi risiko HAM dominan. 
-Google harus batalkan atau transparan, atau jadi enabler pelanggaran permanen. Analisis ini berdasarkan fakta 2025, tapi konflik butuh monitor lanjut.
+Google harus batalkan atau transparan, atau jadi enabler pelanggaran permanen. 
+Analisis ini berdasarkan fakta 2025 
 
 [[BigTech]] [[Home]]
