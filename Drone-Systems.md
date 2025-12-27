@@ -18,6 +18,15 @@ Kategori ini mencakup UAV, loitering munitions, dan sistem drone otonom yang dig
 | [[Viper]]         | Drone kecil                     | Pengintaian jarak dekat                      | Ringkas, jarak pendek                  |
 | [[Eiten]]         | Sistem drone baru               | Pengawasan, dukungan tempur                  | Generasi terbaru, masih dikembangkan   |
 
+* [[Heron TP-M]] [[Heron Series]] [[Orbiter 5]] [[ThunderB]] [[ThunderB Precision]] [[Skylark 5]]
+* [[Harop Loitering]] [[Xtend Drone]] [[M.A.L.E UPV]] [[MAGNI Swarm]] [[Autonomous Drone]] 
+* [[Viper]] [[Eiten (UAV)]]
+
+
+
+
+
+
 
 >> [[home]] << [[Air Defense Systems]] >> [[Surveillance AI]] >> [[Strategic AI]] >> [[Psyops AI]]
 
