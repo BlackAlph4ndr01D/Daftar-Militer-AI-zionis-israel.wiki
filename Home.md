@@ -6,7 +6,7 @@
  
  >> 📎 Catatan  : 
 * Zionist Israel semakin **memusatkan AI sebagai inti strategi militer**.  
-* Keterlibatan [[BigTech]]   **dalam infrastruktur perang AI Israel**. 
+* Keterlibatan [[BigTech]]   **dalam infrastruktur Military AI zionist Israel**. 
 
 >> Kategori
 * Tabel Komparatif Sistem Pertahanan & AI
