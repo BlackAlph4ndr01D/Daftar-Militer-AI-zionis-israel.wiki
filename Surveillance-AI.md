@@ -19,6 +19,7 @@
 | **[[Morpheus]]**        | AI Targeting / Monitoring       | Monitoring internal prajurit IDF di media sosial                             | Analitik media sosial, AI profiling      | Kontrol internal, pelanggaran privasi prajurit |
 | **[[Moderasi Bahasa Arab]]** | AI Moderation Tool         | Moderasi konten berbahasa Arab di platform digital                           | NLP AI, analisis bahasa                  | Bias linguistik, represi ekspresi politik |
 
+* [[Corsight Facial]]
 
 
  
