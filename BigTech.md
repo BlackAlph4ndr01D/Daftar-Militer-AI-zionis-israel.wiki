@@ -8,6 +8,7 @@ Berikut adalah bedah mendalam mengenai peran raksasa teknologi dunia dalam ekosi
 4. [[Palantir (Analitik Prediktif)]]  
 5. [[Meta (WhatsApp & Instagram sebagai Sumber Data)]] 
 6. [[Nvidia & Intel (Perangkat Keras/Chip)]]
+7. [[Cisco]]
 
 ---
 
