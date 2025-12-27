@@ -9,6 +9,11 @@ Berikut adalah bedah mendalam mengenai peran raksasa teknologi dunia dalam ekosi
 5. [[Meta (WhatsApp & Instagram sebagai Sumber Data)]] 
 6. [[Nvidia & Intel (Perangkat Keras/Chip)]]
 7. [[Cisco]]
+8. [[IBM]] >> Melatih personel militer dalam manajemen data dan menyediakan infrastruktur untuk database biometrik penduduk Palestina.
+9. [[Hikvision]] | Kamera pengawas asal China yang digunakan secara masif di Hebron dan Yerusalem Timur untuk sistem "Apartheid Otomatis".
+10. [[Cisco & Dell]] | Menyediakan infrastruktur server dan jaringan yang mendukung konektivitas antara pos pemeriksaan di Tepi Barat dengan pusat komando militer
+11. [[Intel]] | Menginvestasikan $25 miliar di Israel (2023-2025) untuk memperkuat kapasitas produksi semikonduktor lokal yang krusial bagi kemandirian teknologi militer Israel.
+ 
 
 ---
 
@@ -60,5 +65,5 @@ Istilah **"Dual-Use"** (Kegunaan Ganda) adalah tameng hukum yang digunakan Big T
 ---
 
 **Analisis Objektif:**
-Keberhasilan atau kegagalan serangan AI Israel di Gaza adalah refleksi langsung dari kemampuan teknologi Silicon Valley. Gaza bukan hanya medan perang bagi Israel, tetapi juga merupakan pembuktian efektivitas infrastruktur *cloud* dan AI milik Big Tech dalam skala konflik yang nyata.
+Keberhasilan atau kegagalan serangan AI Israel di Gaza adalah refleksi langsung dari kemampuan teknologi [[Silicon Valley]]. Gaza bukan hanya medan perang bagi Israel, tetapi juga merupakan pembuktian efektivitas infrastruktur *cloud* dan AI milik Big Tech dalam skala konflik yang nyata.
  
