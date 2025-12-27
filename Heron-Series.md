@@ -23,8 +23,8 @@ Heron series dipake di konflik Gaza untuk surveillance dan strike:
 #### Kritik dari Perspektif Dukungan Palestina
 Meski defensif, Heron series dengan AI dikritik karena dukung imbalance kekuatan, automate surveillance dan strike di Gaza, tingkatkan korban sipil (40.000+ di 2023-2025), dan profiting dari "genocide" Palestina. LSM seperti AFSC bilang perusahaan seperti IAI complicit di serangan Gaza, dengan drone Heron "pivotal" di bombing sipil. Di 2025, kritik tingkatkan karena ekspor tech ini normalisasi perang asimetris, langgar hukum internasional soal proporsionalitas.
 
->> [[home]]  >> [[DRone Systems]] >> [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel]
+>> [[home]]  >> [[DRone Systems]] >> [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
 
-(https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
+
 
 <img width="708" height="418" alt="Screenshot 2025-12-27 8 28 22 PM" src="https://github.com/user-attachments/assets/f9c50769-8a3f-4af8-972a-8549c4433a03" />
