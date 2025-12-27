@@ -47,7 +47,7 @@ Di Tepi Barat, analitik prediktif Palantir memperkuat pendudukan melalui:
 
 Palantir adalah **aktor paling aktif dan berbahaya** dalam ekosistem AI militer Israel. Jika Amazon dan Microsoft bisa berargumen bahwa mereka hanya menyediakan "layanan umum", Palantir tidak bisa. Produk mereka dibuat **eksklusif untuk tujuan perang dan pengawasan**.
 
-Secara jujur, Palantir adalah arsitek dari **"Algorithmic Warfare"** (perang algoritmik) di Palestina, di mana keputusan hidup dan mati diambil berdasarkan probabilitas statistik yang diproses oleh mesin, menghilangkan empati manusia dari medan tempur.
+Secara jujur, Palantir adalah arsitek dari **"[[Algorithmic Warfare]]"** (perang algoritmik) di Palestina, di mana keputusan hidup dan mati diambil berdasarkan probabilitas statistik yang diproses oleh mesin, menghilangkan empati manusia dari medan tempur.
 
  ## 📊 Tabel Komparatif Sistem AI Militer
 
