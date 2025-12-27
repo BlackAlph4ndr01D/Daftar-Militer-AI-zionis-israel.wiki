@@ -1,0 +1,1 @@
+Peran: Menyediakan infrastruktur jaringan, router, dan switch yang menghubungkan pusat-pusat data militer dengan kamera pengawas di lapangan dan pos pemeriksaan biometrik.
