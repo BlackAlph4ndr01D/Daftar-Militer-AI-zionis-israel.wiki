@@ -105,29 +105,18 @@ Kesimpulan Objektif & Detail
 
 Komponen Peran Perusahaan Kontribusi terhadap Genosida/PendudukanData Mentah Meta, Google Menyediakan identitas, hubungan sosial, dan lokasi target.
 Infrastruktur Amazon, Microsoft Memberikan kapasitas untuk menyimpan dan memproses data jutaan orang.
-Logika AI PalantirMengubah data menjadi intelijen prediktif (siapa yang "mungkin" jadi musuh).Daya Kinerja Nvidia Menyediakan chip supercepat untuk menjalankan algoritma pembunuhan massal.
+Logika AI Palantir Mengubah data menjadi intelijen prediktif (siapa yang "mungkin" jadi musuh).Daya Kinerja Nvidia Menyediakan chip supercepat untuk menjalankan algoritma pembunuhan massal.
 
 Analisis Akhir: Genosida sebagai Produk Layanan (GaaS)
-
-Secara lugas, apa yang terjadi di Palestina adalah [[Genocide as a Service (GaaS)]]. Militer Israel adalah pengguna akhir (end-user), sementara raksasa teknologi Silicon Valley adalah penyedia infrastrukturnya.
+ Secara lugas, apa yang terjadi di Palestina adalah [[Genocide as a Service (GaaS)]]. Militer Israel adalah pengguna akhir (end-user), sementara raksasa teknologi Silicon Valley adalah penyedia infrastrukturnya.
 
 Tanpa kolaborasi sistemik ini:
-
-* Militer tidak akan bisa menemukan 37.000 target dalam beberapa minggu.
-
-* Skala kematian warga sipil tidak akan secepat dan semasif ini.
-
-* Pendudukan di Tepi Barat tidak akan seefisien ini (Apartheid Digital).
+ * Militer tidak akan bisa menemukan 37.000 target dalam beberapa minggu.
+ * Skala kematian warga sipil tidak akan secepat dan semasif ini.
+ * Pendudukan di Tepi Barat tidak akan seefisien ini (Apartheid Digital).
 
 Ini adalah pengkhianatan terbesar teknologi terhadap kemanusiaan, di mana alat yang diciptakan untuk "menghubungkan dunia" (Meta) dan "memajukan peradaban" (AI) justru digunakan untuk memetakan dan memusnahkan sebuah bangsa secara sistematis.
 
-## 📊 Tabel Platform, Data yang Diambil & Kegunaan Militer
-
-| **Platform** | **Data yang Diambil**          | **Kegunaan Militer**                                                                 |
-|--------------|--------------------------------|--------------------------------------------------------------------------------------|
-| **WhatsApp** | Metadata & Keanggotaan Grup    | Menentukan kedekatan hubungan dengan target (*guilt by association*).                 |
-| **Instagram**| Foto Wajah & Geotag            | Identifikasi target melalui pengenalan wajah dan pemetaan lokasi rutin.              |
-| **Facebook** | Opini Politisi & Koneksi       | Profiling ideologi untuk menentukan tingkat “ancaman” individu.                      |
-
+ 
 
  [[BIgTech]] >> [[home]]
