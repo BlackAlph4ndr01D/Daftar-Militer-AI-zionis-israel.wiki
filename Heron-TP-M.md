@@ -25,3 +25,4 @@ Heron TP-M dipakai di Genosida Gaza dan regional untuk operasi maritim:
 Meski defensif, Heron TP-M dengan AI dikritik karena dukung imbalance kekuatan, automate surveillance di Gaza, dan sebabkan korban sipil dari strike drone. LSM seperti Amnesty bilang drone Israel seperti ini "genocide-tested" di Gaza, complicit di pelanggaran hak dengan targeting sipil. Di 2025, kritik tingkatkan karena ekspor tech ini ke negara lain, normalisasi perang asimetris tanpa urgensi damai.
 
 >> [[home]]  >> [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
+<img width="768" height="418" alt="Screenshot 2025-12-27 8 31 02 PM" src="https://github.com/user-attachments/assets/dae729b1-d5bb-4058-bb18-44a6938dc4c6" />
