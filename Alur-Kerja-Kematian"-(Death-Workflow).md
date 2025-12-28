@@ -81,8 +81,16 @@ Proses: Sistem "Where's Daddy?" mengirim notifikasi ke ponsel petugas militer sa
 Fakta Jujur: Bom dijatuhkan. Karena target dianggap "junior", militer menggunakan "dumb bombs" (bom murah) yang menghancurkan seluruh gedung dan membunuh semua orang di dalamnya (keluarga, tetangga) demi efisiensi biaya.
 
 Kesimpulan Objektif & Detail
+## 📊 Tabel Komparatif: Komponen Teknologi & Kontribusi terhadap Genosida/Pendudukan
 
-KomponenPeran PerusahaanKontribusi terhadap Genosida/PendudukanData MentahMeta, GoogleMenyediakan identitas, hubungan sosial, dan lokasi target.InfrastrukturAmazon, MicrosoftMemberikan kapasitas untuk menyimpan dan memproses data jutaan orang.Logika AIPalantirMengubah data menjadi intelijen prediktif (siapa yang "mungkin" jadi musuh).Daya KinerjaNvidiaMenyediakan chip supercepat untuk menjalankan algoritma pembunuhan massal.
+| **Komponen**     | **Peran Perusahaan**                                               | **Kontribusi terhadap Genosida/Pendudukan**                                               |
+|------------------|---------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
+| **Data Mentah**  | Meta, Google                                                       | Menyediakan identitas, hubungan sosial, dan lokasi target.                                 |
+| **Infrastruktur**| Amazon, Microsoft                                                  | Memberikan kapasitas untuk menyimpan dan memproses data jutaan orang.                      |
+| **Logika AI**    | Palantir                                                           | Mengubah data menjadi intelijen prediktif (siapa yang *“mungkin”* jadi musuh).             |
+| **Daya Kinerja** | Nvidia                                                             | Menyediakan chip supercepat untuk menjalankan algoritma pembunuhan massal.                 |
+
+
 
 Analisis Akhir: Genosida sebagai Produk Layanan (GaaS)
 
