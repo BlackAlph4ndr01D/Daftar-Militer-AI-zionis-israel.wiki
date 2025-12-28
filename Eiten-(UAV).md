@@ -11,8 +11,8 @@ Eitan (juga dikenal sebagai Heron TP) adalah unmanned aerial vehicle (UAV) mediu
 #### Sejarah Pengembangan
 Pengembangan Eitan dimulai sebagai evolusi Heron series pada 2000-an, operasional pertama 2010 di IDF. Di 2025, Eitan lagi upgrade dengan AI dari kolaborasi IAI dan Windward, fokus ke kemampuan MALE lebih baik untuk perang multi-domain. Ini diekspor ke negara seperti Jerman, dengan IAI embedded di base militer untuk support real-time.
 
-#### Penggunaan dalam Konflik
-Eitan dipakai di konflik Gaza untuk surveillance dan strike:
+#### Penggunaan dalam Agresi Militer
+Eitan dipakai di Genosida Gaza untuk surveillance dan serangan:
 - Di perang Gaza 2023-2025, bantu monitor, target, dan bombing bangunan/sipil, mainkan "pivotal role" di operasi Iron Swords. Varian maritim lindungin kapal dari ancaman Houthi di Laut Merah.
 - Efektif untuk intel gathering dari jarak aman, tapi sebabkan korban sipil dari strike berbasis drone.
 
