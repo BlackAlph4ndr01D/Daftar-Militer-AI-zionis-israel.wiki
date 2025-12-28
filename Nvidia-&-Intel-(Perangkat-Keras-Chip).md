@@ -30,7 +30,7 @@ Pusat R&D Terbesar: Intel adalah pemberi kerja sektor swasta terbesar di Israel.
 
 3. Analisa Jujur: "The Hardware Bottleneck"
 
-Secara objektif, perangkat lunak (software) sehebat apa pun tidak akan bisa membunuh siapa pun tanpa perangkat keras (hardware) [[[Drone Systems]] >> [[Ground Robots]] >> [[Air Defense Systems]] .
+Secara objektif, perangkat lunak (software) sehebat apa pun tidak akan bisa membunuh siapa pun tanpa perangkat keras (hardware)  [[Drone Systems]] >> [[Ground Robots]] >> [[Air Defense Systems]] .
 
 Sinergi Mematikan: Analisis menunjukkan bahwa Nvidia menyediakan kecepatan (untuk membuat daftar target dengan cepat), sementara Intel menyediakan stabilitas (untuk menjalankan sistem administrasi pendudukan dan kontrol Tepi Barat setiap hari).
 
