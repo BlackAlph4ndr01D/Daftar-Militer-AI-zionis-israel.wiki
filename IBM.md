@@ -49,4 +49,4 @@ Kesimpulan: Sang "Pencatat" Digital
 
 IBM bukan penyedia bom, melainkan penyedia buku catatan digital berskala raksasa. Secara jujur, peran IBM jauh lebih berbahaya karena bersifat "tak kasat mata". Mereka menyediakan sistem administrasi yang membuat pendudukan dan penargetan massal menjadi "efisien secara birokratis". Tanpa IBM, militer Israel akan kehilangan kemampuan untuk mengidentifikasi dan mengkategorikan populasi Palestina secara sistemik.
 
- [[BigTech]] >> [[Hpme]]
+ [[BigTech]] >> [[Home]]
