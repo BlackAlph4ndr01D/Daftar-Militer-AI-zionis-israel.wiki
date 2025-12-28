@@ -42,10 +42,10 @@ Reliabilitas yang Mematikan: Ketahanan perangkat Cisco memastikan bahwa operasio
 |--------------------|------------------------------------------|--------------------------------------------------------------------------------------|
 | **Routing & Switching** | Jalur data utama (backbone).             | Memungkinkan transmisi data intelijen massal dari Gaza ke pusat AI.                  |
 | **Cybersecurity**  | Proteksi sistem militer.                 | Menjaga agar infrastruktur AI Israel tetap aman dari gangguan teknis/serangan.       |
-| **Edge Computing** | Pengolahan data di pos perbatasan.       | Mempercepat proses identifikasi warga di Tepi Barat melalui sistem *Red Wolf*.       |
+| **Edge Computing** | Pengolahan data di pos perbatasan.       | Mempercepat proses identifikasi warga di Tepi Barat melalui sistem *[[Red Wolf]]*.       |
 
 Kesimpulan: Penjaga Aliran Data
 
 Cisco adalah "petugas lalu lintas" dari seluruh ekosistem ini. Secara jujur, keterlibatan Cisco sering luput dari perhatian dibandingkan Google atau Amazon, namun perannya tidak kalah vital. Jika server Amazon adalah jantungnya, maka Cisco adalah pembuluh darah yang mengalirkan data target ke mesin-mesin tempur. Tanpa Cisco, integrasi antara pengawasan di Tepi Barat dan penargetan di Gaza tidak akan bisa berjalan secara sinkron dan otomatis seperti yang terjadi sekarang.
 
- [[bigtech] >> [[home]]
+ [[bigtech]] >> [[home]]
