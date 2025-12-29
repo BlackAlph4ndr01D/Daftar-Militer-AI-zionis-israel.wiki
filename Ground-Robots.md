@@ -6,7 +6,7 @@
 
 | Nama Sistem | Kategori        | Fungsi Utama                           | Karakteristik Khusus                          | Status Operasional |
 |-------------|-----------------|----------------------------------------|-----------------------------------------------|--------------------|
-| [[RoBattle]]    | UGV modular     | Operasi tempur, dukungan infanteri     | Modular, bisa dipasangi berbagai payload       | Aktif, digunakan IDF |
+| [[RoBattle]] [[RoBattle Urban]]   | UGV modular     | Operasi tempur, dukungan infanteri     | Modular, bisa dipasangi berbagai payload       | Aktif, digunakan IDF |
 | [[Jaguar]] [[Jaguar EV]]      | Robot patroli   | Pengawasan perbatasan, keamanan        | Bersenjata, otonom untuk patroli               | Aktif, digunakan di perbatasan Gaza |
 | [[Guardium]] [[Guardium UGV]]   | Kendaraan otonom| Patroli dan pengintaian jarak jauh     | Kendali jarak jauh, semi-otonom                | Aktif, digunakan IDF |
 | [[Carmel]] [[Carmel Future]]     | Platform futuristik | Kendaraan tempur masa depan           | Integrasi AI, sistem otonom, konsep generasi baru | Prototipe, tahap pengembangan |
