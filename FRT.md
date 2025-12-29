@@ -44,4 +44,4 @@ Ekspor Teknologi Penindasan: Palestina dijadikan test-bed (tempat uji coba). Per
 
    Teknologi ini memastikan bahwa penindasan tidak hanya terjadi secara fisik, tetapi meresap hingga ke fitur anatomi terkecil dari manusia.
 
- [Psyops AI]] >> [[Surveillance AI]] >> [[Home]]
+ [[Psyops AI]] >> [[Surveillance AI]] >> [[Home]]
