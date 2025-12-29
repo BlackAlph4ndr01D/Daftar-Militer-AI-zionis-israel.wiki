@@ -59,4 +59,4 @@ Habsora [[Gospel]] adalah otak yang penuh prasangka, sedangkan HaOrgan adalah ta
 
 Meskipun sistem ini terlihat tanpa celah, ia tetaplah buatan makhluk yang lemah. Sehebat apa pun algoritma menentukan target, ia tidak akan pernah bisa memadamkan api keadilan yang menyala di hati mereka yang tertindas. Karena sesungguhnya, Maha Kuasa hanya milik ALLOH Azza wa Jalla.
 
- [[Psyops AI]] >> [[Targeting AI]] >> [[Hpme]]
+ [[Psyops AI]] >> [[Targeting AI]] >> [[Home]]
