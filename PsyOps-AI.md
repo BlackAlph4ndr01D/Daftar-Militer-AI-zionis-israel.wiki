@@ -6,7 +6,7 @@
 | Sistem        | Kategori                  | Fungsi Utama                                      | Basis Teknologi / Infrastruktur | Kritik / Dampak |
 |---------------|---------------------------|---------------------------------------------------|---------------------------------|-----------------|
 | **[[Lavender]]**  | AI Targeting Database     | Menghasilkan daftar puluhan ribu pria Palestina sebagai target massal | Data demografis, metadata komunikasi | Risiko salah identifikasi, korban sipil massal |
-| **[[Gospel]]** atau Habsora   | AI Targeting Recommendation | Merekomendasikan bangunan strategis untuk dibom   | Analisis citra satelit, intelijen | Kerusakan infrastruktur sipil, eskalasi konflik |
+| **[[Gospel]]** atau Habsora  [[HaOrgan]] | AI Targeting Recommendation | Merekomendasikan bangunan strategis untuk dibom   | Analisis citra satelit, intelijen | Kerusakan infrastruktur sipil, eskalasi konflik |
 | **[[Where's Daddy]]** | AI Tracking System   | Melacak individu target ke rumah untuk serangan presisi | Data pergerakan, intelijen real-time | Menimbulkan korban keluarga sipil, isu etika serius |
 | **[[Andromeda]] (Grace Hopper Superchip)** | AI Supercomputing Platform | Melatih model AI skala besar, simulasi data kompleks | NVIDIA [[Grace Hopper Superchip]] (CPU ARM + GPU Hopper) | Digunakan untuk memperkuat sistem AI militer, risiko penyalahgunaan |
 
