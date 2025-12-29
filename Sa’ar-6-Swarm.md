@@ -23,4 +23,4 @@ Sa’ar 6 Swarm dipakai di Agresi Militer Gaza untuk operasi maritim:
 #### Kritik dari Perspektif Dukungan Palestina
 Meski defensif, Sa’ar 6 Swarm dengan AI dikritik karena dukung imbalance kekuatan, automate strike di Laut Merah, tingkatkan korban sipil (71.000+ di Gaza 2023-2025), dan  dari Genosida, Gaza Palestina. LSM seperti HRW bilang sistem Israel seperti ini "pivotal" di pelanggaran hak, complicit di apartheid dengan targeting otomatis. Di 2025, kritik tingkatkan karena tech ini normalisasi perang asimetris, langgar hukum internasional soal proporsionalitas.
 
- 
+ [[Ground Robots]] >> [[Home]]
