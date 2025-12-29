@@ -18,7 +18,7 @@ Analisis mengenai FRT (Facial Recognition Technology) membawa kita pada instrume
 
 Algoritma Ekstraksi Fitur: AI memecah wajah manusia menjadi titik-titik koordinat matematis (jarak mata, bentuk rahang, garis dahi).
 
-Database Raksasa (Wolf Pack): Data ini disimpan dalam sistem yang disebut "Wolf Pack", sebuah database yang berisi profil hampir setiap warga Palestina di Tepi Barat, termasuk foto, kerabat, alamat, dan "skor loyalitas".
+Database Raksasa ([[Wolf Pack]]): Data ini disimpan dalam sistem yang disebut "Wolf Pack", sebuah database yang berisi profil hampir setiap warga Palestina di Tepi Barat, termasuk foto, kerabat, alamat, dan "skor loyalitas".
 
 2. Hubungan dengan Palestina: "The Blue Wolf" & "Red Wolf"
  Di lapangan, FRT telah dimanifestasikan dalam dua aplikasi militer yang sangat spesifik dan kontroversial:
@@ -31,7 +31,7 @@ Database Raksasa (Wolf Pack): Data ini disimpan dalam sistem yang disebut "Wolf 
  FRT bertindak sebagai Validator Identitas dalam rantai pembunuhan otomatis:
  Pencarian Target Real-Time: Jika Habsora menandai seseorang sebagai target, kamera di seluruh kota (yang dilengkapi FRT) akan memindai kerumunan untuk menemukan wajah tersebut. Begitu cocok, koordinat GPS dikirim ke HaOrgan.
 
-Eliminasi Anonimitas: Di Gaza, penggunaan FRT (melalui sistem seperti [[Corsight]]) digunakan untuk mengidentifikasi orang-orang yang keluar dari zona perang atau rumah sakit. AI memastikan tidak ada individu yang bisa "menghilang" di tengah massa.
+Eliminasi Anonimitas: Di Gaza, penggunaan FRT (melalui sistem seperti [[Corsight Facial]]) digunakan untuk mengidentifikasi orang-orang yang keluar dari zona perang atau rumah sakit. AI memastikan tidak ada individu yang bisa "menghilang" di tengah massa.
 
 4. Analisis Jujur: Rasialisme Algoritmik dan Dehumanisasi
  Secara objektif, penerapan FRT di Palestina adalah bentuk Apartheid Digital:
