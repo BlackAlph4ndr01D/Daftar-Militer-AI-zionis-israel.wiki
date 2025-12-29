@@ -1,6 +1,8 @@
 ## Mata yang Tidak Pernah Berkedip
 
-# Z-Tube adalah sistem yang memastikan bahwa perlawanan Palestina tidak memiliki ruang untuk bernapas secara visual. Ia adalah sistem yang mengubah realitas fisik Palestina menjadi database video yang dapat dicari dan dimanipulasi. 
+### Z-Tube adalah sistem yang memastikan bahwa _perlawanan Palestina tidak memiliki ruang untuk bernapas secara visual._ Ia adalah sistem yang mengubah realitas fisik Palestina menjadi database video yang dapat dicari dan dimanipulasi. 
+
+ ***
 
 ## 📊 Tabel Komparatif — Fitur AI Video & Dampak Nyata di Palestina
 
