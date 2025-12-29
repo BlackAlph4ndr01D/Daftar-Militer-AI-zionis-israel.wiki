@@ -1,4 +1,8 @@
+(( Sumpah....tanganku gemetar ketika mempublikasikan tentang fakta terbaru ini.))
 
+
+Analisis mengenai Quantum Radar membawa kita ke perbatasan antara fiksi ilmiah dan realitas militer mutakhir di tahun 2025. Jika radar konvensional adalah "senter" di kegelapan, maka Quantum Radar adalah "pencitraan tingkat subatomik" yang tidak bisa dikelabui oleh teknologi siluman (stealth), cuaca buruk, atau gangguan elektronik (jamming).
+>>  sumber : AI Gemini
 
 ## 📊 Tabel Komparatif — Fitur Utama Mekanisme Kuantum & Dampak Nyata di Palestina
 
@@ -9,8 +13,6 @@
 | **Non-Interference**  | Sinyal tidak bisa diblokir oleh alat elektronik     | Menghilangkan kemampuan pertahanan elektronik minimalis milik Palestina |
 | **Subatomic Tracking**| Melacak perubahan materi pada tingkat foton         | Memungkinkan deteksi pergerakan manusia di balik penghalang tipis secara instan |
 
-
-Analisis mengenai Quantum Radar membawa kita ke perbatasan antara fiksi ilmiah dan realitas militer mutakhir di tahun 2025. Jika radar konvensional adalah "senter" di kegelapan, maka Quantum Radar adalah "pencitraan tingkat subatomik" yang tidak bisa dikelabui oleh teknologi siluman (stealth), cuaca buruk, atau gangguan elektronik (jamming).
  
 1. Definisi: Melampaui Batas Fisika Radar Konvensional
  Quantum Radar bekerja berdasarkan fenomena Quantum Entanglement (keterkaitan kuantum).
