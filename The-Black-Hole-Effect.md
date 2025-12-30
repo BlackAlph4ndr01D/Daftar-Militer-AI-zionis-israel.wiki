@@ -1,0 +1,1 @@
+Di wilayah Gaza yang dipantau 24 jam oleh Z-Tube dan Flow, keberadaan satu area yang benar-benar bersih dari sinyal digital justru menjadi tanda bagi AI bahwa ada "sesuatu yang sangat berharga" di sana.
