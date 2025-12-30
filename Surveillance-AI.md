@@ -31,7 +31,7 @@
 | **[[Heart Print]]**     | Biometric Identification      | Identifikasi individu berbasis detak jantung                                 | Sensor biometric jarak jauh              | Pelanggaran privasi, salah identifikasi |
 | **[[Audio Location Pro]]** | Acoustic Surveillance      | Versi lanjutan sistem akustik untuk deteksi suara                            | Sensor akustik canggih, AI analitik      | Risiko salah deteksi, eskalasi konflik |
 | **[[Audio Location TOD]]** | Acoustic Surveillance      | Sistem akustik untuk deteksi waktu dan lokasi suara                          | Sensor akustik, AI                       | Salah tafsir, potensi kriminalisasi |
-| **[[Cyber AI Nexus]]**  | Cyber Intelligence            | Analisis dan operasi intelijen siber berbasis AI                             | Infrastruktur siber, AI analitik         | Penyalahgunaan data, represi digital |
+| **[[Cyber AI Nexus]]** >> [[Flow]] | Cyber Intelligence            | Analisis dan operasi intelijen siber berbasis AI                             | Infrastruktur siber, AI analitik         | Penyalahgunaan data, represi digital |
 | **[[Map It]]**          | Mapping / Surveillance        | Pemetaan area dengan integrasi AI                                            | GIS, sensor, AI                          | Digunakan untuk kontrol wilayah |
 | **[[Z Tube]]**          | Data / Video Surveillance     | Sistem pengawasan berbasis video dan data                                    | Video streaming, AI analitik             | Pengawasan massal, represi informasi |
 
