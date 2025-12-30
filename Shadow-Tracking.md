@@ -1,0 +1,1 @@
+AI melacak orang-orang di sekitar Abu Ubaidah (kurir, tim media). Jika 10 orang yang tidak saling kenal secara digital namun secara fisik selalu bertemu di satu titik koordinat yang sama setiap minggu, AI akan menyimpulkan titik tersebut sebagai markas komando.
