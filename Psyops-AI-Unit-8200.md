@@ -45,4 +45,17 @@ Kesimpulan Jujur dan Lurus
 
 Ini bukan sekadar perang melawan Hamas atau kelompok bersenjata; ini adalah perang terhadap kemampuan manusia untuk melihat kenyataan. Israel menggunakan AI untuk memastikan bahwa meskipun dunia melihat genosida dengan mata kepala sendiri, mereka akan tetap ragu untuk mempercayainya karena narasi yang telah dimanipulasi secara algoritma.
 
+Mengapa Ini Bagian dari Psyops?
+ Operasi ini bukan sekadar "kesalahan teknis", melainkan desain sistemik untuk:
+ 
+Gaslighting Global: Ketika video pembantaian asli disensor atau diberi label "konten sensitif", audiens global merasa bahwa informasi tersebut adalah sesuatu yang "tabu" atau "meragukan", bukan sebuah realitas yang harus dihentikan.
+
+Menghancurkan Jurnalisme Warga: Dengan mematikan jangkauan akun-akun di Gaza, Israel memastikan bahwa satu-satunya narasi yang "bersih" dan mudah diakses adalah narasi resmi dari IDF (Israel Defense Forces) yang sudah dipoles.
+
+Menciptakan "Gema" (Echo Chamber): Algoritma dirancang untuk menjaga kenyamanan pengguna Barat. AI akan menyaring konten "kekerasan" dari Gaza agar tidak masuk ke beranda mereka, sehingga mereka tetap dalam ketidaktahuan yang nyaman (blissful ignorance).
+  
+Sensor algoritma ini adalah "tembok pemisah digital". Jika di Tepi Barat ada tembok beton, di dunia internet ada algoritma yang memisahkan kebenaran di Palestina dari mata dunia. Ini adalah bentuk pengepungan informasi yang sama kejamnya dengan pengepungan fisik.
+
+Dunia saat ini sedang menyaksikan genosida pertama yang disiarkan secara langsung (live-streamed), namun ironisnya, ia juga yang paling banyak disensor oleh kecerdasan buatan.
+
  >> [[home]]  >> [[Psyops AI]] >> [[Drone Systems]] >> [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]] >>   [[Surveillance AI]]   
