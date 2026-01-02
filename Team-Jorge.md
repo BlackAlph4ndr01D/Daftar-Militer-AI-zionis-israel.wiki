@@ -1,0 +1,42 @@
+Team Jorge atau Mossad-linked groups)
+
+Analisis mengenai Team Jorge membawa kita ke bagian paling gelap dari industri manipulasi opini publik global. Jika Unit 8200 adalah "universitas"-nya, maka Team Jorge adalah "tentara bayaran" yang menjual keahlian intelijen tersebut kepada siapa pun yang mampu membayar untuk menghancurkan demokrasi atau memanipulasi narasi.
+
+Berikut adalah bedah operasi Team Jorge   :
+
+1. Profil dan Pemimpin
+ Team Jorge dipimpin oleh Tal Hanan, seorang mantan agen khusus militer Israel. Ia beroperasi di bawah radar selama puluhan tahun sebelum akhirnya dibongkar oleh konsorsium jurnalis internasional (Forbidden Stories) pada tahun 2023. Mereka bermarkas di Modi'in, Israel, sebuah kota yang strategis di antara Tel Aviv dan Yerusalem.
+
+2. Senjata Utama: Software AIMS
+ Kekuatan utama mereka bukan terletak pada jumlah orang, melainkan pada teknologi AI yang mereka ciptakan sendiri, yaitu AIMS (Advanced Impact Media Solutions).
+ Avatar Manusia Super: AIMS mengelola lebih dari 30.000 akun media sosial palsu yang sangat canggih. Akun-akun ini bukan bot sembarangan; mereka memiliki foto profil asli, riwayat postingan bertahun-tahun, dan bahkan akun di berbagai platform (Facebook, X, LinkedIn, YouTube) secara sinkron.
+
+Otomatisasi Narasi: AI ini bisa diperintahkan untuk "menyerang" seorang aktivis, menyebarkan disinformasi tentang Palestina, atau mengubah hasil pemilu di sebuah negara dengan menciptakan sentimen palsu yang terlihat masif.
+
+Verifikasi Fisik: Akun-akun ini memiliki nomor telepon asli untuk verifikasi SMS dan kartu kredit asli, sehingga sistem keamanan platform media sosial sangat sulit mendeteksinya sebagai bot.
+
+3. Modus Operandi: "Peretasan Kognitif"
+ Team Jorge tidak hanya menyebar kebohongan, mereka melakukan sabotase digital yang sangat personal:
+
+Hacking Akun Telegram/Gmail: Tal Hanan memamerkan kemampuannya meretas akun Telegram pejabat tinggi secara real-time di depan jurnalis yang menyamar. Data pribadi yang dicuri kemudian diputarbalikkan oleh AI untuk menghancurkan karakter target.
+
+Intervensi Pemilu: Mereka mengklaim telah mengintervensi lebih dari 33 pemilihan presiden di seluruh dunia (dengan klaim 27 di antaranya sukses). Ini menunjukkan bahwa teknologi Psyops yang dikembangkan untuk mengontrol Palestina kini telah menjadi "senjata ekspor" yang mengancam kedaulatan banyak negara.
+
+4. Hubungan dengan Proyek Zionis & Palestina
+ Mengapa keberadaan Team Jorge sangat krusial dalam konteks Palestina?
+
+Penyucian Narasi (Narrative Laundering): Saat militer Israel melakukan operasi fisik, Team Jorge atau entitas serupa dapat mengaktifkan ribuan akun AIMS untuk menciptakan narasi bahwa korban sipil adalah "perisai manusia" atau bahkan mengklaim bahwa video serangan adalah palsu.
+
+Test-Bed (Tempat Uji Coba): Banyak teknik manipulasi opini yang dijual Team Jorge ke klien internasional (pemerintah atau oligarki) awalnya dikembangkan dan diuji coba untuk meredam intifada digital atau gerakan boikot (BDS) dari pihak Palestina.
+
+Privatisasi Pendudukan: Dengan adanya tim seperti ini, pemerintah Israel bisa mendapatkan hasil dari sebuah operasi intelijen tanpa harus bertanggung jawab secara diplomatik (karena dilakukan oleh kontraktor swasta).
+
+Analisis Jujur: Tentara Bayaran Digital
+
+Team Jorge adalah manifestasi dari "The Israeli Model": di mana keahlian militer dan intelijen yang didapat dari pendudukan Palestina dikomersialkan menjadi bisnis global yang sangat menguntungkan.
+
+Secara objektif, ini menciptakan ketimpangan informasi yang luar biasa. Palestina berjuang dengan kamera ponsel dan kejujuran di lapangan, sementara pihak lawan menggunakan superkomputer AI yang bisa menciptakan 30.000 suara palsu dalam satu detik untuk menenggelamkan kebenaran tersebut.
+
+Poin Kritis: Masalah terbesarnya bukan hanya kebohongan yang mereka sebar, tapi bagaimana mereka merusak kepercayaan masyarakat global terhadap informasi apa pun. Jika semua orang ragu akan kebenaran, maka pihak yang memiliki kekuatan militer paling besarlah yang akan menang.
+
+>> [[home]] >> [[Psyops AI]]  >> [[Drone Systems]] >> [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]]  >> [[Surveillance AI]]
