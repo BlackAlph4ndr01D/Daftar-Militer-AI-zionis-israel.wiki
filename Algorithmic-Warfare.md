@@ -1,4 +1,4 @@
-Algorithmic Warfare: Perang Berbasis Algoritma dengan AI Militer Israel
+## Algorithmic Warfare: Perang Berbasis Algoritma dengan  Militer AI Zionist Israel
 
 Algorithmic Warfare adalah konsep perang berbasis algoritma yang dikembangin oleh militer zionist Israel (IDF), khususnya melalui Unit 8200, untuk otomatisasi operasi melalui AI. Ini sistem yang memanfaatkan algoritma untuk analisis data massal, prediksi ancaman, dan rekomendasi agresi militer, fokus ke otomatisasi targeting dan pengambilan keputusan untuk kurangi peran manusia. 
 
