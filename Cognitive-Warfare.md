@@ -25,7 +25,7 @@ Sensor Algoritma sebagai Alat: Dengan bantuan [[BigTech]], Cognitive Warfare mem
 Efek: Jika generasi mendatang (baik global maupun Palestina) tidak lagi bisa menemukan sejarah tersebut di ruang digital, maka secara kognitif, bangsa tersebut "berhenti eksis". Ini adalah pembersihan etnis melalui pelupaan sistemik.
 
 4. Normalisasi Pendudukan melalui AI >> MIliter AI zionist israel
- Israel menggunakan teknologi   [[Cyber AI]] untuk menciptakan ilusi bahwa pendudukan dan pembersihan etnis adalah hal yang "bersih" dan "terukur".
+ Israel menggunakan teknologi   [[AI Cyber]]  untuk menciptakan ilusi bahwa pendudukan dan pembersihan etnis adalah hal yang "bersih" dan "terukur".
 
 Targeting Otomatis  [[Lavender]]/The [[Gospel]] : Penggunaan AI dalam menentukan target serangan memberikan kesan bahwa pembunuhan tersebut adalah "keputusan data yang objektif" bukan keputusan politik.
 
