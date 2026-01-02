@@ -1,4 +1,9 @@
-AIMS (Advanced Impact Media Solutions).
+## AIMS (Advanced Impact Media Solutions).
+
+#### Peran dalam Ethnic Cleansing: Saat terjadi pembantaian atau pengusiran paksa, AIMS mengaktifkan ribuan avatar untuk melakukan gaslighting massal. Mereka menciptakan narasi bahwa korban adalah "aktor", atau bahwa wilayah yang dibom adalah "markas teroris".
+
+* Sabotase Aktivisme: Mereka meretas akun aktivis pro-Palestina, menyebarkan disinformasi untuk merusak reputasi mereka, dan menciptakan perpecahan di dalam gerakan solidaritas global.
+ ---
 
 Sistem AIMS (Advanced Impact Media Solutions) adalah puncak dari apa yang kita sebut sebagai "senjata manipulasi massal". Jika media sosial adalah medan perangnya, maka AIMS adalah sistem peluncur roket multipel yang otomatis.
 
