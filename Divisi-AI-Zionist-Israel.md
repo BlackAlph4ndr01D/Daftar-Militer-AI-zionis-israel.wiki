@@ -18,7 +18,7 @@ Dibagi menjadi unit utama, dengan detail singkat, fungsi, dan contoh penggunaan.
 
 #### 3. MAMRAM (Unit Komputer dan AI IDF)
 - **Deskripsi**: Unit pusat untuk layanan komputer IDF, didirikan 1959, dengan fokus software dan AI sejak 2000-an.
-- **Peran AI**: Pengembang tool seperti [[Genie]] (chatbot AI untuk komandan, mirip ChatGPT militer) dan software AI untuk cyber defense.
+- **Peran AI**: Pengembang tool seperti [[Black bot]] (chatbot AI untuk komandan, mirip ChatGPT militer) dan software AI untuk cyber defense.
 - **Penggunaan**: Di Gaza, Genie bantu keputusan real-time untuk serangan, analisis data untuk prediksi ancaman. Di Tepi Barat, dukung predictive policing.
 - **Kritik**: Automate keputusan militer, tingkatkan risiko error fatal tanpa empati manusia.
 
