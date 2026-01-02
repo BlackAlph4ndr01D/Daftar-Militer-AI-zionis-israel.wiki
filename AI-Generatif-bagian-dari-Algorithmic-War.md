@@ -1,6 +1,6 @@
- Masuknya [[Algorithmic War]] ke dalam ranah AI Generatif (Gen-AI) seperti ChatGPT, Gemini, atau Claude adalah babak baru yang sangat krusial. Jika media sosial adalah tempat pertempuran opini, maka AI Generatif adalah tempat pertempuran "Kebenaran Dasar" atau Knowledge Base.
+### Masuknya [[Algorithmic War]] ke dalam ranah AI Generatif (Gen-AI) seperti ChatGPT, Gemini, atau Claude adalah babak baru yang sangat krusial. Jika media sosial adalah tempat pertempuran opini, maka AI Generatif adalah tempat pertempuran "Kebenaran Dasar" atau Knowledge Base.
 ---
-## AI Generatif saat ini adalah "Hakim Informasi" baru dunia. Jika kita tidak kritis terhadap siapa yang melatih AI ini dan data apa yang digunakan, kita sedang menyerahkan hak kita untuk mengetahui kebenaran kepada algoritma yang telah dipengaruhi oleh Unit 8200 dan Big Tech.
+  AI Generatif saat ini adalah "Hakim Informasi" baru dunia. Jika kita tidak kritis terhadap siapa yang melatih AI ini dan data apa yang digunakan, kita sedang menyerahkan hak kita untuk mengetahui kebenaran kepada algoritma yang telah dipengaruhi oleh Unit 8200 dan Big Tech.
  
 
 Berikut adalah analisis mendalam bagaimana AI Generatif dipengaruhi oleh doktrin dan data yang bias dalam konteks Palestina:
