@@ -29,7 +29,7 @@ Aspek Mesin: Ini adalah "otak" di balik operasi. AI Cyber tidak butuh libur; ia 
 | Karakteristik   | Cyber Unit                                   | AI Cyber                                      |
 |-----------------|----------------------------------------------|-----------------------------------------------|
 | Status          | Lembaga Pemerintah (Birokrasi)               | Kapabilitas Teknologi (Perangkat Lunak)       |
-| Fungsi Utama    | Sensor dan Mediasi dengan Big Tech           | Otomatisasi Operasi dan Analisis Data         |
+| Fungsi Utama    | Sensor dan Mediasi dengan [[BigTech]]           | Otomatisasi Operasi dan Analisis Data         |
 | Metode          | Administratif & Diplomasi Digital            | Algoritmik & Peretasan Otomatis               |
 | Contoh Aksi     | Meminta Instagram menghapus video Gaza       | Menjalankan 30.000 bot untuk mengubah tren    |
 | Hubungan        | "Wajah" resmi penindasan digital             | "Mesin" tersembunyi di balik penindasan       |
@@ -42,7 +42,7 @@ Dalam operasionalnya terhadap Palestina dan aktivis global, keduanya bekerja sam
 
 
 
-* Cyber Unit kemudian menghubungi [BigTech] untuk memberikan "label teroris" atau "penyebar kebencian" pada orang-orang tersebut agar akun mereka dihapus.
+* Cyber Unit kemudian menghubungi [[BigTech]] untuk memberikan "label teroris" atau "penyebar kebencian" pada orang-orang tersebut agar akun mereka dihapus.
  ===
 Analisis Tajam: Mengapa Ini Berbahaya?
 
