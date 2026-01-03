@@ -19,3 +19,5 @@ Fire Weaver 2 dipakai di agresi militer Gaza 2023-2025 untuk koordinasi otomatis
 #### Elemen AI
 - AI untuk analisis pola sosial (gerak pejuang perlawanan), prediksi gerak target, dan estimasi damage otomatis. Machine learning proses data massal untuk prioritaskan target, kurangi waktu manusia.
  
+--
+>> [[home]]  >> [[Targeting AI]] >>   [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] 
