@@ -1,13 +1,25 @@
 Team Jorge atau Mossad-linked groups)
+* Analisis mengenai Team Jorge membawa kita ke bagian paling gelap dari industri manipulasi opini publik global. Jika Unit 8200 adalah "universitas"-nya, maka Team Jorge adalah "tentara bayaran" yang menjual keahlian intelijen tersebut kepada siapa pun yang mampu membayar untuk menghancurkan demokrasi atau memanipulasi narasi.
+ 
 
-Analisis mengenai Team Jorge membawa kita ke bagian paling gelap dari industri manipulasi opini publik global. Jika Unit 8200 adalah "universitas"-nya, maka Team Jorge adalah "tentara bayaran" yang menjual keahlian intelijen tersebut kepada siapa pun yang mampu membayar untuk menghancurkan demokrasi atau memanipulasi narasi.
+Poin Kritis: Masalah terbesarnya bukan hanya kebohongan yang mereka sebar, tapi bagaimana mereka merusak kepercayaan masyarakat global terhadap informasi apa pun. Jika semua orang ragu akan kebenaran, maka pihak yang memiliki kekuatan militer paling besarlah yang akan menang.
+---
+Team Jorge adalah tim kontraktor swasta Israel yang dipimpin oleh Tal Hanan (mantan anggota pasukan khusus Israel), yang terungkap pada Februari 2023 oleh investigasi Forbidden Stories dan The Guardian. Tim ini terlibat dalam operasi disinformasi, hacking, sabotase, dan manipulasi pemilu di lebih dari 30 negara, menggunakan bot, akun palsu, dan tool seperti AIMS (Advanced Impact Media Solutions) untuk menyebarkan berita palsu dan memengaruhi opini publik.
+
+### Hubungan dengan Mossad
+Tidak ada bukti langsung bahwa Team Jorge adalah bagian resmi Mossad (agen intelijen luar negeri Israel). Namun, ada link tidak langsung melalui:
+- **Background Personil**: Tal Hanan dan anggota tim memiliki latar belakang militer/intelijen Israel, termasuk hubungan dengan Unit 8200 (unit siber IDF) dan mantan agen Mossad. Hanan sendiri mengklaim koneksi dengan agensi intelijen Israel dalam pitch undercover.
+- **Operasi Selaras**: Aktivitas Team Jorge (hacking, disinformasi) mirip dengan operasi Mossad, seperti campur tangan pemilu atau sabotase terhadap musuh Israel (e.g., Iran). Laporan Haaretz menunjukkan banyak kontraktor Israel seperti ini punya ikatan tidak resmi dengan Mossad untuk "deniable operations" (operasi yang bisa disangkal).
+- **Koneksi Bisnis**: Hanan bekerja dengan perusahaan seperti Cambridge Analytica (terlibat skandal pemilu) dan punya klien dari kalangan politik/intelijen. Mossad sering gunakan kontraktor swasta untuk operasi covert, mirip Team Jorge yang tawarkan layanan "black ops" global.
+
+Objektif: Hubungan ini dugaan berdasarkan background, bukan bukti konkret Mossad langsung kendalikan Team Jorge. Kritik dari Forbidden Stories sebut ini "global disinformation machine" yang untungkan kepentingan Israel tanpa akuntabilitas.
 
 Berikut adalah bedah operasi Team Jorge   :
 
 1. Profil dan Pemimpin
  Team Jorge dipimpin oleh Tal Hanan, seorang mantan agen khusus militer Israel. Ia beroperasi di bawah radar selama puluhan tahun sebelum akhirnya dibongkar oleh konsorsium jurnalis internasional (Forbidden Stories) pada tahun 2023. Mereka bermarkas di Modi'in, Israel, sebuah kota yang strategis di antara Tel Aviv dan Yerusalem.
 
-2. Senjata Utama: Software AIMS
+2. Senjata Utama: Software [[AIMS]]
  Kekuatan utama mereka bukan terletak pada jumlah orang, melainkan pada teknologi AI yang mereka ciptakan sendiri, yaitu AIMS (Advanced Impact Media Solutions).
  Avatar Manusia Super: AIMS mengelola lebih dari 30.000 akun media sosial palsu yang sangat canggih. Akun-akun ini bukan bot sembarangan; mereka memiliki foto profil asli, riwayat postingan bertahun-tahun, dan bahkan akun di berbagai platform (Facebook, X, LinkedIn, YouTube) secara sinkron.
 
@@ -31,12 +43,11 @@ Test-Bed (Tempat Uji Coba): Banyak teknik manipulasi opini yang dijual Team Jorg
 
 Privatisasi Pendudukan: Dengan adanya tim seperti ini, pemerintah Israel bisa mendapatkan hasil dari sebuah operasi intelijen tanpa harus bertanggung jawab secara diplomatik (karena dilakukan oleh kontraktor swasta).
 
-Analisis Jujur: Tentara Bayaran Digital
+### Tentara Bayaran Digital
 
 Team Jorge adalah manifestasi dari "The Israeli Model": di mana keahlian militer dan intelijen yang didapat dari pendudukan Palestina dikomersialkan menjadi bisnis global yang sangat menguntungkan.
 
 Secara objektif, ini menciptakan ketimpangan informasi yang luar biasa. Palestina berjuang dengan kamera ponsel dan kejujuran di lapangan, sementara pihak lawan menggunakan superkomputer AI yang bisa menciptakan 30.000 suara palsu dalam satu detik untuk menenggelamkan kebenaran tersebut.
 
-Poin Kritis: Masalah terbesarnya bukan hanya kebohongan yang mereka sebar, tapi bagaimana mereka merusak kepercayaan masyarakat global terhadap informasi apa pun. Jika semua orang ragu akan kebenaran, maka pihak yang memiliki kekuatan militer paling besarlah yang akan menang.
 
 >> [[home]] >> [[Psyops AI]]  >> [[Drone Systems]] >> [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]]  >> [[Surveillance AI]]
