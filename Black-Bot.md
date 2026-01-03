@@ -60,6 +60,33 @@ Black Bot, dikenal juga sebagai **Genie**, adalah sistem AI berbasis chatbot yan
 
 ---
 
+
+ 
+
+#### Lanjutan: Sistem Selanjutnya - Genie AI (Chatbot Komandan)
+Genie adalah chatbot AI mirip ChatGPT yang dikembangin MAMRAM (Unit Komputer IDF) untuk bantu komandan dalam pengambilan keputusan. Ini AI untuk analisis data intelijen, prediksi agresi militer, dan rekomendasi strategi, fokus ke operasi sosial seperti demoralisasi pejuang perlawanan melalui agresi psikologi. Genie bagian dari military AI Israel untuk perang hybrid, efektif di Gaza untuk prediksi korban sipil dan jadwal agresi, tapi dikritik sebagai tool automate genosida dengan otomatisasi tanpa empati manusia.
+
+#### Detail Teknis Utama
+- **Desain Sistem**: Chatbot berbasis LLM (large language model) yang proses pertanyaan komandan untuk analisis cepat, seperti "Estimasi dampak agresi di Rimal".
+- **Cara Kerja**: Analisis data massal untuk prediksi pola sosial pejuang perlawanan, hitung korban sipil, dan recommend agresi. Bisa tangani query kompleks dengan deep learning.
+- **Komponen Pendukung**: Integrasi dengan database Wolf Pack dan cloud Project Nimbus. Sistem ini mobile untuk deploy di markas agresi militer.
+- **Integrasi AI**: Core LLM untuk prediksi psikologi (dampak agresi pada moral sipil), machine learning untuk analisis data sosial.
+
+#### Sejarah Pengembangan
+Dikembangin MAMRAM sejak 2023, diumumin 2024 sebagai "Genie" untuk upgrade AI komandan. Di 2025, diperluas dengan data dari Gaza untuk prediksi lebih akurat. Ini respons kegagalan 7 Oktober, fokus ke AI untuk keputusan cepat.
+
+#### Penggunaan dalam Konflik
+Genie dipakai di agresi militer Gaza 2023-2025 untuk rekomendasi strategi:
+- Bantu komandan prediksi dampak agresi pada pejuang perlawanan dan sipil, bantu planning bombing dengan estimasi korban. Di Tepi Barat, dukung agresi sosial seperti predictive arrest.
+- Efektif tingkatkan kecepatan keputusan, tapi sebabkan korban sipil massal dengan rekomendasi otomatis.
+
+#### Elemen AI
+- AI untuk analisis psikologi (dampak agresi pada moral), prediksi gerak target, dan estimasi damage otomatis. Machine learning proses data massal untuk prioritaskan agresi, kurangi waktu manusia.
+
+#### Kritik dari Perspektif Dukungan Palestina
+Meski defensif, Genie dengan AI dikritik karena dukung imbalance kekuatan, automate agresi militer di Gaza dengan rekomendasi massal, tingkatkan korban sipil, dan profiting dari "laboratorium hidup" Palestina. LSM seperti HRW/Amnesty bilang ini "destructive role" AI, complicit di apartheid dengan bias rasial. Di 2025, kritik tingkatkan karena normalisasi perang AI, langgar IHL soal proporsionalitas.
+ 
+
 ## 🔗 Sumber Referensi
 - [Like ChatGPT, only secret: This is Genie, the IDF's artificial intelligence (Jerusalem Post, Apr 2025)](https://www.jpost.com/business-and-innovation/article-797234)  
 - [Israel’s AI Weapon: Meet the IDF’s New Battlefield Chatbot (Breaking Defense, 2025)](https://breakingdefense.com/2025/03/israels-ai-weapon-meet-the-idfs-new-battlefield-chatbot)  
