@@ -29,4 +29,16 @@ Operasi Lintas Batas: Karena jangkauannya yang mencapai 300 km, rudal ini lebih 
 
 Label "Battle-Proven": Seperti banyak teknologi militer Israel lainnya, sistem ini dipasarkan secara global dengan label "teruji di medan tempur" (combat-proven), yang sering kali merujuk pada penggunaan teknologi serupa dalam agresi militer di  Gaza.
 
+## 📊 Tabel Komparatif Sistem & Alat
+
+| Nama          | Bentuk        | Fungsi Utama                                      | Jarak/Skala         |
+|---------------|---------------|---------------------------------------------------|---------------------|
+| **Bullseye**  | Rudal Jelajah | Menghancurkan bunker atau kapal secara mandiri    | >300 km             |
+| **Smart Shooter** | Alat Bidik   | Membantu tentara menembak tepat sasaran           | <500 m              |
+| **The Gospel (Habsora)** | Perangkat Lunak | Memilih target bangunan menggunakan AI (analisis data) | Skala analisis, bukan jarak fisik |
+
+---
+
+ 
+
 [[Home]] >> [[Targeting AI]] 
