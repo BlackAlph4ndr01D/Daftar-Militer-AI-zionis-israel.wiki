@@ -1,3 +1,4 @@
+ 
 Konsep "God's Eye View" (  mata tuhan) dalam konteks militer Israel adalah pencapaian tertinggi dari integrasi AI, Big Data, dan pengawasan tanpa henti. Ini merujuk pada kemampuan untuk melihat, mendengar, dan melacak siapa pun, di mana pun, kapan pun, secara real-time di seluruh wilayah Palestina.
 
 Jika Palantir adalah otaknya dan Unit 8200 adalah sensornya, maka God's Eye adalah hasil akhir dari sistem tersebut—sebuah kondisi di mana privasi warga Palestina benar-benar musnah.
@@ -47,3 +48,5 @@ Bagi warga Palestina, God's Eye bukan sekadar teknologi, melainkan beban psikolo
 Hasbunalloh wa ni'mal wakil ... Laa hawla walla quwwata illa billah
 
  [[HOME]]
+
+<img width="1024" height="1024" alt="Gemini_Generated_Image_ig5l7eig5l7eig5l" src="https://github.com/user-attachments/assets/93c75029-6211-456d-88a5-0599c5dd91e1" />
