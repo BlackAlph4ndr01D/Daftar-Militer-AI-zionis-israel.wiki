@@ -1,3 +1,5 @@
+
+
  #  Analisis   tentang Peran AI Militer Israel sebagai Penyebab Syahid Abu Ubaidah
 
 ---
@@ -70,3 +72,5 @@ Tajam: Peran AI ini automate siklus pembunuhan (data → prediksi → strike), e
 ---
 
 >> [[home]]  >> [[Drone Systems]] >> [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
+
+![WhatsApp Image 2026-01-04 at 18 07 36](https://github.com/user-attachments/assets/2df76ade-8dbe-42d7-888d-c3a38f6d125d)
