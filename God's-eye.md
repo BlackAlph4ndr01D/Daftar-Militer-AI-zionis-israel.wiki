@@ -49,4 +49,4 @@ Hasbunalloh wa ni'mal wakil ... Laa hawla walla quwwata illa billah
 
  [[HOME]]
 
-<img width="1024" height="1024" alt="Gemini_Generated_Image_ig5l7eig5l7eig5l" src="https://github.com/user-attachments/assets/93c75029-6211-456d-88a5-0599c5dd91e1" />
+ 
