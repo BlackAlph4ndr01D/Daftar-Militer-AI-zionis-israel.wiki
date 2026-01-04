@@ -65,5 +65,6 @@ Istilah **"Dual-Use"** (Kegunaan Ganda) adalah tameng hukum yang digunakan Big T
 ---
 
 **Analisis Objektif:**
-Keberhasilan atau kegagalan serangan AI Israel di Gaza adalah refleksi langsung dari kemampuan teknologi [[Silicon Valley]]. Gaza bukan hanya medan perang bagi Israel, tetapi juga merupakan pembuktian efektivitas infrastruktur *cloud* dan AI milik Big Tech dalam skala konflik yang nyata.
+Keberhasilan atau kegagalan serangan AI Israel di Gaza adalah refleksi langsung dari kemampuan teknologi Gaza bukan hanya medan perang bagi Israel, tetapi juga merupakan pembuktian efektivitas infrastruktur *cloud* dan AI milik Big Tech dalam skala konflik yang nyata.
  
+ [[<img width="1024" height="1024" alt="Gemini_Generated_Image_miyoymiyoymiyoym" src="https://github.com/user-attachments/assets/8df58ed3-758e-425f-93c2-5a190cc25134" />]].
