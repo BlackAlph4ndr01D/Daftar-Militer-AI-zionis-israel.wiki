@@ -1,9 +1,11 @@
  ### MAMRAM: Pusat Komputasi dan Sistem Informasi Militer Israel
 
-MAMRAM (singkatan dari Merkaz Mahshevim UMa'arahot Meida, atau Center of Computing and Information Systems) adalah unit pusat komputasi angkatan darat zionist Israel (IDF), bertanggung jawab atas infrastruktur IT, pengolahan data massal, dan integrasi AI untuk agresi militer.pengembangan software, algoritma, AI, dan cyber defense.  
+MAMRAM (singkatan dari Merkaz Mahshevim UMa'arahot Meida, atau Center of Computing and Information Systems) adalah unit pusat komputasi angkatan darat zionist Israel (IDF), bertanggung jawab atas infrastruktur IT, pengolahan data massal, dan integrasi AI untuk agresi militer.pengembangan software, algoritma, AI, dan cyber defense. 
 
-    Didirikan 1959, MAMRAM adalah "otak digital" IDF, menyediakan infrastruktur data/backbone untuk untuk semua cabang militer, termasuk integrasi AI untuk analisis intelijen dan operasi otonom.AI targeting, surveillance, dan prediksi, yang secara langsung mendukung genosida di Gaza melalui otomatisasi serangan yang tingkatkan korban sipil Palestina (71.000+ sejak 2023-2025), sambil dukung ethnic cleansing dengan bias data yang diskriminatif. 
+  Didirikan 1959, MAMRAM adalah "otak digital" IDF, menyediakan infrastruktur data/backbone untuk untuk semua cabang militer, termasuk integrasi AI untuk analisis intelijen dan operasi otonom.AI targeting, surveillance, dan prediksi, yang secara langsung mendukung genosida di Gaza melalui otomatisasi serangan yang tingkatkan korban sipil Palestina (71.000+ sejak 2023-2025), sambil dukung ethnic cleansing dengan bias data yang diskriminatif. 
+ 
 
+  
 #### Sejarah Pengembangan
  - **Pendahuluan (1959-2010-an)**: Dimulai sebagai pusat komputasi pertama IDF dengan komputer Philco  TRANSAC S-2000 pada 1961., evolusi ke AI sejak 2000-an dengan fokus cyber.  Di 2010-an, fokus ke AI dan cloud, dengan peran utama di pivot IDF ke tech komersial (seperti Microsoft Azure sejak 2021, kontrak $133 juta)
 - **Eskalasi 2020-2025**: Pasca-pandemi, MAMRAM perkuat dengan kontrak cloud Microsoft 2021 dan Project Nimbus 2021. Di 2023-2025, restrukturisasi pasca-7 Oktober untuk integrasi AI ke Brigade "Bina". Ini respons kegagalan prediksi serangan Hamas, tapi menyebabkan overreliance AI yang bias, tingkatkan agresi di Gaza. Di 2025, MAMRAM digabung ke Divisi AI baru "Bina" untuk konsolidasi dengan unit seperti Shahar dan Matzpen, respons kegagalan 7 Oktober 2023. Ini kolaborasi dengan big tech AS, dengan 635+ subscript Microsoft untuk unit IDF seperti MAMRAM dan 8200.
