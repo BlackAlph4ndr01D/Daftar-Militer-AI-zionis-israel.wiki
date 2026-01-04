@@ -1,4 +1,4 @@
-Keterlibatan Starlink (SpaceX milik Elon Musk) dalam konflik Gaza adalah salah satu babak paling kontroversial dalam sejarah Apartheid Digital. Kasus ini menunjukkan bagaimana kontrol atas konektivitas satelit menjadi alat tawar-menawar politik dan militer yang sangat krusial.
+#### Keterlibatan Starlink (SpaceX milik Elon Musk) dalam konflik Gaza adalah salah satu babak paling kontroversial dalam sejarah [[Apartheid Digital]]. Kasus ini menunjukkan bagaimana kontrol atas konektivitas satelit menjadi alat tawar-menawar politik dan militer yang sangat krusial.
 
 Berikut adalah analisis tajam mengenai peran Starlink sebagai "tulang punggung" yang diperebutkan di Gaza:
 
@@ -6,11 +6,11 @@ Berikut adalah analisis tajam mengenai peran Starlink sebagai "tulang punggung" 
 
 Sejak awal agresi, Israel melakukan pemutusan total akses internet dan telekomunikasi di Gaza. Tujuannya adalah menciptakan "[[Blackout Digital]]" agar:
 
-Dunia tidak bisa melihat bukti kejahatan perang secara real-time.
+* Dunia tidak bisa melihat bukti kejahatan perang secara real-time.
 
-Warga Palestina tidak bisa saling berkoordinasi.
+* Warga Palestina tidak bisa saling berkoordinasi.
 
-Sistem AI militer Israel memiliki kendali penuh atas arus informasi.
+* Sistem AI militer Israel memiliki kendali penuh atas arus informasi.
 
 Ketika Elon Musk mengusulkan untuk menyediakan akses Starlink bagi organisasi bantuan internasional di Gaza, militer Israel (terutama Unit 8200) bereaksi keras. Alasan mereka: Starlink akan menembus "blokade informasi" yang telah mereka bangun dan memungkinkan komunikasi yang tidak bisa disadap dengan mudah oleh sistem Orion.
 
@@ -26,11 +26,16 @@ Penyaringan Data: Muncul kekhawatiran bahwa setiap terminal Starlink yang berope
 
 3. Komplisitas Infrastruktur: Starlink vs. Unit 8200
 
-Dalam peta jalan Moon Shot, Starlink mewakili infrastruktur yang ambigu:
+Dalam peta jalan [[Moon Shot]], Starlink mewakili infrastruktur yang ambigu:
 
-AspekFungsi Starlink di GazaDampak bagi PalestinaKonektivitasMenyediakan internet satelit di tengah pemadaman total.Menjadi satu-satunya jalur komunikasi darurat bagi medis.KontrolDikontrol sepenuhnya oleh lisensi militer Israel.Memperkuat posisi Israel sebagai pemegang saklar "hidup-mati" komunikasi.SurveilansPotensi integrasi metadata dengan sistem Palantir.Risiko bahwa komunikasi bantuan tetap terpantau oleh AI militer.4. Starlink sebagai Alat Diplomasi Teknologi
+| **Aspek**        | **Fungsi Starlink di Gaza**                                   | **Dampak bagi Palestina**                                      |
+|-------------------|---------------------------------------------------------------|----------------------------------------------------------------|
+| **Konektivitas**  | Menyediakan internet satelit di tengah pemadaman total        | Menjadi satu-satunya jalur komunikasi darurat bagi medis       |
+| **Kontrol**       | Dikontrol sepenuhnya oleh lisensi militer Israel              | Memperkuat posisi Israel sebagai pemegang saklar "hidup-mati" komunikasi |
+| **Surveilans**    | Potensi integrasi metadata dengan sistem Palantir             | Risiko bahwa komunikasi bantuan tetap terpantau oleh AI militer |
 
-Bagi Silicon Valley, kasus Starlink menunjukkan bahwa perusahaan teknologi besar tidak lagi netral. Elon Musk menggunakan Starlink sebagai alat diplomasi:
+
+Bagi [[Silicon Valley]], kasus Starlink menunjukkan bahwa perusahaan teknologi besar tidak lagi netral. Elon Musk menggunakan Starlink sebagai alat diplomasi:
 
 Di Ukraina: Starlink digunakan sebagai tulang punggung pertahanan melawan Rusia.
 
