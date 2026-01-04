@@ -13,7 +13,7 @@ Hubungan dengan pejuang perlawanan Palestina adalah konfrontasi langsung—opera
  Laporan dari UN sebut bahwa operasi ini  melanggar IHL dengan korban sipil tinggi dan pengusiran paksa warga Tepi Barat dari rumahnya.
 
 #### Kronologi dan Detail Operasi
-- **Pemicu dan Peluncuran**: Dimulai 21 Januari 2025 sebagai respons upaya Fatah (faksi Palestina) lawan pengaruh Hamas di kamp Jenin. IDF sebut operasi untuk "hancurkan teroris" di utara Tepi Barat, tapi tajam ini sambung dengan eskalasi Gaza [[Operaion Iron Swords]] untuk "bersihkan" pejuang perlawanan secara regional.   Operasi melibatkan 5.000+ tentara, tank, dan drone, durasi terpanjang di Tepi Barat (lima minggu).
+- **Pemicu dan Peluncuran**: Dimulai 21 Januari 2025 sebagai respons upaya Fatah (faksi Palestina) lawan pengaruh Hamas di kamp Jenin. IDF sebut operasi untuk "hancurkan teroris" di utara Tepi Barat, tapi tajam ini sambung dengan eskalasi Gaza [[Operation Iron Swords]] untuk "bersihkan" pejuang perlawanan secara regional.   Operasi melibatkan 5.000+ tentara, tank, dan drone, durasi terpanjang di Tepi Barat (lima minggu).
 - **Fase Utama**:
   - **Minggu Pertama (21-28 Januari)**: Serangan masif di Jenin dan kamp pengungsi, dengan blockade dan serangan udara. IDF hancurkan rumah dan infrastruktur, sebabkan 200+ korban sipil tewas.
   - **Minggu Kedua-Kelima (Februari)**: Eskalasi ke kamp pengungsi lain seperti Tulkarm dan Nablus, dengan penggunaan drone AI untuk targeting presisi. Hasil: Hampir kosongkan kamp pengungsi, dengan 40.000 orang mengungsi ke selatan atau Yordania.
