@@ -9,3 +9,23 @@
 | 👁️ Sensor & Pengawasan     | Corsight Facial, Facial Recognition, FRT, Hikvision, Edge 360, Eiten, Eiten (UAV), Guardian, Red Wolf, Blue Wolf, White Wolf, Black Bot |
 | ⚡ Eksperimen & Senjata     | Anti Laser, Quantum Radar, Viper, Z Mag, Z Tube |
 | 📑 Dokumentasi & Kritik     | Disclaimer, Divisi AI Zionist Israel, Framing Etis, Navigasi Dokumentasi Publik, Resiko dan Kritik, Risiko dan Kritik, Kategori |
+
+
+### Tabel 2
+
+| **Kategori**                  | **Entitas / Teknologi**                          | **Peran / Fungsi**                                                                 |
+|--------------------------------|--------------------------------------------------|-------------------------------------------------------------------------------------|
+| **Tokoh & Narasi Algoritmik**  | Abu Ubaidah, Eliminasi oleh Algoritma            | Contoh individu yang dijadikan target melalui sistem algoritmik                     |
+| **AI & Brigade Digital**       | AI Brigade, AI Cyber, AI Radar, AIMS             | Unit khusus yang mengintegrasikan AI untuk operasi militer                          |
+| **Algorithmic War**            | Algorithmic Warfare, Death Workflow, Predictive Policing | Alur kerja algoritmik untuk targeting, profiling, dan eksekusi                     |
+| **BigTech Infrastruktur**      | Google (Project Nimbus), Amazon (AWS), Microsoft (Azure), Intel, Nvidia | Cloud, GPU, dan chip untuk pemrosesan data skala besar                              |
+| **Palantir & Analitik**        | Palantir Foundry, Palantir Gotham                | Integrasi data satelit, biometrik, dan media sosial untuk peta operasional          |
+| **Social Media & Sensor**      | Meta (Facebook, Instagram, WhatsApp), Moderasi Bahasa Arab | Penyensoran konten, metadata komunikasi, dan sensor AI                             |
+| **Surveillance & Recognition** | Blue Wolf, Red Wolf, Corsight Facial, FRT, Hikvision | Sistem pengenalan wajah, biometrik, dan kamera pengawas                            |
+| **Drone & Robotics**           | Heron TP, Hermes 900, Orbiter 4/5, Xtend Drone, Dogo Robot | UAV dan robot otonom untuk operasi udara dan darat                                  |
+| **Air Defense Systems**        | Iron Dome AI, Arrow 3/4, Barak MX, C Dome        | Sistem pertahanan udara berbasis AI                                                 |
+| **Cyber & PsyOps**             | PsyOps AI, Team Jorge, Cyber AI Nexus            | Operasi psikologis dan perang siber berbasis AI                                     |
+| **Eksperimen & Apartheid Digital** | Apartheid Digital, Orion, Moon Shot, Blackout Digital | Infrastruktur pengawasan dan kontrol populasi                                       |
+| **Ekosistem Silicon Valley**   | Cisco, Dell, IBM, Nebius, Anduril                | Perusahaan teknologi yang menyediakan hardware, cloud, dan integrasi sistem         |
+| **Senjata & Rudal AI**         | Bullseye, Spike AI, Stunner, Predator, ThunderB  | Rudal dan sistem senjata dengan algoritma targeting                                 |
+| **Disclaimer & Framing Etis**  | Disclaimer, Framing Etis, Tentang Wiki Ini       | Penjelasan etis dan tujuan dokumentasi                                              |
