@@ -35,6 +35,7 @@ Predictive Control: Sebelum seseorang keluar dari rumah untuk melakukan protes, 
 Total Transparency for the Oppressor: Warga Palestina hidup dalam kondisi transparan total, sementara identitas tentara atau pemukim ilegal seringkali disamarkan atau dilindungi dari sistem yang sama.
 
 4. Komplisitas Silicon Valley dalam Membangun "God's Eye"
+
 | **Perusahaan**   | **Peran dalam "God's Eye"**                                                                 |
 |------------------|----------------------------------------------------------------------------------------------|
 | **Palantir**     | Menyusun semua potongan data (video, chat, lokasi) menjadi satu peta visual yang koheren     |
