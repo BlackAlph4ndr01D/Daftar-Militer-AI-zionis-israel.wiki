@@ -1,10 +1,9 @@
-Konsep "God's Eye View" (Pandangan Mata Tuhan) dalam konteks militer Israel adalah pencapaian tertinggi dari integrasi AI, Big Data, dan pengawasan tanpa henti. Ini merujuk pada kemampuan untuk melihat, mendengar, dan melacak siapa pun, di mana pun, kapan pun, secara real-time di seluruh wilayah Palestina.
+Konsep "God's Eye View" (  mata tuhan) dalam konteks militer Israel adalah pencapaian tertinggi dari integrasi AI, Big Data, dan pengawasan tanpa henti. Ini merujuk pada kemampuan untuk melihat, mendengar, dan melacak siapa pun, di mana pun, kapan pun, secara real-time di seluruh wilayah Palestina.
 
 Jika Palantir adalah otaknya dan Unit 8200 adalah sensornya, maka God's Eye adalah hasil akhir dari sistem tersebut—sebuah kondisi di mana privasi warga Palestina benar-benar musnah.
 
 1. Arsitektur "God's Eye" di Palestina
-
-Sistem ini bekerja dengan menyatukan berbagai lapisan teknologi menjadi satu gambaran utuh yang dapat diakses oleh komandan di markas besar maupun prajurit di lapangan melalui aplikasi Hunter:
+ Sistem ini bekerja dengan menyatukan berbagai lapisan teknologi menjadi satu gambaran utuh yang dapat diakses oleh komandan di markas besar maupun prajurit di lapangan melalui aplikasi Hunter:
 
 Lapisan Langit (Aerial Persistence): Drone yang terbang 24/7 (seperti Hermes 900) menggunakan AI untuk melakukan "Wide Area Motion Imagery" (WAMI). Mereka tidak hanya melihat satu titik, tapi merekam pergerakan seluruh kota sekaligus.
 
@@ -15,8 +14,7 @@ Lapisan Biometrik (Ground Level): Kamera Red Wolf di setiap sudut jalan dan chec
 Lapisan Arsip (Big Data): Menggunakan infrastruktur Cloud Google/Amazon, sistem ini menyimpan riwayat hidup warga Palestina selama puluhan tahun. AI bisa melakukan "rewind" (mundur) untuk melihat siapa saja yang ditemui oleh seorang target 5 tahun yang lalu.
 
 2. Implementasi dalam Serangan Gaza
-
-Dalam perang di Gaza, God's Eye digunakan untuk menjalankan sistem Targeting Factory:
+ Dalam perang di Gaza, God's Eye digunakan untuk menjalankan sistem Targeting Factory:
 
 Analisis Pola: AI mendeteksi jika ada anomali, misalnya sebuah rumah yang tiba-tiba menerima banyak tamu di jam yang tidak biasa.
 
@@ -27,8 +25,7 @@ Keputusan Instan: Jika salah satu tamu memiliki "skor risiko" tinggi dari sistem
 Eksekusi: Seluruh proses ini terjadi dalam hitungan menit—sebuah kecepatan yang hanya mungkin dicapai jika militer memiliki pandangan "God's Eye".
 
 3. "God's Eye" sebagai Alat Apartheid Digital
-
-Di Tepi Barat, teknologi ini menciptakan Penjara Terbuka Digital:
+ Di Tepi Barat, teknologi ini menciptakan Penjara Terbuka Digital:
 
 Predictive Control: Sebelum seseorang keluar dari rumah untuk melakukan protes, militer mungkin sudah mengetahuinya karena AI mendeteksi pola komunikasi atau pembelian barang tertentu melalui kartu kredit/e-wallet.
 
@@ -46,5 +43,7 @@ Total Transparency for the Oppressor: Warga Palestina hidup dalam kondisi transp
 
 
 Bagi warga Palestina, God's Eye bukan sekadar teknologi, melainkan beban psikologis. Kesadaran bahwa tidak ada tempat yang tersembunyi—bahkan di dalam ruang pribadi—menciptakan apa yang disebut para sosiolog sebagai Panoptikon Digital. Hal ini bertujuan untuk mematahkan semangat perlawanan dengan menunjukkan bahwa "perlawanan itu mustahil karena kami melihat segalanya."
+
+Hasbunalloh wa ni'mal wakil ... Laa hawla walla quwwata illa billah
 
  [[HOME]]
