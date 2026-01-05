@@ -85,3 +85,4 @@ Kesimpulan: Penjajahan Logistik
 Melalui sistem Orion, militer Israel memiliki kemampuan untuk "menghidupkan atau mematikan" akses kehidupan di Gaza hanya dengan satu klik pada dashboard AI mereka. Ini adalah manifestasi paling gelap dari Apartheid Digital, di mana teknologi canggih dari Silicon Valley digunakan untuk memanipulasi kebutuhan dasar manusia (pangan dan medis) sebagai bagian dari strategi perang jangka panjang. 
 
  [[Home]]
+<img width="1024" height="1024" alt="Gemini_Generated_Image_1w4oel1w4oel1w4o" src="https://github.com/user-attachments/assets/b8dfcf11-64c2-48fb-8a73-9ddd3ffd13ed" />
