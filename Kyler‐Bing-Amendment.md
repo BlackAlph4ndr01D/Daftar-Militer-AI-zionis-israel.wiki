@@ -43,8 +43,8 @@ Kyler-Bing Amendment adalah bukti bahwa Apartheid Digital didukung oleh kebijaka
 
 Ini bukan sekadar masalah privasi, melainkan masalah keadilan informasi. Selama publik tidak bisa melihat dengan jelas, kejahatan bisa terjadi dalam bayang-bayang yang dilegalkan oleh hukum.
 
---
-Upaya jurnalis investigasi (seperti Bellingcat) dan lembaga internasional (seperti UNOSAT) untuk menembus sensor Kyler-Bing Amendment (KBA) adalah bentuk nyata dari perlawanan terhadap Apartheid Digital. Saat militer menggunakan God's Eye untuk menyerang, para peneliti menggunakan "Mata Dunia" untuk mendokumentasikan kebenaran.
+---
+### Upaya jurnalis investigasi (seperti Bellingcat) dan lembaga internasional (seperti UNOSAT) untuk menembus sensor Kyler-Bing Amendment (KBA) adalah bentuk nyata dari perlawanan terhadap Apartheid Digital. Saat militer menggunakan God's Eye untuk menyerang, para peneliti menggunakan "Mata Dunia" untuk mendokumentasikan kebenaran.
 
 Berikut adalah taktik dan teknologi yang digunakan untuk memecah kebuntuan sensor tersebut:
 
