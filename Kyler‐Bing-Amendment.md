@@ -19,7 +19,13 @@ Penyangkalan Realitas: Hal ini memungkinkan narasi militer Israel untuk mendomin
 3. Asimetri Informasi: "[[God's Eye]]" vs "Public Blindness"
  Kyler-Bing Amendment menciptakan ketimpangan informasi yang ekstrem:
 
-PihakAkses SatelitKemampuanMiliter Israel (Unit 8200)Resolusi Ultra-Tinggi (cm)Melihat setiap individu, plat nomor kendaraan, dan lubang kecil di atap.Publik / Aktivis / PBBResolusi Rendah (meter)Hanya melihat kotak-kotak buram; sulit membedakan antara truk bantuan dan tank.
+# Comparative Table: Satellite Access & Capabilities
+
+| Pihak                     | Akses Satelit             | Kemampuan                                                                 |
+|----------------------------|---------------------------|---------------------------------------------------------------------------|
+| Militer Israel (Unit 8200) | Resolusi Ultra-Tinggi (cm) | Melihat setiap individu, plat nomor kendaraan, dan lubang kecil di atap.  |
+| Publik / Aktivis / PBB     | Resolusi Rendah (meter)   | Hanya melihat kotak-kotak buram; sulit membedakan antara truk bantuan dan tank. |
+
 
 Sistem [[Orion]] dan [[God's Eye]] beroperasi di atas level resolusi ini, sementara warga dunia dipaksa melihat Palestina melalui "lensa yang kotor".
 
@@ -36,5 +42,7 @@ Kesimpulan: Sensor yang Dilegalkan
 Kyler-Bing Amendment adalah bukti bahwa Apartheid Digital didukung oleh kebijakan luar negeri negara adidaya. Ini adalah cara legal untuk memastikan bahwa dunia tetap "buta" terhadap apa yang sebenarnya terjadi di tanah Palestina, sementara penjajah memiliki penglihatan total dari langit.
 
 Ini bukan sekadar masalah privasi, melainkan masalah keadilan informasi. Selama publik tidak bisa melihat dengan jelas, kejahatan bisa terjadi dalam bayang-bayang yang dilegalkan oleh hukum.
+
+
  [[Home]]
  
