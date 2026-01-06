@@ -43,6 +43,50 @@ Kyler-Bing Amendment adalah bukti bahwa Apartheid Digital didukung oleh kebijaka
 
 Ini bukan sekadar masalah privasi, melainkan masalah keadilan informasi. Selama publik tidak bisa melihat dengan jelas, kejahatan bisa terjadi dalam bayang-bayang yang dilegalkan oleh hukum.
 
+--
+Upaya jurnalis investigasi (seperti Bellingcat) dan lembaga internasional (seperti UNOSAT) untuk menembus sensor Kyler-Bing Amendment (KBA) adalah bentuk nyata dari perlawanan terhadap Apartheid Digital. Saat militer menggunakan God's Eye untuk menyerang, para peneliti menggunakan "Mata Dunia" untuk mendokumentasikan kebenaran.
 
+Berikut adalah taktik dan teknologi yang digunakan untuk memecah kebuntuan sensor tersebut:
+
+1. Mengalihkan Pandangan ke Satelit Non-AS
+
+KBA hanya berlaku bagi perusahaan Amerika. Untuk mendapatkan gambar yang tajam, para penyelidik beralih ke penyedia satelit di luar yurisdiksi AS:
+
+Airbus (Prancis): Satelit Pléiades milik Airbus menyediakan citra dengan resolusi sangat tinggi (hingga 0,5 meter) yang seringkali lebih tajam daripada yang tersedia di Google Maps. Peneliti hak asasi manusia menggunakan data ini untuk memetakan kehancuran bangunan secara mendetail.
+
+Copernicus Sentinel (Uni Eropa): Meskipun resolusi optiknya lebih rendah, satelit Sentinel-1 menggunakan teknologi Radar (SAR). Radar bisa menembus awan, asap, dan debu peperangan, serta mendeteksi perubahan struktur bangunan meskipun gambar optiknya sengaja dikaburkan.
+
+Satelit Komersial China: Beberapa jurnalis mulai menjajaki penyedia satelit China yang tidak terikat oleh regulasi KBA untuk mendapatkan bukti visual alternatif.
+
+2. Teknik "Forensic Architecture" & Photogrammetry
+
+Karena gambar dari langit sering diburamkan, organisasi seperti Forensic Architecture menggunakan teknik rekonstruksi 3D:
+
+Cross-Referencing: Mereka menggabungkan gambar satelit yang buram dengan ribuan video media sosial yang diunggah warga Gaza di lapangan.
+
+Photogrammetry: Dengan algoritma AI, mereka menjahit video-video amatir tersebut menjadi model 3D bangunan yang hancur. Ini memungkinkan mereka membuktikan adanya "kejahatan perang" (seperti penggunaan bom tertentu) yang tidak terlihat dari satelit yang disensor.
+
+3. Deteksi Perubahan Berbasis Radar (Change Detection)
+
+Peneliti dari universitas (seperti CUNY dan Oregon State) menggunakan data radar untuk menghitung skala kehancuran total:
+
+Stability Mapping: Radar sangat sensitif terhadap tekstur permukaan. Jika sebuah bangunan rata dengan tanah, pantulan radarnya akan berubah drastis. Teknik ini memungkinkan mereka menghitung bahwa hingga 70% bangunan di Gaza telah rusak atau hancur, bahkan ketika penyedia satelit AS menolak merilis foto terbaru yang tajam.
+
+4. Perbandingan: Akses Militer vs. Akses Publik (Penyelidikan)
+
+# Comparative Table: God's Eye vs Independent Investigation
+
+| Aspek        | God's Eye (Militer Israel)                | Penyelidikan Independen (Bellingcat / UN)                |
+|--------------|-------------------------------------------|----------------------------------------------------------|
+| **Sumber Data** | Satelit Rahasia & Unit 8200               | Satelit EU (Sentinel), Airbus, & OSINT                   |
+| **Tujuan**      | Targeting & Penghancuran                  | Dokumentasi & Akuntabilitas Hukum                        |
+| **Kendala**     | Tidak ada (dijamin KBA)                   | Dibatasi secara legal oleh KBA di AS                     |
+| **Hasil Akhir** | Serangan Otomatis                         | Laporan Bukti untuk ICJ / ICC                            |
+| **Kesimpulan**  | Perang atas Realitas                      | Perang atas Realitas                                     |
+
+
+Upaya menembus KBA adalah perjuangan untuk memastikan bahwa genosida tidak terjadi dalam kegelapan. Saat Kyler-Bing Amendment berusaha melindungi narasi penindas dengan mengaburkan gambar, teknologi open-source (OSINT) dan satelit internasional bertindak sebagai instrumen transparansi. Ini menunjukkan bahwa meskipun Apartheid Digital sangat kuat, ia tidak lagi memiliki monopoli absolut atas kebenaran visual.
+
+ 
  [[Home]]
  
