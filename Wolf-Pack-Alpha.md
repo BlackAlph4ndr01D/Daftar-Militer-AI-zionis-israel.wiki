@@ -33,9 +33,11 @@ Key Point: Mengontrol ekonomi dan ruang gerak pekerja melalui pengawasan biometr
 
  Ini adalah level tertinggi dan yang paling rahasia dari ekosistem "Serigala". Jika Blue, Red, dan White Wolf adalah unit operasionalnya, maka Wolf Pack Alpha adalah "Otak Besar" atau Central Intelligence Core yang menyatukan semuanya.
 
- 
+--- 
 
-Wolf Pack Alpha: The Central Neural Network
+# Wolf Pack Alpha: The Central Neural Network
+
+---
 
 Wolf Pack Alpha bukanlah perangkat keras, melainkan sebuah Big Data Analytics Platform yang mengintegrasikan seluruh data biometrik, aktivitas digital, dan rekaman lapangan menjadi satu profil tunggal (Single Person View) bagi setiap warga Palestina.
 
