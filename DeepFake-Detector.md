@@ -56,9 +56,9 @@ Sensor Digital: Pemerintah bisa menggunakan alat ini untuk menghapus konten krit
 
  
  
-|> Kinetic Warfare (Ledakan & Pembunuhan: Lavender, Gospel, Pillar of Fire).
-|> Surveillance Warfare (Pengawasan: Wolf Pack, Orion).
-|> Cognitive Warfare (Perang Pikiran: DeepFake Detector, Depth of Wisdom).
+>> Kinetic Warfare (Ledakan & Pembunuhan: Lavender, Gospel, Pillar of Fire).
+>> Surveillance Warfare (Pengawasan: Wolf Pack, Orion).
+>> Cognitive Warfare (Perang Pikiran: DeepFake Detector, Depth of Wisdom).
 
 ---
 
