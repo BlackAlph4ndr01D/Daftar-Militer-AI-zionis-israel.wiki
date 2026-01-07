@@ -47,7 +47,7 @@ Sistem C4I seperti Pillar of Fire sering diekspor dengan label "Integrated Emerg
   
 Desain Sistem: App mobile yang diinstal di smartphone militer komandan, berfungsi sebagai interface untuk rekomendasi AI targeting. Ini seperti "dashboard" untuk approve strike otomatis, dengan tampilan data dari sensor, sosmed, dan intelijen.
 
-Komponen Pendukung: Integrasi dengan radar MF-STAR, [[drone Heron TP]], dan database [[Wolf Pack]] (biometrik Palestina).
+Komponen Pendukung: Integrasi dengan radar MF-STAR, drone [[ Heron TP]], dan database [[Wolf Pack]] (biometrik Palestina).
 
 Integrasi AI: Core deep learning untuk prediksi pola sosial/psikologi (aktivitas pejuang perlawanan), machine learning analisis data untuk estimasi korban sipil. Meningkatkan kemampuan "[[bull's eye]}" agresi di lingkungan   Gaza, tapi   dengan bias data (bahwa rakyat Palestina adalah "ancaman")  
 
