@@ -19,6 +19,9 @@
 | **[[Wolf Pack Alpha]]** | Integrated Surveillance | Sistem gabungan untuk pelacakan massal | Integrasi sensor, AI tracking | Pengawasan massal, represi politik |
 | **[[Pillar of Fire]]** | AI Strike Coordination | Mengkoordinasikan serangan berbasis AI | Data real-time, sistem senjata otomatis | Risiko eskalasi militer, korban sipil |
 
+>> [[DeepFake Detector]] Deteksi konten deepfake
+>> [[DeepFake Hunter]] Identifikasi & pelacakan deepfake
+
 ---
 
 >> lihat juga   [[Andromeda NVIDIA]] >>>  [[home]] >> [[Air Defense Systems]] >> [[Drone Systems]] >> [[Ground Robots]] >> [[Targeting AI]] >> [[Strategic AI]] << [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
