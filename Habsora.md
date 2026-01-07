@@ -31,16 +31,12 @@ Targeting Infrastructure: Habsora secara spesifik sering menandai "Power Targets
 
 Spesifikasi Teknis (The Backend)
 
-Berikut template tabel komparatif dalam format **Markdown** sesuai data yang kamu berikan:  
-
-```markdown
 | Fitur           | Deskripsi                                                                 |
 |-----------------|----------------------------------------------------------------------------|
 | **Model AI**    | Probabilistic Inference Algorithms (Algoritma inferensi probabilitas)      |
 | **Output**      | Target Bank (Daftar target potensial)                                     |
 | **Infrastructure** | Berjalan di unit intelijen Unit 8200                                   |
 | **Kecepatan**   | Mampu memproses data ribuan individu untuk menemukan satu "anomali" dalam hitungan detik |
-```
  
  
 "Habsora (The Gospel): Saat AI berubah menjadi pabrik target. Ia tidak mencari siapa yang bersalah, ia mencari siapa yang bisa dijadikan target. Dengan kecepatan mesin, Habsora melampaui nurani manusia, mengubah koordinat tempat tinggal menjadi titik ledakan di layar komputer."
