@@ -18,7 +18,7 @@ Loose Logic (Logika yang Longgar): Algoritma versi 2.0 bisa menandai seseorang s
 
 Sistem ini telah diprogram dengan "kuota" kematian sipil. Untuk setiap target rendah, sistem mengizinkan hingga 15-20 warga sipil ikut terbunuh.
 
-Jika targetnya adalah pejabat tinggi, sistem mengizinkan kematian ratusan warga sipil dalam satu serangan tunggal. AI akan memilih waktu serangan yang paling "efisien", biasanya saat target sedang berada di rumah bersama keluarganya (terkoneksi dengan sistem [[Where's Daddy?]]).
+Jika targetnya adalah pejabat tinggi, sistem mengizinkan kematian ratusan warga sipil dalam satu serangan tunggal. AI akan memilih waktu serangan yang paling "efisien", biasanya saat target sedang berada di rumah bersama keluarganya (terkoneksi dengan sistem [[Where's Daddy]]? ).
 
 3. Integrasi ke Ekosistem "Kill Chain"
 
