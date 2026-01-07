@@ -1,7 +1,7 @@
  Jika Habsora dan Lavender adalah "pabrik" yang membuat daftar target, maka The Alchemist adalah sistem deteksi ancaman real-time yang bekerja di tingkat taktis (lapangan).
 
  
-The Alchemist: The Real-Time Threat Predictor
+## The Alchemist: The Real-Time Threat Predictor
 
 "The Alchemist" adalah sistem kecerdasan buatan (AI) militer Israel yang dikembangkan oleh Unit 8200 IDF, berfungsi sebagai platform data-driven system (DDS) untuk targeting otomatis dengan kemampuan defensif dan ofensif. Ini "Alchemist" karena "mengubah" data intelijen massal menjadi rekomendasi agresi militer presisi, seperti identifikasi target dan prediksi ancaman real-time.
 
