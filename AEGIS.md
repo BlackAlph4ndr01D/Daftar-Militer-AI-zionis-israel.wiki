@@ -1,5 +1,7 @@
 ### AEGIS: Sistem Manajemen Pertempuran Naval Canggih
-
+--
+"Aegis adalah bukti awal bahwa militer telah menyerahkan keputusan reaksi cepat kepada algoritma. Di era sekarang, logika Aegis dikembangkan lebih jauh melalui AI seperti Gospel dan Lavender yang tidak lagi hanya bertahan, tapi aktif mencari target untuk diserang."
+--
 AEGIS adalah sistem manajemen pertempuran naval terintegrasi yang dikembangin oleh Lockheed Martin (AS), dengan kolaborasi Israel buat pertahanan rudal. Ini sistem radar dan komando buat deteksi, lacak, dan intercept ancaman seperti rudal balistik, rudal cruise, pesawat, dan drone. AEGIS adalah inti dari pertahanan misil balistik AS (Aegis BMD), dan dipake Israel buat lindungin wilayah dari ancaman regional kayak dari Iran atau Houthi terkait konflik Gaza.
 
 #### Detail Teknis Utama
@@ -12,10 +14,23 @@ AEGIS adalah sistem manajemen pertempuran naval terintegrasi yang dikembangin ol
 Pengembangan mulai 1970-an, operasional pertama 1983 di kapal AS. Versi BMD (Ballistic Missile Defense) mulai 2000-an, dengan kolaborasi Israel sejak 2010-an. Di 2025, Aegis Ashore diekspor ke Israel buat lindungin dari Iran, dengan deal USD 21.7 miliar aid AS. Upgrade fokus ke rudal SM-3 Block IIA.
 
 #### Penggunaan dalam Konflik
-AEGIS dipake di konflik Gaza dan regional:
+AEGIS dipake di Genosida Gaza dan regional:
 - Pertama kali di Israel: April 2024, intercept rudal Iran terkait Gaza dari kapal AS.
 - Di 2025, bantu lindungin Israel dari rudal Houthi dan Iran di eskalasi Gaza, termasuk di Laut Merah. Gak langsung buat roket pendek Gaza, tapi lindungin dari balasan regional.
 
- [library](https://library.oapen.org/bitstream/handle/20.500.12657/98583/9783031815010.pdf)  [lockheedmartin](https://www.lockheedmartin.com/en-us/products/aegis-combat-system.html)  [navalnews](https://www.navalnews.com/naval-news/2020/12/first-saar-6-class-corvette-arrives-in-israel/)
+### [Sistem Fondasi Otomatisasi: AEGIS]
+
+AEGIS merupakan sistem pertahanan maritim otomatis yang menjadi cikal bakal (legacy system) bagi otomatisasi pengambilan keputusan di medan tempur modern. Sistem ini membuktikan transisi di mana manusia mulai memberikan kendali penuh kepada algoritma untuk merespons ancaman secara real-time.
+
+**Referensi Utama:**
+* [**Lockheed Martin - Aegis Combat System Official**](https://www.lockheedmartin.com/en-us/products/aegis-combat-system.html): Penjelasan resmi mengenai arsitektur sistem senjata terintegrasi dan otomatisasi sensor-ke-penembak.
+* [**Buku (OAPEN): From Aegis to Titan - AI, Sacred Violence, and War (2025)**](https://library.oapen.org/bitstream/handle/20.500.12657/98583/9783031815010.pdf): Analisis akademik yang menghubungkan sejarah sistem otomatis seperti Aegis dengan kemunculan sistem AI penentu target (*Targeting AI*) di Gaza saat ini (Lihat Chapter 1).
+* [**Naval News - Israel's Sa'ar 6 and Defense Integration**](https://www.navalnews.com/naval-news/2020/12/first-saar-6-class-corvette-arrives-in-israel/): Laporan mengenai integrasi sistem radar dan pertahanan otomatis pada kapal perang kelas Sa'ar 6 milik Israel.
+* [**US Naval Institute - The Evolution of Aegis**](https://www.usni.org/magazines/proceedings/2021/may/evolution-aegis): Dokumentasi sejarah bagaimana Aegis menjadi standar global untuk "Combat Management Systems" yang berbasis algoritma.
+
+**Kaitan dengan Big Tech:**
+Pengembangan sistem seperti Aegis di era modern kini bergantung pada pemrosesan data besar (*Big Data*) yang difasilitasi oleh infrastruktur cloud dari vendor seperti **Microsoft** dan **Amazon (AWS)** untuk integrasi intelijen lintas platform.
+
+  
 
 >> [[home]] <<
