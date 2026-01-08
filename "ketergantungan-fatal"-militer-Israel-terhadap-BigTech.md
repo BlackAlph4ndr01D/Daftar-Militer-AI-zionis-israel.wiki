@@ -54,6 +54,11 @@ sumber :
 [theguardian](https://www.theguardian.com/us-news/2025/oct/29/google-amazon-israel-contract-secret-code) 
 [theguardian](https://www.theguardian.com/world/2025/dec/30/israeli-military-big-tech)
 
+ 
+- [Investigasi Lavender - +972 Magazine](https://www.972mag.com/lavender-ai-israeli-army-gaza/)
+- [Laporan Automated Apartheid - Amnesty International](https://www.amnesty.org/en/documents/mde15/6701/2023/en/)
+- [Analisis Kontrak Project Nimbus - The Guardian](https://www.theguardian.com/us-news/2025/oct/29/google-amazon-israel-contract-secret-code)
+
  >> [[Home]]
 
  
