@@ -9,7 +9,7 @@ Sistem seperti Lavender dan [[Gospel]] butuh memproses jutaan data mentah (sadap
 
 Faktanya: Chip NVIDIA H100 dan Grace Hopper (GH200) adalah satu-satunya perangkat keras di dunia yang punya kekuatan komputasi untuk menjalankan Large Language Models (LLM) militer yang kamu temukan.
 
-  NVIDIA secara aktif memasok chip ini ke Israel. Mereka membangun superkomputer "[[Israel-1]]" (salah satu yang tercepat di dunia) di bawah tanah Tel Aviv. Superkomputer ini digunakan untuk melatih AI militer yang sekarang menentukan target di Gaza.
+  NVIDIA secara aktif memasok chip ini ke Israel. Mereka membangun superkomputer "[[Israel‐1]]" (salah satu yang tercepat di dunia) di bawah tanah Tel Aviv. Superkomputer ini digunakan untuk melatih AI militer yang sekarang menentukan target di Gaza.
 
 2. Akuisisi [[Mellanox]]: "Pipa" yang Mengalirkan Data Kematian
  Pada tahun 2020, NVIDIA membeli perusahaan Israel bernama Mellanox seharga $7 Miliar. Ini adalah kunci teknis paling kotor.
