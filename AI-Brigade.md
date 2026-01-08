@@ -22,4 +22,19 @@ Brigade AI siap diterapkan pada agresi militer di Palestina  , dan  sedang berla
 - Di agresi militer genosida Gaza (2023-2025), bertujuan atasi celah dengan automasi targeting dan intelijen, dibangun di atas sistem seperti [[Lavender]] (yang generate 37.000 target dengan oversight minimal) dan [[Habsora]] ("pabrik AI" buat serangan massal). Kritikus, termasuk kelompok hak asasi manusia, berargumen bahwa ini memungkinkan "pembersihan etnis" melalui peperangan otomatis dengan kerugian sipil tinggi.
 - Tujuan masa depan termasuk mengubah unit konvensional jadi kekuatan yang lebih kuat (misalnya, "satu tank jadi 100") via AI, persiapan buat perang multi-front dengan Iran atau Hizbullah.
 
+### [Divisi Khusus: AI Brigade (Bina Division)]
+
+Bina (Intelligence) adalah divisi kecerdasan buatan baru yang dibentuk oleh IDF pada akhir 2025 di bawah Direktorat Pertahanan Siber dan C4I. Unit ini berfungsi sebagai "pabrik AI" terpusat yang mengintegrasikan data dari darat, laut, dan udara untuk melipatgandakan kekuatan tempur melalui otomatisasi.
+
+**Referensi Utama:**
+* [**Ynetnews - IDF reveals new 'AI brigade' that will 'turn one tank into 100'**](https://www.ynetnews.com/tech-and-digital/article/skb00q3bbx): Laporan mendalam mengenai peluncuran divisi Bina dan tujuannya untuk menciptakan efisiensi tempur skala besar (Desember 2025).
+* [**Times of Israel - IDF restructures computer service directorate focusing on AI**](https://www.timesofisrael.com/focusing-on-ai-and-electronic-warfare-idf-restructures-computer-service-directorate/): Menjelaskan reorganisasi besar di mana unit AI baru dikembangkan untuk transkripsi komunikasi real-time dan identifikasi target otomatis (Desember 2025).
+* [**Ctech by Calcalist - IDF unveils new AI command Bina**](https://www.calcalistech.com/ctechnews/article/sj8w1anbzg): Detail teknis mengenai penggabungan unit-unit AI yang sebelumnya tersebar ke dalam satu komando tunggal di bawah Brig. Gen. B.
+* [**JINSA - Israel Built An 'AI Factory' For War**](https://jinsa.org/israel-built-an-ai-factory-for-war-it-unleashed-it-in-gaza/): Analisis bagaimana Unit 8200 bertransformasi menjadi pusat data-mining dan pabrik target menggunakan machine learning.
+
+**Fungsi Strategis:**
+1. **Pemusatan Data:** Menggabungkan unit perangkat lunak seperti Mamram dengan pusat transformasi digital.
+2. **Real-Time Insight:** Menggunakan sistem AI untuk transkripsi otomatis radio militer sehingga komandan brigade mendapatkan jawaban instan tanpa laporan manual.
+3. **Targeting Scale:** Mengelola platform seperti *Fire Factory* dan *The Gospel* untuk mempercepat siklus serangan ([[OODA Loop]]).
+
 >> [[home]]  >> [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
