@@ -49,6 +49,11 @@ Secara objektif dan jujur, militer Israel telah melakukan outsourcing (alih daya
  
 Tanpa kolaborasi dari [[BigTech]] ,  [Zionist Military AI](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)   akan kehilangan daya gerak, ruang penyimpanan, dan akurasi datanya. Secara hukum, di akhir tahun 2025 ini, bukti-bukti keterlibatan korporasi ini sudah lebih dari cukup untuk dijadikan dasar penuntutan di Mahkamah Internasional (ICC/ICJ).
 
+sumber :
+[hrw](https://www.hrw.org/news/2024/09/10/questions-and-answers-israeli-militarys-use-digital-tools-gaza) 
+[theguardian](https://www.theguardian.com/us-news/2025/oct/29/google-amazon-israel-contract-secret-code) 
+[theguardian](https://www.theguardian.com/world/2025/dec/30/israeli-military-big-tech)
+
  >> [[Home]]
 
  
