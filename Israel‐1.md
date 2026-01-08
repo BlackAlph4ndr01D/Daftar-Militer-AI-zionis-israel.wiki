@@ -18,7 +18,7 @@ Akselerator: Setiap server berisi 8 GPU NVIDIA H100, sehingga total mencapai 2.0
 
 Memori: Memiliki ruang memori bersama (shared memory) yang memungkinkan pemrosesan dataset sebesar puluhan terabyte secara sekaligus—krusial untuk melatih model penargetan yang butuh menyisir seluruh data penduduk Gaza.
 
-2. Spectrum-X: "Saraf" yang Menghilangkan Hambatan
+2. [[Spectrum-X]]: "Saraf" yang Menghilangkan Hambatan
 
 Israel-1 adalah tempat debut teknologi NVIDIA Spectrum-X.
 
@@ -30,7 +30,7 @@ BlueField-3 SuperNIC: Dibuat di Israel (eks-Mellanox), chip ini bertugas mengiso
 
 3. Integrasi Digital Twin (Omniverse)
 
-Sebelum Israel-1 dinyalakan secara fisik, NVIDIA menggunakan NVIDIA Air dan Omniverse untuk membuat simulasi "kembaran digital" dari seluruh pusat data ini.
+Sebelum Israel-1 dinyalakan secara fisik, [[NVIDIA]] menggunakan NVIDIA Air dan [[Omniverse]] untuk membuat simulasi "kembaran digital" dari seluruh pusat data ini.
 
 
 
