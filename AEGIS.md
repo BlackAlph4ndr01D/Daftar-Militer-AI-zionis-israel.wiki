@@ -16,4 +16,6 @@ AEGIS dipake di konflik Gaza dan regional:
 - Pertama kali di Israel: April 2024, intercept rudal Iran terkait Gaza dari kapal AS.
 - Di 2025, bantu lindungin Israel dari rudal Houthi dan Iran di eskalasi Gaza, termasuk di Laut Merah. Gak langsung buat roket pendek Gaza, tapi lindungin dari balasan regional.
 
+ [library](https://library.oapen.org/bitstream/handle/20.500.12657/98583/9783031815010.pdf)  [lockheedmartin](https://www.lockheedmartin.com/en-us/products/aegis-combat-system.html)  [navalnews](https://www.navalnews.com/naval-news/2020/12/first-saar-6-class-corvette-arrives-in-israel/)
+
 >> [[home]] <<
