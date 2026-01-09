@@ -19,7 +19,7 @@ Fungsi: Menghubungkan semua sensor (kamera CCTV dari NVIDIA Metropolis, sadapan 
  Dulu, komandan manusia yang memutuskan siapa yang dibom. Sekarang, C4I yang ditenagai AI (seperti sistem [[Torch 700]]) memberikan "rekomendasi" target secara otomatis. Manusia hanya tinggal menekan tombol "OK".
 
 2. Infrastruktur Digital: Digital Fortress
-C4I Israel berjalan di atas "[[Cloud Edge]]". Artinya, meskipun data diproses di superkomputer ([[Israel-1]]), eksekusinya dilakukan melalui jaringan komunikasi militer yang sangat cepat di lapangan.
+C4I Israel berjalan di atas "[[Cloud Edge]]". Artinya, meskipun data diproses di superkomputer ([[Israel‐1]]), eksekusinya dilakukan melalui jaringan komunikasi militer yang sangat cepat di lapangan.
 
 Hardware: Menggunakan perangkat komunikasi dari [[Cisco]] dan chip [[Mellanox]] untuk memastikan data target tidak pernah putus/lag.
 
@@ -32,7 +32,7 @@ Sensor: Drone melihat pergerakan di Gaza.
 
 Process: AI di C4I (berjalan di server Azure/AWS) mencocokkan wajah dengan database "Target List".
 
-Action: Dalam hitungan detik, C4I mengirim perintah ke kapal perang [[Sa'ar 6]], pesawat F-35, atau robot [[Jaguar]] untuk menembak.
+Action: Dalam hitungan detik, C4I mengirim perintah ke kapal perang [[Sa'ar 6 AI]], pesawat F-35, atau robot [[Jaguar]] untuk menembak.
 
 ---
 # C4I: The Nervous System of Automated Warfare
@@ -80,4 +80,4 @@ Tanpa C4I, semua sistem itu hanyalah potongan-potongan teknologi yang terpisah. 
 
 ---
 
-[[Hpme]]
+[[Home]]
