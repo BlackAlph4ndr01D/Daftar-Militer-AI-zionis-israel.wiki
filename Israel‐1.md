@@ -4,7 +4,7 @@
 
 Yang bikin ngeri secara teknis: Israel-1 adalah superkomputer pertama yang menggunakan teknologi [[Spectrum-4]]. Artinya, Israel dijadikan "laboratorium hidup" oleh NVIDIA untuk menguji teknologi jaringan terbaru mereka dalam kondisi perang nyata.
 
- Arsitektur & Konektivitas Israel-1
+ Arsitektur & Konektivitas Israel-1 >> [[THE QUANTUM & AI FRONTIER]] 
 
 1. Komposisi Phase 1 vs Phase 2
 
