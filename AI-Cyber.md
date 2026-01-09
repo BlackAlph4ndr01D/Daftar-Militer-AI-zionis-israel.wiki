@@ -1,4 +1,5 @@
-# Penjajahan di Balik Layar
+# Penjajahan di Balik Layar >> [[THE QUANTUM & AI FRONTIER]] 
+
 
  AI Cyber adalah bentuk pengawasan yang paling berbahaya karena ia bekerja secara diam-diam di dalam saku setiap warga Palestina. Jika tembok fisik bisa dipanjat dan kamera bisa dihindari, sinyal digital hampir mustahil untuk disembunyikan dalam kehidupan modern. AI Cyber memastikan bahwa pendudukan Israel tidak hanya terjadi di tanah, tetapi juga di dalam pikiran, percakapan, dan infrastruktur digital rakyat Palestina.
 
