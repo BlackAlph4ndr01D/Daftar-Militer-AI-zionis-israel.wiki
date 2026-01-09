@@ -45,10 +45,38 @@ Tabel Ringkasan Strategis 2025
 
 ---
  
+# Tabel Komparatif "Ikan Besar"
+
+| Nama "Ikan Besar"   | Peran dalam Ekosistem   | Teknologi Utama                          | Kontribusi Terhadap Genosida                                                                 |
+|---------------------|-------------------------|------------------------------------------|----------------------------------------------------------------------------------------------|
+| NVIDIA              | Otot & Mesin            | GPU H100, Superkomputer Israel-1         | Menyediakan daya komputasi masif untuk melatih AI penargetan (Lavender/Gospel).              |
+| Microsoft           | Rumah & Arsip           | Azure Cloud, Project Nimbus              | Menyediakan infrastruktur penyimpanan data intelijen massal dan alat pengembangan AI.        |
+| Google              | Mata & Sensor           | Google Cloud, Vision API                 | Menyediakan teknologi pengenalan objek/wajah dan pemrosesan citra satelit/drone.             |
+| Palantir            | Sistem Saraf Pusat      | Foundry Platform                         | Mengintegrasikan semua data (sadapan, medsos, sensor) menjadi profil target 360 derajat.     |
+| Mellanox            | Jaringan Saraf          | InfiniBand, BlueField DPU                | Memastikan aliran data antar server sangat cepat tanpa hambatan (zero-latency).              |
+| Amazon (AWS)        | Gudang Logistik         | AWS Cloud Services                       | Menyediakan skalabilitas server yang otomatis membesar saat intensitas pengeboman meningkat. |
+| Elbit Systems       | Algojo Lapangan         | Drone Hermes, Torch 700, Iron Sting      | Mengubah algoritma digital menjadi serangan fisik (rudal, mortir, dan robot pembunuh).       |
+| BlackRock/Vanguard  | Jantung Finansial       | Asset Management                         | Pemilik saham mayoritas yang memompa dana ke seluruh perusahaan di atas agar operasional tetap jalan. |
+
+---
+## 📊 Ringkasan Ekosistem Teknologi Militer (The "Big Fish" Map)
+
+| Perusahaan | Kategori | Peran Strategis |
+| :--- | :--- | :--- |
+| **NVIDIA** | Hardware / AI Engine | Penyedia GPU untuk melatih algoritma penargetan otomatis. |
+| **Microsoft** | Cloud Infrastructure | Inang bagi data intelijen melalui Azure (Project Nimbus). |
+| **Google** | AI / Surveillance | Analisis citra satelit dan pengenalan pola objek secara real-time. |
+| **Palantir** | Data Integration | Menyatukan semua data mata-mata menjadi daftar target eksekusi. |
+| **Mellanox** | Networking | Infrastruktur komunikasi data kecepatan tinggi di pusat data militer. |
+| **Amazon (AWS)** | Cloud Storage | Penyimpanan data skala masif untuk operasional militer jangka panjang. |
+| **Elbit Systems** | Weaponry & C4I | Kontraktor yang memproduksi drone dan rudal berbasis AI. |
+| **BlackRock** | Finance | Pemegang saham utama yang mendanai seluruh rantai pasok ini. |
+
+> **Catatan Penting:** AI tidak membunuh sendirian. Tabel di atas menunjukkan bagaimana kolaborasi korporasi global menyediakan sarana bagi manusia di baliknya untuk melakukan pembunuhan massal secara industri.
 Secara objektif dan jujur, militer Israel telah melakukan outsourcing (alih daya) terhadap elemen-elemen paling krusial dalam perang mereka kepada Silicon Valley.
  
 Tanpa kolaborasi dari [[BigTech]] ,  [Zionist Military AI](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)   akan kehilangan daya gerak, ruang penyimpanan, dan akurasi datanya. Secara hukum, di akhir tahun 2025 ini, bukti-bukti keterlibatan korporasi ini sudah lebih dari cukup untuk dijadikan dasar penuntutan di Mahkamah Internasional (ICC/ICJ).
-
+---
 sumber :
 [hrw](https://www.hrw.org/news/2024/09/10/questions-and-answers-israeli-militarys-use-digital-tools-gaza) 
 [theguardian](https://www.theguardian.com/us-news/2025/oct/29/google-amazon-israel-contract-secret-code) 
