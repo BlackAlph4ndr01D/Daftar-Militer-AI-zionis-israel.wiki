@@ -49,4 +49,4 @@ Microsoft Azure bukan sekadar "penyedia layanan cloud" netral. Dalam konteks ini
 
 Penyimpanan data massal di Azure menjadi "bahan bakar" utama bagi mesin pembunuhan berbasis AI, menjadikannya bagian tak terpisahkan dari ekosistem militer zionis.
 
-[[BigTech]] >> [[home]]
+[[BigTech]] >> [[home]] 
