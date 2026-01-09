@@ -4,6 +4,9 @@ Brigade AI, yang secara resmi dikenal sebagai divisi "Bina" (bahasa Ibrani untuk
 
 Brigade ini dibentuk sebagai respons terhadap kegagalan 7 Oktober 2023 dan Genosida Gaza yang sedang berlangsung, bertujuan menghubungkan pakar dari perusahaan teknologi swasta dan militer untuk mempercepat adopsi AI dalam intelijen, targeting, dan peperangan elektronik.
 
+>> [[THE QUANTUM & AI FRONTIER]] 
+
+
 //sumber : 
 [calcalistech](https://www.calcalistech.com/ctechnews/article/sj8w1anbzg)
 [timesofisrael](https://www.timesofisrael.com/focusing-on-ai-and-electronic-warfare-idf-restructures-computer-service-directorate/)
