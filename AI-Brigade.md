@@ -24,7 +24,7 @@ Brigade AI siap diterapkan pada agresi militer di Palestina  , dan  sedang berla
 
 ### [Divisi Khusus: AI Brigade (Bina Division)]
 
-Bina (Intelligence) adalah divisi kecerdasan buatan baru yang dibentuk oleh IDF pada akhir 2025 di bawah Direktorat Pertahanan Siber dan C4I. Unit ini berfungsi sebagai "pabrik AI" terpusat yang mengintegrasikan data dari darat, laut, dan udara untuk melipatgandakan kekuatan tempur melalui otomatisasi.
+Bina (Intelligence) adalah divisi kecerdasan buatan baru yang dibentuk oleh IDF pada akhir 2025 di bawah Direktorat Pertahanan Siber dan [[C4I]]. Unit ini berfungsi sebagai "pabrik AI" terpusat yang mengintegrasikan data dari darat, laut, dan udara untuk melipatgandakan kekuatan tempur melalui otomatisasi.
 
 **Referensi Utama:**
 * [**Ynetnews - IDF reveals new 'AI brigade' that will 'turn one tank into 100'**](https://www.ynetnews.com/tech-and-digital/article/skb00q3bbx): Laporan mendalam mengenai peluncuran divisi Bina dan tujuannya untuk menciptakan efisiensi tempur skala besar (Desember 2025).
