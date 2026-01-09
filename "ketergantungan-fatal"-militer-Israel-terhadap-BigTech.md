@@ -1,8 +1,8 @@
-## Gaza adalah bukti nyata di mana AI digunakan untuk skalabilitas pembunuhan. Tepi Barat adalah bukti nyata di mana AI digunakan untuk efisiensi penindasan.
-  
-### 🔎 Bukti-bukti hukum: *"The Invisible Hand"* pada Genosida di Gaza dan pencaplokan wilayah Tepi Barat, PALESTINA.
+### Gaza adalah bukti nyata di mana AI digunakan untuk skalabilitas pembunuhan. Tepi Barat adalah bukti nyata di mana AI digunakan untuk efisiensi penindasan.
+---
+ 🔎 Bukti-bukti hukum: *"The Invisible Hand"* pada Genosida di Gaza dan pencaplokan wilayah Tepi Barat, PALESTINA. Perusahaan‑perusahaan ini berperan sebagai tangan tak terlihat yang menopang rantai pembunuhan digital. Mereka menyediakan infrastruktur, algoritma, dan perangkat keras yang memungkinkan sistem AI militer beroperasi secara masif, dengan konsekuensi langsung terhadap penduduk sipil.
 
-Perusahaan‑perusahaan ini berperan sebagai tangan tak terlihat yang menopang rantai pembunuhan digital. Mereka menyediakan infrastruktur, algoritma, dan perangkat keras yang memungkinkan sistem AI militer beroperasi secara masif, dengan konsekuensi langsung terhadap penduduk sipil.
+ 
  ---
 Analisis ini membagi Teknologi terhadap Operasional Militer AI kontribusi menjadi tiga kategori: Infrastruktur Dasar, Mesin Penargetan, dan Input Intelijen.
 
