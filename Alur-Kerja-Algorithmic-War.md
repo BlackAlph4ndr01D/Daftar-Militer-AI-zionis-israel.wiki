@@ -1,5 +1,5 @@
-### Bagaimana Cyber Unit Israel (di bawah Kementerian Kehakiman) dan unit intelijen militer bekerja sama menekan raksasa teknologi (Big Tech) adalah bentuk sensor negara yang diprivatisasi. Ini bukan sekadar permintaan penghapusan konten biasa, melainkan intervensi sistemik terhadap algoritma.
----
+  Bagaimana Cyber Unit Israel (di bawah Kementerian Kehakiman) dan unit intelijen militer bekerja sama menekan raksasa teknologi (Big Tech) adalah bentuk sensor negara yang diprivatisasi. Ini bukan sekadar permintaan penghapusan konten biasa, melainkan intervensi sistemik terhadap algoritma.
+ 
 ## Kenyataan Pahitnya: Kita saat ini hidup dalam sistem di mana kebenaran dari lapangan (Gaza/Tepi Barat) harus melewati ribuan lapisan filter AI yang dirancang oleh penjajah sebelum sampai ke mata kita. 
 ==
 Berikut adalah mekanisme detailnya: >> [[THE QUANTUM & AI FRONTIER]] 
