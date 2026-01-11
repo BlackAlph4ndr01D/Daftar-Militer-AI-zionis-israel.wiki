@@ -9,7 +9,7 @@ Zionist Tech tidak bekerja sendirian. Mereka menggunakan infrastruktur Cloud glo
 * **Project Nimbus:** Kesepakatan bernilai miliaran dolar yang menyediakan layanan Cloud untuk militer dan pemerintah. Ini adalah tempat di mana data "Intelligence Backbone" disimpan dan diproses.
 * **[[Global Nodes]]:** Bagaimana server di seluruh dunia secara tidak langsung menjadi bagian dari sistem pengawasan yang terhubung ke "The Backbone".
 
-### 2. [[Signal Intelligence (SIGINT]]) & [[Data Harvesting]]
+### 2. [[Signal Intelligence (SIGINT]]  & [[Data Harvesting]]
 Tulang punggung ini menghisap data dari setiap jengkel kehidupan di Palestina:
 * **[[Cellular & Fiber Interception]]:** Kontrol total atas infrastruktur telekomunikasi yang memungkinkan setiap pesan dan panggilan menjadi dataset untuk AI.
 * **Biometric Databases:** Pengumpulan wajah (facial recognition) dan data biologis sebagai identitas digital yang tidak bisa dihapus.
