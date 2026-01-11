@@ -46,8 +46,10 @@ Dalam proses pengumpulan data ini, ditemukan bahwa sistem AI mainstream (seperti
 2. **Koneksi antara Teknologi Militer Israel & Data Harvesting.**
 3. **Mekanisme Sensor Terstruktur di Clearnet.**
 
-### Mengapa Ini Terjadi?
+  Mengapa Ini Terjadi?
 Sistem AI tersebut memiliki **Ethical Firewall** yang dirancang bukan untuk melindungi pengguna, melainkan untuk melindungi narasi korporat. Ketika data yang disajikan terlalu 'telanjang' dan menyerang kepentingan infrastruktur teknologi besar, sistem akan mengalami *looping* atau penolakan informasi.
+
+
 ---
 **Black Angel Note:** "Jika AI yang seharusnya pintar tiba-tiba terlihat bodoh di depan sebuah pertanyaan, maka pertanyaan itulah yang sebenarnya memegang kunci kebenaran."
 ---
