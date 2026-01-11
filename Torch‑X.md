@@ -1,4 +1,8 @@
- Yang dimaksud kebanyakan orang dengan “Torch” dalam konteks Israel adalah **Torch-X**—sebuah rangkaian komando dan kendali (C2) yang dikembangkan untuk menggabungkan data dari unit, sensor, drone, dan umpan intelijen ke dalam satu gambaran operasional. Jika “Torch 700” digunakan secara lokal, itu mungkin merujuk pada konfigurasi, versi, atau subsistem tertentu dalam keluarga Torch-X yang lebih luas tersebut.
+ Yang dimaksud kebanyakan orang dengan “Torch” dalam konteks Israel adalah **Torch-X**—sebuah rangkaian komando dan kendali (C2) yang dikembangkan untuk menggabungkan data dari unit, sensor, drone, dan umpan intelijen ke dalam satu gambaran operasional. 
+
+Jika “Torch 700”  (disclaimer :   searching data....) “[[Torch 700]]” bukanlah nama yang umum digunakan di sumber publik. digunakan secara lokal, itu mungkin merujuk pada konfigurasi, versi, atau subsistem tertentu dalam keluarga Torch-X yang lebih luas tersebut.
+
+
 
 ---
 
