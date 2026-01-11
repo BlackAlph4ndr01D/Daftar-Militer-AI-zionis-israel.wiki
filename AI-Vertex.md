@@ -8,11 +8,11 @@ Vertex AI memungkinkan militer untuk melatih, menguji, dan menyebarkan ribuan mo
 * **Rapid Iteration:** Jika satu strategi gagal, mereka bisa melatih ulang model AI dalam hitungan jam menggunakan infrastruktur Vertex, membuat perang terasa seperti pembaruan software (software update).
 
 ### 2. The Link to [[Project Nimbus]]
-Vertex AI adalah bagian inti dari ekosistem Google Cloud yang disediakan dalam Project Nimbus. 
+Vertex AI adalah bagian inti dari ekosistem Google [[Cloud]] yang disediakan dalam Project Nimbus. 
 * **Data Sovereignty:** Memberikan kemampuan bagi entitas militer untuk memiliki "pabrik AI" sendiri yang berjalan di atas server raksasa, memungkinkan pemrosesan data intelijen Palestina secara terisolasi namun sangat kuat.
 
 ### 3. Dehumanization through Scaling
-Di dalam Vertex AI, manusia hanya dianggap sebagai "Labels" atau "Datasets". Tidak ada ruang untuk empati ketika ribuan nyawa diproses sebagai statistik akurasi (accuracy rate) dalam sebuah dashboard cloud.
+Di dalam Vertex AI, manusia hanya dianggap sebagai "Labels" atau "Datasets". Tidak ada ruang untuk empati ketika ribuan nyawa diproses sebagai statistik akurasi (accuracy rate) dalam sebuah dashboard [[cloud]].
 
 ---
 
