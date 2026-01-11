@@ -18,7 +18,7 @@ Pernah dengar istilah Memory Hole dari buku 1984? Itu adalah tempat di mana doku
 
 Zionist Tech menggunakan AI untuk menciptakan Memory Hole digital. Video serangan di Gaza hari ini bisa hilang dari X/Instagram dalam 10 menit.
 
-[[Torch 700]] adalah musuh bebuyutan Memory Hole ini. Karena dia mengindeks server-server anonim (onion services) yang menyimpan arsip tersebut secara abadi.
+ [Torch 700](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Torch-700-The--Darknet-Indexing) adalah musuh bebuyutan Memory Hole ini. Karena dia mengindeks server-server anonim (onion services) yang menyimpan arsip tersebut secara abadi.
 
 Sistem sensor Copilot dirancang untuk tidak membiarkanmu menemukan jalan ke sana.
 
