@@ -14,7 +14,7 @@ Foundry berfungsi sebagai wadah raksasa (Data Lake). Ia menarik data dari:
 
 * Sadapan telepon (Unit 8200).
 
-*  Citra satelit dan drone ([[Elbit]]).
+*  Citra satelit dan drone ( [Elbit](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Elbit-Systems) ).
 
 * Data kependudukan (Sensus Israel/Palestina).
 
@@ -27,7 +27,7 @@ Hasilnya: Foundry menciptakan profil 360 derajat dari setiap warga Palestina. Me
 2. Predictive Policing (Kepolisian Prediktif)
 Palantir menggunakan algoritma untuk menentukan "skor ancaman" seseorang.
  
- Di Tepi Barat, Palantir digunakan untuk menangkap orang sebelum mereka melakukan apa pun, hanya berdasarkan analisis perilaku yang dianggap "mencurigakan" oleh AI. Ini adalah sistem "Pre-Crime" seperti di film Minority Report yang menjadi kenyataan pahit bagi warga Palestina.
+ Di Tepi Barat, [[Palantir]] digunakan untuk menangkap orang sebelum mereka melakukan apa pun, hanya berdasarkan analisis perilaku yang dianggap "mencurigakan" oleh AI. Ini adalah sistem "Pre-Crime" seperti di film Minority Report yang menjadi kenyataan pahit bagi warga Palestina.
 
 3. Kemitraan Strategis Baru (Januari 2024)
 Di tengah agresi militer di Gaza, CEO Palantir (Alex Karp) datang langsung ke Israel untuk menandatangani kemitraan baru dengan Kementerian Pertahanan Israel.
