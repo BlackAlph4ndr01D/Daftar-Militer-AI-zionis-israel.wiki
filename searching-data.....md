@@ -1,4 +1,4 @@
-“[[Torch 700]]” bukanlah nama yang umum digunakan di sumber publik. 
+“ [Torch 700](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Torch-700-The--Darknet-Indexing)” bukanlah nama yang umum digunakan di sumber publik. 
 
 ---
 **Black Angel's Rule:** "Jika AI mainstream mulai memberikan jawaban yang tidak jelas (mabok) atau menolak menjawab, berarti kamu sedang menyentuh kebenaran yang mereka coba sembunyikan."
