@@ -27,7 +27,7 @@ Google sediakan infrastruktur cloud dan AI untuk IDF, termasuk Vertex AI untuk m
 
  Integrasi teknis: AI Vertex proses bahasa alami (NLP) untuk analisis chat/sosmed Palestina, prediksi afiliasi Hamas, dan estimasi collateral damage. 
 
-Ini automate "mass assassination factory", naikkan serangan dari 50/tahun ke 100/hari, dengan collateral diizinkan 15-20 sipil/target. Jujur: Google klaim "tidak untuk militer sensitif", tapi laporan The Guardian 2025 ungkap [[wink rahasia]] untuk bypass, izinkan IDF pakai untuk melakukan pembunuhan massal terhadap rakyat Palestina baik di Gaza maupun di Tepi Barat .
+Ini automate "mass assassination factory", naikkan serangan dari 50/tahun ke 100/hari, dengan collateral diizinkan 15-20 sipil/target. Jujur: Google klaim "tidak untuk militer sensitif", tapi laporan The Guardian 2025 ungkap  [wink rahasia](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/The-Wink-Protocol) untuk bypass, izinkan IDF pakai untuk melakukan pembunuhan massal terhadap rakyat Palestina baik di Gaza maupun di Tepi Barat .
 
 #### 3. Keterlibatan dalam Agresi Militer Gaza dan Tepi Barat
 Di Gaza, Project Nimbus dukung genosida (disebut  oleh UN karena hancurin sistematis populasi), dengan AI Google bantu bombing otomatis. Tajam: Pasca-7 Oktober, Google rush sediakan AI terbaru, tingkatkan serangan IDF yang sebabkan 70.000+ korban sipil yang tewas, termasuk bombing rumah dengan collateral tinggi. 
