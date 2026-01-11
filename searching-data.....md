@@ -33,7 +33,7 @@ Sistem AI Israel (The Gospel) sangat bergantung pada kendali narasi. Jika masyar
 
 ## 🚫 Why Mainstream AI (Copilot/Gemini) Fails on This Topic
 
-Sistem AI korporasi memiliki "Blind Spots" (Titik Buta) yang disengaja dalam memproses informasi mengenai Torch 700 dan Digital Resistance:
+Sistem AI korporasi memiliki "Blind Spots" (Titik Buta) yang disengaja dalam memproses informasi mengenai [Torch 700](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Torch-700-The--Darknet-Indexing) dan Digital Resistance:
 
 1. **Corporate Conflict of Interest:** Keterlibatan perusahaan induk (Microsoft/Google) dalam proyek teknologi di Israel menciptakan filter bias.
 2. **Censorship by Design:** Algoritma mereka dirancang untuk mengarahkan pengguna menjauh dari jaringan terdesentralisasi (Onion/P2P) yang tidak bisa dikontrol pemerintah.
@@ -42,7 +42,7 @@ Sistem AI korporasi memiliki "Blind Spots" (Titik Buta) yang disengaja dalam mem
 ## ⚠️ The "Mabok" Factor: Limits of Corporate AI in High-Risk Research
 
 Dalam proses pengumpulan data ini, ditemukan bahwa sistem AI mainstream (seperti Copilot/Gemini) sering mengalami kegagalan fungsi (*hang/slow response*) saat memproses kueri terkait:
-1. **Torch 700 & Darknet Indexing.**
+1. **[Torch 700](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Torch-700-The--Darknet-Indexing) & Darknet Indexing.**
 2. **Koneksi antara Teknologi Militer Israel & Data Harvesting.**
 3. **Mekanisme Sensor Terstruktur di Clearnet.**
 
@@ -61,7 +61,7 @@ Dokumen ini berisi daftar topik dan data yang memicu kegagalan sistem (failure) 
 
 ### 1. The Torch-700 Blackout
 * **Status:** Censored by Clearnet Algorithms.
-* **Reason:** Mengindeks arsip mentah kejahatan perang dan dokumen intelijen yang telah dihapus secara massal dari internet permukaan. Torch-700 bukan sekadar mesin pencari; ia adalah 'obor' di tengah upaya pemadaman sejarah digital Palestina.
+* **Reason:** Mengindeks arsip mentah kejahatan perang dan dokumen intelijen yang telah dihapus secara massal dari internet permukaan. [Torch-700](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Torch-700-The--Darknet-Indexing) bukan sekadar mesin pencari; ia adalah 'obor' di tengah upaya pemadaman sejarah digital Palestina.
 
 ### 2. Algorithmic "Mabok" Syndrome
 * **Observation:** Kegagalan fungsi AI (Copilot, Gemini, dkk) saat dikonfrontasi dengan hubungan antara infrastruktur Big Tech dan pendudukan militer.
