@@ -4,17 +4,17 @@
 
 ### 1. Observe (Mengamati)
 Ini adalah tahap pengumpulan data mentah.
-* **The Tools:** SIGINT, Smart City Sensors, dan Data Harvesting.
+* **The Tools:** [[SIGINT]], [[Smart City]] Sensors, dan [[Data Harvesting]].
 * **The Goal:** Mengumpulkan setiap sinyal dari lapangan tanpa kecuali.
 
 ### 2. Orient (Orientasi)
 Tahap paling krusial di mana data mentah diubah menjadi konteks.
-* **The Tools:** Vertex AI & The Intelligence Backbone.
+* **The Tools:**  [[AI Vertex]] & [[The Intelligence Backbone]].
 * **The Goal:** Memilah mana data yang relevan dan mana yang 'noise' menggunakan algoritma AI.
 
 ### 3. Decide (Memutuskan)
 Memilih opsi tindakan berdasarkan orientasi tadi.
-* **The Tools:** AI "The Gospel" & Omniverse Simulations.
+* **The Tools:** AI "The [[Gospel]]" & [[Omniverse]] Simulations.
 * **The Goal:** Memilih target dengan probabilitas "keberhasilan" tertinggi berdasarkan simulasi digital.
 
 ### 4. Act (Bertindak)
