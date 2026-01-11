@@ -33,7 +33,7 @@ Ini automate "mass assassination factory", naikkan serangan dari 50/tahun ke 100
 Di Gaza, Project Nimbus dukung genosida (disebut  oleh UN karena hancurin sistematis populasi), dengan AI Google bantu bombing otomatis. Tajam: Pasca-7 Oktober, Google rush sediakan AI terbaru, tingkatkan serangan IDF yang sebabkan 70.000+ korban sipil yang tewas, termasuk bombing rumah dengan collateral tinggi. 
 [[AI Vertex]] proses data untuk Lavender, yang scan sosmed Palestina untuk target, tapi bias sebabkan false positive 10%, automate pembunuhan sipil.
 
-Di Tepi Barat, AI dukung pencaplokan (aneksasi) dengan surveillance massal, seperti [[Wolf Pack]] yang scan wajah untuk restriksi gerak.  Ini "[[digital apartheid]]", di mana AI Google bantu kontrol populasi Palestina, tingkatkan kekerasan pemukim ilegal zionist israel (1.000+ insiden 2025).   Cloud Google simpan data biometrik dari checkpoint, prediksi arrest, dan dukung pemukiman ilegal, langgar hukum hak asasi manusia.
+Di Tepi Barat, AI dukung pencaplokan (aneksasi) dengan surveillance massal, seperti [[Wolf Pack]] yang scan wajah untuk restriksi gerak.  Ini " [digital apartheid](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Apartheid-Digital)", di mana AI Google bantu kontrol populasi Palestina, tingkatkan kekerasan pemukim ilegal zionist israel (1.000+ insiden 2025).   [[Cloud]] Google simpan data biometrik dari checkpoint, prediksi arrest, dan dukung pemukiman ilegal, langgar hukum hak asasi manusia.
 
   Google sadar—dokumen internal tunjukkan kekhawatiran HAM, tapi lanjutkan karena kontrak, meski karyawan protes "No Tech for Genocide".
 
