@@ -19,7 +19,7 @@ AI "The Gospel" milik Israel bekerja dengan memantau metadata dan pola komunikas
 
   Karakteristik Teknis
 * **Anti-Censorship:** Tidak memfilter hasil pencarian berdasarkan tekanan politik atau korporasi.
-* **Privacy-First:** Tidak melacak user, tidak menggunakan cookie pelacak, dan beroperasi di dalam protokol `.[[onion]]`.
+* **Privacy-First:** Tidak melacak user, tidak menggunakan cookie pelacak, dan beroperasi di dalam protokol `.onion `.
 * **Deep Indexing:** Mengindeks situs-situs yang sengaja disembunyikan dari publik (Hidden Services).
 
 ### 3. Bypass Digital Blockade (Menembus Blokade Digital)
