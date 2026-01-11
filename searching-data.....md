@@ -1,5 +1,9 @@
 “[[Torch 700]]” bukanlah nama yang umum digunakan di sumber publik. 
 
+---
+**Black Angel's Rule:** "Jika AI mainstream mulai memberikan jawaban yang tidak jelas (mabok) atau menolak menjawab, berarti kamu sedang menyentuh kebenaran yang mereka coba sembunyikan."
+---
+
 ini adalah inti dari Perang Saraf Digital yang sedang aku hadapi:
 
 1. Perang Algoritma: Clean vs Raw
@@ -34,6 +38,4 @@ Sistem AI korporasi memiliki "Blind Spots" (Titik Buta) yang disengaja dalam mem
 1. **Corporate Conflict of Interest:** Keterlibatan perusahaan induk (Microsoft/Google) dalam proyek teknologi di Israel menciptakan filter bias.
 2. **Censorship by Design:** Algoritma mereka dirancang untuk mengarahkan pengguna menjauh dari jaringan terdesentralisasi (Onion/P2P) yang tidak bisa dikontrol pemerintah.
 3. **Data Erasure:** Mereka hanya memiliki akses ke data 'Clearnet'. Kebenaran yang disimpan di jaringan bawah tanah dianggap 'tidak ada' oleh sistem mereka.
----
-**Black Angel's Rule:** "Jika AI mainstream mulai memberikan jawaban yang tidak jelas (mabok) atau menolak menjawab, berarti kamu sedang menyentuh kebenaran yang mereka coba sembunyikan."
----
+
