@@ -1,6 +1,6 @@
  Yang dimaksud kebanyakan orang dengan “Torch” dalam konteks Israel adalah **Torch-X**—sebuah rangkaian komando dan kendali (C2) yang dikembangkan untuk menggabungkan data dari unit, sensor, drone, dan umpan intelijen ke dalam satu gambaran operasional. 
 
-Jika “Torch 700”  (disclaimer :   searching data....) “[[Torch 700]]” bukanlah nama yang umum digunakan di sumber publik. digunakan secara lokal, itu mungkin merujuk pada konfigurasi, versi, atau subsistem tertentu dalam keluarga Torch-X yang lebih luas tersebut.
+Jika “Torch 700”  (disclaimer :   searching data....) “ [Torch 700](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Torch-700-The--Darknet-Indexing)” bukanlah nama yang umum digunakan di sumber publik. digunakan secara lokal, itu mungkin merujuk pada konfigurasi, versi, atau subsistem tertentu dalam keluarga Torch-X yang lebih luas tersebut.
 
 
 
@@ -43,7 +43,8 @@ Jika “Torch 700”  (disclaimer :   searching data....) “[[Torch 700]]” bu
 
 ### Inti yang aman untuk dipegang [[THE QUANTUM & AI FRONTIER]]
 
-- **“Torch 700” kemungkinan merujuk ke keluarga Torch‑X (C2) yang menghubungkan data dan unit.**  
+- **“Torch 700” kemungkinan merujuk ke keluarga Torch‑X (C2) yang menghubungkan data dan unit.** 
+(stil [[searching data....]]) 
 - **AI di medan konflik adalah alat pendukung keputusan, bukan pengganti tanggung jawab manusia.**  
 - **Kontrol manusia, verifikasi berlapis, dan kepatuhan hukum humaniter adalah kunci untuk mencegah dampak buruk pada warga sipil.**
 
