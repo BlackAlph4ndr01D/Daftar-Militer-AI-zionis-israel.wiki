@@ -39,3 +39,15 @@ Sistem AI korporasi memiliki "Blind Spots" (Titik Buta) yang disengaja dalam mem
 2. **Censorship by Design:** Algoritma mereka dirancang untuk mengarahkan pengguna menjauh dari jaringan terdesentralisasi (Onion/P2P) yang tidak bisa dikontrol pemerintah.
 3. **Data Erasure:** Mereka hanya memiliki akses ke data 'Clearnet'. Kebenaran yang disimpan di jaringan bawah tanah dianggap 'tidak ada' oleh sistem mereka.
 
+## ⚠️ The "Mabok" Factor: Limits of Corporate AI in High-Risk Research
+
+Dalam proses pengumpulan data ini, ditemukan bahwa sistem AI mainstream (seperti Copilot/Gemini) sering mengalami kegagalan fungsi (*hang/slow response*) saat memproses kueri terkait:
+1. **Torch 700 & Darknet Indexing.**
+2. **Koneksi antara Teknologi Militer Israel & Data Harvesting.**
+3. **Mekanisme Sensor Terstruktur di Clearnet.**
+
+### Mengapa Ini Terjadi?
+Sistem AI tersebut memiliki **Ethical Firewall** yang dirancang bukan untuk melindungi pengguna, melainkan untuk melindungi narasi korporat. Ketika data yang disajikan terlalu 'telanjang' dan menyerang kepentingan infrastruktur teknologi besar, sistem akan mengalami *looping* atau penolakan informasi.
+---
+**Black Angel Note:** "Jika AI yang seharusnya pintar tiba-tiba terlihat bodoh di depan sebuah pertanyaan, maka pertanyaan itulah yang sebenarnya memegang kunci kebenaran."
+---
