@@ -1,18 +1,16 @@
-| **Kategori**                  | **Entitas / Sistem**                                                                 | **Peran / Fungsi**                                                                 |
-|--------------------------------|--------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
-| Tokoh & Narasi Algoritmik      | Abu Ubaidah                                                                          | Eliminasi oleh algoritma, dijadikan target digital                                   |
-| Algorithmic War & Brigade AI   | AI Brigade, AI Cyber, AI Radar, AIMS, Algorithmic Warfare, Death Workflow, Predictive Policing, Predictive Arrest | Unit khusus integrasi AI, alur kerja algoritmik untuk targeting, profiling, eksekusi |
-| BigTech Infrastruktur          | Google (Project Nimbus), Amazon (AWS), Microsoft (Azure), Intel, Nvidia, Cisco, Dell, IBM, Nebius | Cloud, GPU, chip, dan hardware untuk komputasi militer skala besar                   |
-| Palantir & Analitik            | Palantir Foundry, Palantir Gotham, Palantir (Analitik Prediktif)                     | Integrasi data satelit, biometrik, media sosial untuk peta operasional               |
-| Social Media & Sensor          | Meta (Facebook, Instagram, WhatsApp), Moderasi Bahasa Arab                           | Metadata komunikasi, sensor konten, penyensoran digital                             |
-| Surveillance & Recognition     | Blue Wolf, Red Wolf, Corsight Facial, FRT, Hikvision                                 | Pengenalan wajah, biometrik, kamera pengawas massal                                 |
-| Drone & Robotics               | Heron TP, Hermes 900, Orbiter 4/5, Xtend Drone, Dogo Robot, RoBattle, Guardium UGV   | UAV dan robot otonom untuk operasi udara dan darat                                  |
-| Air Defense Systems            | Iron Dome AI, Arrow 3/4, Barak MX/8, C Dome                                         | Sistem pertahanan udara berbasis AI                                                 |
-| Cyber & PsyOps                 | PsyOps AI, Team Jorge, Cyber AI Nexus                                                | Operasi psikologis dan perang siber berbasis AI                                     |
-| Senjata & Rudal AI             | Bullseye, Spike AI, Predator, ThunderB, Stunner                                      | Rudal dan sistem senjata dengan algoritma targeting                                 |
-| Apartheid Digital & Infrastruktur | Orion, Moon Shot, Blackout Digital, StarLink, Apartheid Digital                   | Infrastruktur pengawasan, pemadaman komunikasi, kontrol populasi                    |
-| Ekosistem Silicon Valley       | Anduril, Grace Hopper Superchip, Andromeda, Amstaf, Quantum Radar, Windward AI       | Perusahaan teknologi dan chip untuk integrasi sistem militer                        |
-| Cognitive & Targeting Systems  | Fire Factory, Fire Weaver, Target Factory, Targeting AI, Audio Location AI/Pro/TOD   | Sistem targeting otomatis, integrasi audio, radar, dan data                         |
-| Robotics & Ground Systems      | Jaguar, Rex, RoboDog, RoBattle Urban, Guardium, Ground Robots                        | Robot darat untuk patroli dan operasi urban                                         |
-| Rudal & Pertahanan Lanjutan    | Arrow 3/4, Barak MX, Sa’ar 6 AI, SkySonic, SkyStriker, PAC 3, THAAD, Trophy APS      | Rudal pertahanan udara dan sistem anti‑rudal                                        |
-| Dokumentasi & Etika            | Disclaimer, Framing Etis, Tentang Wiki Ini, Navigasi Dokumentasi Publik              | Penjelasan etis, framing, dan tujuan dokumentasi                                    |
+Tabel Komparatif: Ketergantungan Fatal Militer Israel terhadap BigTech & AI
+
+ | Kategori Utama                  | Contoh Sistem/Proyek                                                                 | Fungsi / Dampak                                                                 |
+|---------------------------------|---------------------------------------------------------------------------------------|---------------------------------------------------------------------------------|
+| **Big Tech & Cloud**            | Amazon AWS, Google (Project Nimbus), Microsoft Azure, Meta (WhatsApp/Instagram), IBM, Cisco, Dell, Nebius | Infrastruktur cloud, data storage, analitik prediktif; dipakai untuk operasi militer & pengawasan. |
+| **Unit Intelijen & Cyber**      | Unit 8200, Cyber Unit, PsyOps AI Unit, Team Jorge, Hasbara, AI Brigade, AI Cyber, Cyber AI Nexus | Pengawasan komunikasi, operasi psyops, disinformasi, kontrol narasi digital. |
+| **Algorithmic Warfare**         | Habsora, Lavender, Algorithmic War, Algorithmic Workflow (Death Workflow), Predictive Policing, Predictive Arrest | Pemilihan target otomatis, prediksi pergerakan, algoritma eliminasi (contoh: Abu Ubaidah). |
+| **AI Senjata & Drone**          | Harop Loitering, Heron TP, Hermes 900, Orbiter 4/5, Xtend Drone, Guardium UGV, Dogo Robot, Amstaf, Jaguar EV | Drone otonom, robot tempur, sistem senjata berbasis AI untuk serangan langsung. |
+| **Air Defense & Rudal AI**      | Iron Dome AI, Iron Beam, Arrow 3/4, Barak 8/MX, C Dome, Trophy APS, PAC 3, THAAD, Spike AI, Bullseye Rudal AI | Pertahanan udara otomatis, rudal presisi berbasis AI. |
+| **AI Surveillance & Recognition** | Blue Wolf, Red Wolf, Facial Recognition, Corsight, HeartPrint, Audio Location AI, Surveillance AI | Identifikasi wajah, pelacakan biometrik, pengawasan populasi Palestina. |
+| **Disinformasi & Propaganda AI** | AI untuk disinformasi Social Media, Social Media AI, Social Media Dox, PsyOps AI, Moderasi Bahasa Arab | Manipulasi opini publik, propaganda digital, sensor konten Arab. |
+| **Ekosistem Chip & Hardware**   | NVIDIA, Intel, Mellanox, Grace Hopper Superchip, Andromeda, Omniverse | Perangkat keras AI untuk komputasi militer, chip superkomputer. |
+| **Operasi Militer AI**          | Operation Iron Swords, Operation Iron Wall, Fire Factory, Fire Weaver, Target Factory, Strategic AI | Integrasi AI dalam operasi militer, otomatisasi logistik dan targeting. |
+| **Konsep & Kritik**             | Apartheid Digital, Gaza sebagai Lab Militer AI, Bobroknya Moral Teknologi Zionis Israel, Pendana Genosida | Kritik etis: penggunaan Gaza sebagai laboratorium AI militer, ketergantungan fatal pada Big Tech. |
+
+[[HOMWE]]
