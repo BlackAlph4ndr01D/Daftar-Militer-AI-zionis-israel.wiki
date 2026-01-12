@@ -45,5 +45,23 @@ Narrative Erasure (Penghapusan Narasi): Dengan menyensor video-video penderitaan
 Kesimpulan: Meta sebagai "Intelligence Feed"
 
 Secara lugas dan jujur, Meta AI Sensor bukan hanya alat moderasi sosial, melainkan instrumen intelijen pasif. Meta menyediakan peta digital paling detail tentang siapa rakyat Palestina, di mana mereka berada, dan siapa teman mereka. Dalam perang berbasis AI di Gaza, informasi ini adalah komponen paling mematikan. Meta telah mengubah platform sosial menjadi medan pengawasan massal yang secara langsung berkontribusi pada efisiensi serangan militer.
+
+### 1. "[[Project Raven]]" & [Pemanenan Data Media Sosial](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Data-Harvesting)
+Analisis tentang bagaimana algoritma pengenalan wajah dan data scraping dilakukan di platform media sosial untuk membangun database "Red Wolf".
+* **Sumber:** [Amnesty International - Automated Apartheid](https://www.amnesty.org/en/latest/news/2023/05/israels-automated-apartheid-facial-recognition-fragments-segregates-and-controls-palestinians-in-the-opt/)
+* **Poin Kunci:** Foto dari Facebook dan Instagram digunakan tanpa izin untuk melatih sistem pengenalan wajah militer di Tepi Barat dan Gaza.
+
+### 2. Shadow-Banning & Penekanan Narasi (Human Rights Watch)
+Keterkaitan sistemik antara Meta dan kebijakan sensor yang menguntungkan narasi militer, sekaligus mengumpulkan data pengguna yang kritis.
+* **Sumber:** [HRW - Meta’s Broken Promises: Systemic Censorship of Palestine Content](https://www.hrw.org/report/2023/12/21/metas-broken-promises/systemic-censorship-palestine-content-instagram-and)
+* **Poin Kunci:** Meta terbukti secara sistematis menekan konten Palestina, yang seringkali beriringan dengan permintaan akses data dari unit siber militer.
+
+---
+
+## ⚠️ Poin Strategis untuk Presentasi:
+* **The WhatsApp Trap:** Tekankan bahwa "End-to-End Encryption" hanya melindungi isi pesan, **bukan METADATA**. Siapa yang kamu hubungi, kapan, dan di mana lokasi HP-mu tetap bisa dibaca dan dipanen.
+* **Graph Analysis:** Meta menyediakan "Peta Jaringan Sosial" terbesar di dunia. Bagi Unit [[8200]], ini adalah peta untuk melakukan *Guilt by Association* (penentuan kesalahan berdasarkan koneksi pertemanan).
+
+---
  
 [[Surveillance AI]] > [[Home]]
