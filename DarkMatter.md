@@ -103,4 +103,21 @@ Artikel yang menjelaskan pertumbuhan industri tentara bayaran digital yang berba
 ## 💡 Analisis  :
 Kenyataan bahwa **DarkMatter** berbasis di UAE menunjukkan bahwa jalur **[[Data Harvesting]]** dan **[[Algorithmic Warfare]]** sangatlah kompleks. Ini adalah pengkhianatan teknologi terhadap kemanusiaan di mana data penduduk Palestina dan regional lainnya diolah dalam satu mesin besar yang saling terintegrasi demi kepentingan kekuasaan.
 
+🔗 Link Sumber Cadangan (Anti-404)
+Investigasi Reuters (Utama) - Masih Aktif:
+
+[Reuters: Inside Project Raven](https://www.reuters.com/investigates/special-report/usa-spying-raven/)
+
+Jika ini 404 juga di browser kamu, gunakan link Wayback Machine (Arsip Digital): [Arsip Reuters Project Raven](https://www.google.com/search?q=https://web.archive.org/web/20190130132338/https://www.reuters.com/investigates/special-report/usa-spying-raven/)
+
+Laporan Amnesty International (Tentang Spyware & UAE):
+
+[Amnesty: UAE-linked Project Raven](https://www.google.com/search?q=https://www.amnesty.org/en/latest/news/2019/01/uae-targeted-human-rights-activists-with-israeli-spyware/)
+
+Kredibilitas: Amnesty tidak pernah menghapus laporan mereka.
+
+The New York Times (Tentang DarkMatter & Unit 8200):
+
+[NYT: Hackers for Hire](https://www.google.com/search?q=https://www.nytimes.com/2019/01/30/world/middleeast/uae-project-raven-hackers.html)
+
 [[Home]]
