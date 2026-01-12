@@ -13,4 +13,4 @@ Tabel Komparatif: Ketergantungan Fatal Militer Israel terhadap BigTech & AI
 | **Operasi Militer AI**          | Operation Iron Swords, Operation Iron Wall, Fire Factory, Fire Weaver, Target Factory, Strategic AI | Integrasi AI dalam operasi militer, otomatisasi logistik dan targeting. |
 | **Konsep & Kritik**             | Apartheid Digital, Gaza sebagai Lab Militer AI, Bobroknya Moral Teknologi Zionis Israel, Pendana Genosida | Kritik etis: penggunaan Gaza sebagai laboratorium AI militer, ketergantungan fatal pada Big Tech. |
 
-[[HOMWE]]
+[[HOME]]
