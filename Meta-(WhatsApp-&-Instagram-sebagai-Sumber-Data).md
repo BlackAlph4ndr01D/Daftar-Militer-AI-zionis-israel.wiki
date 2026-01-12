@@ -84,7 +84,7 @@ Laporan tentang bagaimana militer memanfaatkan celah dalam metadata komunikasi y
  
 ---
 
-## ⚠️ Poin Strategis untuk Presentasi:
+## ⚠️ Poin Strategis  :
 * **The WhatsApp Trap:** Tekankan bahwa "End-to-End Encryption" hanya melindungi isi pesan, **bukan METADATA**. Siapa yang kamu hubungi, kapan, dan di mana lokasi HP-mu tetap bisa dibaca dan dipanen.
 * **Graph Analysis:** Meta menyediakan "Peta Jaringan Sosial" terbesar di dunia. Bagi Unit 8200, ini adalah peta untuk melakukan *Guilt by Association* (penentuan kesalahan berdasarkan koneksi pertemanan).
 
