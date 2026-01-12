@@ -58,6 +58,40 @@ Skalabilitas Penargetan: Tanpa data jejaring sosial dari WhatsApp dan Instagram,
 | **Instagram**| Foto Wajah & Geotag                  | Identifikasi target melalui pengenalan wajah dan pemetaan lokasi rutin.              |
 | **Facebook** | Opini Politisi & Koneksi             | Profiling ideologi untuk menentukan tingkat “ancaman” individu.                      |
 
+# 📱 Investigasi: Meta (WhatsApp, FB, IG) dalam Ekosistem Target AI
+**Kategori:** [[Data Harvesting]] & Signal Intelligence (SIGINT)
+**Status:** Bukti Keterkaitan Infrastruktur Sipil dengan Operasi Militer
+
+---
+
+## 🔍 Ringkasan Eksekutif
+Platform Meta bukan sekadar media sosial dalam konflik ini; mereka berfungsi sebagai **sensor biometrik dan jaringan sosial massal**. Metadata dari WhatsApp dan pola interaksi di FB/IG diolah oleh AI militer (seperti Lavender) untuk memetakan "Human Network" dan menentukan skor eliminasi.
+
+---
+
+## 📚 Sumber Referensi & Bukti Kredibel
+
+### 1. WhatsApp Metadata dalam Sistem "Lavender"
+Investigasi mendalam mengungkapkan bahwa keanggotaan dalam grup WhatsApp yang dianggap "mencurigakan" menjadi salah satu variabel kunci bagi AI untuk menandai seseorang sebagai target serangan.
+* **Sumber:** [+972 Magazine - "Lavender": The AI machine directing Israel’s bombing campaign](https://www.972mag.com/lavender-ai-israeli-army-gaza/)
+* **Poin Kunci:** Penggunaan data komunikasi sipil untuk otomatisasi daftar target pembunuhan.
+
+### 2. Pengawasan Melalui Metadata (The Intercept)
+Laporan tentang bagaimana militer memanfaatkan celah dalam metadata komunikasi yang mengalir melalui infrastruktur teknologi AS.
+* **Sumber:** [The Intercept - Israel’s Use of AI in Gaza](https://theintercept.com/2023/12/03/israel-gaza-ai-targets/)
+* **Poin Kunci:** Bagaimana identitas digital di platform Meta dikonversi menjadi koordinat fisik.
+
+ 
+---
+
+## ⚠️ Poin Strategis untuk Presentasi:
+* **The WhatsApp Trap:** Tekankan bahwa "End-to-End Encryption" hanya melindungi isi pesan, **bukan METADATA**. Siapa yang kamu hubungi, kapan, dan di mana lokasi HP-mu tetap bisa dibaca dan dipanen.
+* **Graph Analysis:** Meta menyediakan "Peta Jaringan Sosial" terbesar di dunia. Bagi Unit 8200, ini adalah peta untuk melakukan *Guilt by Association* (penentuan kesalahan berdasarkan koneksi pertemanan).
+
+---
+
 bagaimana seluruh raksasa teknologi ini menyatu dalam satu "[[Alur Kerja Kematian" (Death Workflow)]]. 
+
+
 
 [[bigTech]] [[home]]
