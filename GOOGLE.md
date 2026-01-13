@@ -1,4 +1,5 @@
-🌐 LAPORAN INVESTIGASI: GOOGLE (ALPHABET) DALAM INFRASTRUKTUR GENOSIDA DIGITAL
+## 🌐 LAPORAN INVESTIGASI: GOOGLE  DALAM INFRASTRUKTUR GENOSIDA DIGITAL.
+
 Kategori: Cloud Computing, AI-DSS (Decision Support Systems), & Surveilans Massal Entitas Kunci: [[Project Nimbus]], Google [[Cloud]] Platform (GCP),  [[AI Vertex]]
 
  
@@ -67,17 +68,10 @@ Google memfasilitasi "Digital Occupation" (Pendudukan Digital) yang memperperman
 
 
 
-⚠️ Fakta Internal: Pemberontakan Karyawan (#NoTechForApartheid)
-Google telah memecat lebih dari 50 karyawan (2024-2025) yang memprotes Project Nimbus. Salah satu karyawan yang dipecat berteriak: "Tidak ada Cloud untuk Apartheid!". Google lebih memilih memecat teknisi terbaiknya daripada kehilangan kontrak militer dengan Israel.
-
 Analisis  :
 Google bukan hanya mesin pencari; dalam konteks ini, Google adalah Gudang Senjata Digital. Tanpa server dan AI Google, militer Israel tidak akan mampu memproses ribuan target pengeboman dalam hitungan menit.
 
-Ketika Google "netral",   laporan PBB (Francesca Albanese) di atas. Itu adalah "senjata" riset paling mematikan yang kamu punya sekarang.
-
-
- 
----
+ ---
 
 5 ⚖️   Status Hukum Internasional (Update 2025/2026)
 Laporan Pelapor Khusus PBB (Francesca Albanese) menyebut Google secara langsung memfasilitasi kejahatan terhadap kemanusiaan.
@@ -91,14 +85,18 @@ Link: [UN Report - From Economy of Occupation to Economy of Genocide](https://ww
 * **Sumber Kredibel:**
     * [UN News: UN experts warn on weapons and tech transfers to Israel](https://www.ohchr.org/en/press-releases/2024/06/united-nations-experts-warn-weapons-and-tech-transfers-israel)
  
-
+Ketika Google "netral", lihat dan cermati kembali   laporan PBB (Francesca Albanese) di atas. Itu adalah "senjata" riset  
 
 ---
 
-## ✊ V. Resistensi Internal: #NoTechForApartheid
-Gerakan karyawan Google yang membongkar keterlibatan perusahaan ini dari dalam.
-* Lebih dari 50 karyawan dipecat (2024) karena menolak teknologi mereka digunakan untuk membunuh warga sipil.
-* **Situs Kampanye:** [No Tech For Apartheid](https://www.notechforapartheid.com/)
+## ✊ 6. Resistensi Internal: #NoTechForApartheid
+ 
+⚠️ Fakta Internal: Pemberontakan Karyawan (#NoTechForApartheid)
+Gerakan karyawan Google yang membongkar keterlibatan perusahaan ini dari dalam, Google telah memecat lebih dari 50 karyawan (2024-2025) yang memprotes [[Project Nimbus]]. Salah satu karyawan yang dipecat berteriak: "Tidak ada Cloud untuk Apartheid!". karena menolak teknologi mereka digunakan untuk membunuh warga sipil.
+
+Google lebih memilih memecat teknisi terbaiknya daripada kehilangan kontrak militer dengan Israel.
+ 
+ * **Situs Kampanye:** [No Tech For Apartheid](https://www.notechforapartheid.com/)
 
 ---
 
