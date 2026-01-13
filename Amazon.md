@@ -29,7 +29,7 @@ Pemrosesan Dataset Raksasa: Algoritma Lavender  harus memetakan 2,3 juta warga G
 Gospel ([[Habsora]]): Untuk menghasilkan ratusan target pengeboman per hari, sistem membutuhkan pemrosesan data real-time dari berbagai sensor (satelit, drone, GPS). AWS menyediakan layanan seperti AWS SageMaker yang memfasilitasi pembuatan dan penyebaran model AI militer ini dengan sangat cepat.
  
 
-3. Integrasi "[[Where’s Daddy]]?" & Surveilans Rumahan
+3. Integrasi "[[Where's Daddy]]?" & Surveilans Rumahan
 Terdapat sistem bernama "Where’s Daddy?"  yang tercatat dalam database,  Sistem ini sangat mengerikan karena:
  
 
