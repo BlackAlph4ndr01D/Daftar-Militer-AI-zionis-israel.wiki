@@ -1,4 +1,6 @@
-Analisa terhadap hubungan antara Hasbara, Unit 8200, AIMS, Team Jorge, dan Big Tech mengungkapkan sebuah ekosistem penindasan digital yang sangat terintegrasi. Ini bukan sekadar kampanye humas, melainkan infrastruktur perang kognitif yang dirancang untuk mendukung pembersihan etnis (ethnic cleansing) secara fisik di lapangan melalui manipulasi persepsi secara global.
+Analisa terhadap hubungan antara Hasbara, Unit 8200, AIMS, Team Jorge, dan Big Tech mengungkapkan sebuah ekosistem penindasan digital yang sangat terintegrasi.
+---
+ Ini bukan sekadar kampanye humas, melainkan infrastruktur perang kognitif yang dirancang untuk mendukung pembersihan etnis (ethnic cleansing) secara fisik di lapangan melalui manipulasi persepsi secara global.
 
 Berikut adalah peta hubungan (web of influence) yang menghubungkan entitas-entitas tersebut:
 
