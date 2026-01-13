@@ -24,7 +24,7 @@ MAMRAM (singkatan dari Merkaz Mahshevim UMa'arahot Meida, atau Center of Computi
 MAMRAM dipakai di agresi militer Gaza 2023-2025  :
 - Sebagai katalisator—proses data massal   untuk AI (analisis data intelijen) menjadi alat genosida dengan automate dehumanisasi (sipil Palestina jadi "data ancaman")  seperti [[Lavender]] (target pejuang perlawanan dari sosmed) dan [[Gospel]]  , koordinasi  agresi militer dengan rekomendasi strike otomatis. 
 - Complicit with genosida dengan hancurin 70% infrastruktur sipil, sebabkan korban massal (71.000+ sipil) melalui agresi militer.  Di Tepi Barat, sebagai AI  predictive arrest untuk kontrol populasi Palestina   dengan sengaja melakukan "pembersihan" dengan prediksi pola sosial pejuang perlawanan, tapi sebabkan migrasi paksa 1.9 juta Palestina—bentuk genosida tidak langsung.  
-- Menyebabkan korban sipil massal dengan agresi otomatis, termasuk di [[Operation  Iron Swords]]. 
+- Menyebabkan korban sipil massal dengan agresi otomatis, termasuk di [[Operation Iron Swords]]. 
   
 #### Elemen AI dan Risiko 
 - AI untuk analisis psikologi (aktivitas sosial, pola perilaku sipil/pejuang), MAMRAM gunakan deep learning untuk prediksi gerak target, dan estimasi damage otomatis. Machine learning proses data massal sebabkan diskriminasi. 
