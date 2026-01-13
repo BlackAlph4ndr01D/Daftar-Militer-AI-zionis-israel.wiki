@@ -35,4 +35,5 @@ Intelijen Manusia Digital: Mereka menggantikan peran mata-mata manusia (informan
 
 ---
 [[Home]]
-[[Hasbara, Unit 8200, AIMS, Team Jorge, dan Big Tech ekosistem penindasan digital]]
+
+ [Aktor penindasan digital](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Hasbara,-Unit-8200,-AIMS,-Team-Jorge,-dan-Big-Tech------ekosistem-penindasan-digital)
