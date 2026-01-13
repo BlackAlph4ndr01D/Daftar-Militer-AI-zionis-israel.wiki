@@ -47,4 +47,6 @@ melainkan bagian dari proyek kolonial dan penghapusan etnis.
 - [Hubungan dengan Palestina](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Hubungan-AI-Militer-Israel-dengan-Genosida-Gaza-dan-Pencaplokan-Wilayah-Tepi-Barat)
 - [Resiko dan Kritik](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Resiko-dan-Kritik)
 
+
+
 [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
