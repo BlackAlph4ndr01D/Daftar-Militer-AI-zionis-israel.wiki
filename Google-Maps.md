@@ -1,5 +1,5 @@
-mengenai Google Maps dalam konteks Palestina sangat krusial karena aplikasi ini adalah standar navigasi dunia, namun bagi warga Palestina, aplikasi ini sering kali dianggap sebagai instrumen "penghapusan digital" (digital erasure) dan pendukung infrastruktur pendudukan.
-
+####  Google Maps dalam konteks Palestina sangat krusial karena aplikasi ini adalah standar navigasi dunia, namun bagi warga Palestina, aplikasi ini sering kali dianggap sebagai instrumen "penghapusan digital" (digital erasure) dan pendukung infrastruktur pendudukan.
+---
 Berikut   peran Google Maps:
 
 🗺️ Kasus Spesifik: Google Maps — Kartografi sebagai Alat Pendudukan
@@ -18,7 +18,7 @@ Amandemen Kyl-Bingaman (Historis): Hingga 2020, AS membatasi resolusi citra sate
 
 Tujuan: Menghalangi peneliti hak asasi manusia dan jurnalis untuk mendokumentasikan secara real-time kehancuran akibat serangan udara atau pembangunan pemukiman ilegal baru.
 
-3. Labeling yang Merendahkan (Kasus "Haunted House")
+3. Labeling yang Merendahkan (Kasus "[[Haunted House]]")
 Vandalisme Digital: Pada tahun 2024-2025, ditemukan banyak titik di Gaza yang diubah namanya oleh pengguna (diduga tentara atau pendukung pro-pendudukan) menjadi label yang mengejek seperti "Haunted House" (Rumah Berhantu) pada puing-puing rumah yang hancur. Google sering kali lambat dalam memoderasi konten yang bersifat dehumanisasi ini.
 
 📊 Statistik & Dampak Lapangan (Data 2024-2025)
@@ -42,7 +42,7 @@ Menjelaskan bagaimana pemetaan digital terintegrasi dengan sistem pengawasan bio
 
 Sumber: [Amnesty - Automated Apartheid Report](https://www.google.com/search?q=https://www.amnesty.org/en/latest/news/2023/05/israel-opt-automated-apartheid-archival/)
 
-💡 Poin Kritis untuk Presentasi:
+💡 Poin Kritis  :
 "Jika sebuah desa tidak ada di peta, apakah penduduknya punya hak atas tanah tersebut?" — Gunakan ini untuk menunjukkan bagaimana penghapusan digital adalah langkah awal menuju aneksasi fisik.
 
 Normalisasi Ilegalitas: Dengan mencantumkan pemukiman ilegal sebagai destinasi wisata atau bisnis normal, Google Maps secara aktif membantu ekonomi pendudukan dan menghapus garis batas internasional (Green Line).
