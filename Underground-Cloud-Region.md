@@ -27,7 +27,7 @@ Kecepatan Tinggi: Komputasi yang dilakukan 50 meter di bawah tanah ini terhubung
 Analisis Real-Time: Inilah yang memungkinkan AI "Lavender" memproses jutaan wajah dan metadata telepon dalam hitungan detik untuk menentukan target serangan udara.
 
 💡 Mengapa Ini Menjadi "Titik Kunci" di Flowchart-mu?
-Jika kamu memasukkan Underground Cloud Region ke dalam alur  [ANI](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ANI-(Artificial-Narrow-Intelligence))  ➔ [AGI](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Artificial-General-Intelligence-(AGI)) ➔ [[ASI]], inilah perannya:
+Jika kamu memasukkan Underground Cloud Region ke dalam alur  [ANI](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ANI-(Artificial-Narrow-Intelligence))  ➔ [AGI](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Artificial-General-Intelligence-(AGI)) ➔  [ASI](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ASI-(Artificial-Super-Intelligence)) , inilah perannya:
 
 >> ANI (Sekarang): Menjadi bunker penyimpanan metadata penduduk Palestina yang dikumpulkan dari pos pemeriksaan dan drone.
 
