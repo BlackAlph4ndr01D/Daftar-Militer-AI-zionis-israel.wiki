@@ -1,16 +1,39 @@
-Tabel Komparatif: Ketergantungan Fatal Militer Israel terhadap BigTech & AI
+# 📊 Tabel Kategori Military AI Zionist Israel & Ekosistem Teknologi
 
- | Kategori Utama                  | Contoh Sistem/Proyek                                                                 | Fungsi / Dampak                                                                 |
-|---------------------------------|---------------------------------------------------------------------------------------|---------------------------------------------------------------------------------|
-| **Big Tech & Cloud**            | Amazon AWS, Google (Project Nimbus), Microsoft Azure, Meta (WhatsApp/Instagram), IBM, Cisco, Dell, Nebius | Infrastruktur cloud, data storage, analitik prediktif; dipakai untuk operasi militer & pengawasan. |
-| **Unit Intelijen & Cyber**      | Unit 8200, Cyber Unit, PsyOps AI Unit, Team Jorge, Hasbara, AI Brigade, AI Cyber, Cyber AI Nexus | Pengawasan komunikasi, operasi psyops, disinformasi, kontrol narasi digital. |
-| **Algorithmic Warfare**         | Habsora, Lavender, Algorithmic War, Algorithmic Workflow (Death Workflow), Predictive Policing, Predictive Arrest | Pemilihan target otomatis, prediksi pergerakan, algoritma eliminasi (contoh: Abu Ubaidah). |
-| **AI Senjata & Drone**          | Harop Loitering, Heron TP, Hermes 900, Orbiter 4/5, Xtend Drone, Guardium UGV, Dogo Robot, Amstaf, Jaguar EV | Drone otonom, robot tempur, sistem senjata berbasis AI untuk serangan langsung. |
-| **Air Defense & Rudal AI**      | Iron Dome AI, Iron Beam, Arrow 3/4, Barak 8/MX, C Dome, Trophy APS, PAC 3, THAAD, Spike AI, Bullseye Rudal AI | Pertahanan udara otomatis, rudal presisi berbasis AI. |
-| **AI Surveillance & Recognition** | Blue Wolf, Red Wolf, Facial Recognition, Corsight, HeartPrint, Audio Location AI, Surveillance AI | Identifikasi wajah, pelacakan biometrik, pengawasan populasi Palestina. |
-| **Disinformasi & Propaganda AI** | AI untuk disinformasi Social Media, Social Media AI, Social Media Dox, PsyOps AI, Moderasi Bahasa Arab | Manipulasi opini publik, propaganda digital, sensor konten Arab. |
-| **Ekosistem Chip & Hardware**   | NVIDIA, Intel, Mellanox, Grace Hopper Superchip, Andromeda, Omniverse | Perangkat keras AI untuk komputasi militer, chip superkomputer. |
-| **Operasi Militer AI**          | Operation Iron Swords, Operation Iron Wall, Fire Factory, Fire Weaver, Target Factory, Strategic AI | Integrasi AI dalam operasi militer, otomatisasi logistik dan targeting. |
-| **Konsep & Kritik**             | Apartheid Digital, Gaza sebagai Lab Militer AI, Bobroknya Moral Teknologi Zionis Israel, Pendana Genosida | Kritik etis: penggunaan Gaza sebagai laboratorium AI militer, ketergantungan fatal pada Big Tech. |
-
-[[HOME]]
+| Kategori                | Nama / Sistem                  | Fungsi / Kemampuan                                                                 | Status / Catatan |
+|-------------------------|--------------------------------|------------------------------------------------------------------------------------|------------------|
+| Tokoh                   | Abu Ubaidah                    | Eliminasi oleh algoritma, narasi algoritmik yang mengarah pada martir.              | Dokumentasi / Analisis |
+| AI Tingkatan            | ANI (Artificial Narrow Intelligence) | Pintar di satu bidang spesifik (Lavender, Andromeda).                               | Sudah ada |
+|                         | AGI (Artificial General Intelligence) | Setara otak manusia, bisa belajar apa saja.                                        | Target riset 2026–2030 |
+|                         | ASI (Artificial Super Intelligence) | Melampaui kecerdasan manusia.                                                      | Teoretis |
+| Infrastruktur & Cloud   | Amazon AWS                     | Infrastruktur cloud untuk komputasi militer & komersial.                            | Aktif |
+|                         | Microsoft Azure                | Cloud + penahanan data, dipakai untuk operasi militer.                              | Aktif / Kontroversial |
+|                         | Google (Project Nimbus)        | Cloud untuk militer Israel, analitik prediktif.                                     | Aktif / Kontroversial |
+|                         | Oracle NSR                     | Cloud nasional keamanan, analitik prediktif.                                       | Aktif |
+| Perusahaan & BigTech    | Palantir Gotham / Foundry      | Analitik prediktif, surveillance, predictive policing.                              | Digunakan militer & korporasi |
+|                         | Meta (WhatsApp, Instagram)     | Sumber data sosial, integrasi AI sensor.                                           | Aktif |
+|                         | NVIDIA / Intel                 | Perangkat keras chip, superkomputer Israel-1.                                      | Aktif |
+| Sistem Senjata AI       | Iron Dome AI / Digital         | Pertahanan udara berbasis AI.                                                      | Aktif di Israel |
+|                         | Arrow 3 / Arrow 4             | Rudal pertahanan berbasis AI.                                                      | Aktif |
+|                         | Barak MX / Barak 8            | Sistem rudal pertahanan.                                                           | Aktif |
+|                         | Trophy APS / Active Protection | Sistem proteksi tank berbasis AI.                                                  | Aktif |
+|                         | Harop / Rotem / ThunderB      | Drone loitering & swarm AI.                                                        | Aktif |
+|                         | Dogo Robot / RoboDog          | Robot darat bersenjata.                                                            | Aktif |
+|                         | Spike AI / Bullseye           | Rudal pintar dengan targeting AI.                                                  | Aktif |
+| Surveillance & Kontrol  | Blue Wolf / Red Wolf           | Facial recognition untuk kontrol populasi Palestina.                               | Aktif |
+|                         | Corsight Facial / FRT          | Sistem pengenalan wajah.                                                           | Aktif |
+|                         | Social Media AI / PsyOps AI    | Disinformasi, framing narasi, operasi psikologis.                                  | Aktif |
+|                         | Predictive Policing / Arrest   | Algoritma untuk penangkapan prediktif.                                             | Aktif / Kritik |
+|                         | Automated Apartheid            | Infrastruktur digital untuk diskriminasi sistematis.                               | Kritik / Dokumentasi |
+| Konsep & Narasi         | Algorithmic War / Warfare      | Perang berbasis algoritma, integrasi AI dalam militer.                             | Dokumentasi / Kritik |
+|                         | Gaza sebagai Lab Militer AI    | Gaza dijadikan laboratorium uji coba AI militer.                                   | Kritik / Dokumentasi |
+|                         | Apartheid Digital              | Konsep diskriminasi berbasis teknologi.                                            | Kritik |
+|                         | Cognitive Warfare              | Perang kognitif, manipulasi informasi.                                             | Aktif / Teoretis |
+|                         | OODA Loop / Strategic AI       | Konsep strategi militer berbasis AI.                                               | Teoretis / Aktif |
+| Unit & Divisi           | Unit 8200 LLM / Team Jorge     | Unit intelijen Israel, operasi digital & psyops.                                   | Aktif |
+|                         | Divisi AI Zionist Israel       | Integrasi AI dalam militer Israel.                                                 | Aktif |
+|                         | AIMS / C4I / AI Brigade        | Infrastruktur komando & kontrol berbasis AI.                                       | Aktif |
+|                         | Cyber Unit / Cyber Warfare     | Operasi siber berbasis AI.                                                         | Aktif |
+| Kritik & Etika          | Disclaimer / Framing Etis      | Penjelasan etis, kritik moral teknologi.                                           | Dokumentasi |
+|                         | Pertanggungjawaban Hukum       | Kritik terhadap korporasi teknologi pendana genosida.                              | Kritik / Dokumentasi |
+|                         | Palestina runtuh → peradaban runtuh | Narasi etis tentang dampak global genosida.                                       | Kritik / Narasi |
