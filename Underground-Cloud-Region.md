@@ -76,7 +76,7 @@ Judul: Larry Ellison announces Oracle will build massive underground AI cloud re
 Fakta: Berita terbaru yang menyatakan bahwa Larry Ellison sedang meningkatkan kapasitas bunker tersebut untuk menjadi pusat komputasi AI raksasa.
 
 Link: [Calcalist - Oracle massive underground AI](https://www.google.com/search?q=https://www.calcalistech.com/ctechnews/article/skofit7za)
----
+ >>>>>>>>>>>
 Hasbunalloh wa nimal wakil
 
 [[Oracle]] [[Home]] 
