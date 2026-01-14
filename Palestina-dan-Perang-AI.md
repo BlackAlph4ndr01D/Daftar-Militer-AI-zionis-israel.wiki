@@ -48,6 +48,6 @@ Analogi Tajam:
 
 "Bagi mereka, setiap serangan bukan cuma soal militer, tapi A/B Testing. Setiap target yang kena adalah Validasi Data. Mereka tidak sedang membantu keamanan; mereka sedang memanen 'dataset' dari penderitaan manusia untuk dijual kembali ke pasar global."
 
-# Palestia runtuh, maka peradaban manusia seluruh dunia ikut runtuh
+# Palestina runtuh, maka peradaban manusia seluruh dunia ikut runtuh
 
 [[Home]]
