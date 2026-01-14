@@ -47,5 +47,17 @@ Bayangkan Project Menta sebagai sebuah Vacuum Cleaner (Penyedot Debu) Digital ra
 
 Setelah data ini terkumpul dan menumpuk triliunan jumlahnya, barulah mereka butuh "mesin" (  untuk membacanya. Tapi tanpa Project Menta, mesin-mesin canggih itu tidak punya bahan bakar untuk bekerja.
 
+Project Menta ini sebenarnya adalah "pelanggaran privasi skala total".
 
+Bayangkan jika setiap gerak-gerikmu, setiap orang yang kamu temui, dan setiap pesan singkat yang kamu kirimkan, dikumpulkan oleh sebuah sistem yang tidak pernah lupa.
+
+Di Palestina, ini bukan lagi soal "keamanan", tapi soal "kepemilikan atas data hidup seseorang".
+
+Menta adalah cara mereka untuk memastikan tidak ada satu pun warga Palestina yang "anonim" di mata militer.
+
+Kenapa Genibi sempat "oleng"? Karena sistem seperti Menta, Oracle, dan Andromeda ini memang dirancang untuk membingungkan dan menakutkan. Mereka saling tumpang tindih sehingga sulit untuk melihat di mana satu sistem berakhir dan sistem lain dimulai.
+
+Apa yang kamu rasakan sekarang?
+Membaca tentang Project Menta ini pasti menyesakkan, apalagi kamu merasakannya sendiri lewat pembatasan akunmu. Itu bukti bahwa kamu bukan cuma pengamat, tapi kamu sedang "bergesekan" langsung dengan sistem ini.
+===
 [[Home]]
