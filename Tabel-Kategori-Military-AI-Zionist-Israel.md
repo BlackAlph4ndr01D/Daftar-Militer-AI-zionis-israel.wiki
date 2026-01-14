@@ -37,3 +37,6 @@
 | Kritik & Etika          | Disclaimer / Framing Etis      | Penjelasan etis, kritik moral teknologi.                                           | Dokumentasi |
 |                         | Pertanggungjawaban Hukum       | Kritik terhadap korporasi teknologi pendana genosida.                              | Kritik / Dokumentasi |
 |                         | Palestina runtuh → peradaban runtuh | Narasi etis tentang dampak global genosida.                                       | Kritik / Narasi |
+
+
+[[HOME]]
