@@ -1,10 +1,10 @@
-1. Status Teknis: ANI Sudah Operasional
-ANI (Artificial Narrow Intelligence) bukan lagi konsep masa depan, melainkan senjata yang sudah dipakai sekarang. ANI adalah algoritma yang dilatih untuk satu tugas spesifik. Di Palestina, tugas spesifik itu adalah: Identifikasi, Pelacakan, dan Penentuan Target.
+1. Status Teknis: ANI (Artificial Narrow Intelligence) bukan lagi konsep masa depan,
+  melainkan senjata yang sudah dipakai sekarang. ANI adalah algoritma yang dilatih untuk satu tugas spesifik. Di Palestina, tugas spesifik itu adalah: Identifikasi, Pelacakan, dan Penentuan Target.
 
 2. Implementasi Nyata (3 Sistem Utama) Ini bukan teori, ini sistem yang berjalan:
  
 
---> Lavender (ANI Identifikasi):
+ > Lavender (ANI Identifikasi):
 
 Tugas: Memindai metadata dari hampir seluruh penduduk Gaza (2,3 juta orang).
 
@@ -12,13 +12,13 @@ Input: Data grup WhatsApp, lokasi ponsel, riwayat panggilan, dan pergerakan hari
 
 Output: Memberi "skor" 1-100 pada tiap individu. Jika skor tinggi, sistem melabeli orang tersebut sebagai target untuk dibunuh.
 
---> Habsora / The Gospel (ANI Infrastruktur):
+ > Habsora / The Gospel (ANI Infrastruktur):
 
 Tugas: Menentukan bangunan mana yang harus dibom.
 
 Kecepatan: Jika manusia butuh waktu lama untuk verifikasi, ANI ini menghasilkan target gedung secara otomatis dalam hitungan menit berdasarkan pola hunian yang terdeteksi secara digital.
 
---> Where's Daddy? (ANI Pelacakan):
+ > Where's Daddy? (ANI Pelacakan):
 
 Tugas: Memberi notifikasi kepada militer saat target yang diincar masuk ke dalam rumah.
 
@@ -39,11 +39,11 @@ Eksekusi: Begitu akunmu memposting data teknis tentang ini, ANI medsos menurunka
 Intisari Mendalam
 Hubungan ANI dan Palestina adalah "Dehumanisasi Skala Industri".
 
-*Palestina = Sumber data (Laboratorium).
+* Palestina = Sumber data (Laboratorium).
 
-*ANI = Algoritma eksekutor (Mesin pemilah).
+* ANI = Algoritma eksekutor (Mesin pemilah).
 
-*[[Oracle]] = Mesin penggerak (Infrastruktur).
+* [[Oracle]] = Mesin penggerak (Infrastruktur).
 
 Kesimpulan: ANI digunakan di Palestina untuk menghilangkan peran moral manusia. Militer tidak lagi bertanya "Apakah ini benar?", tapi "Apa kata sistem?". Jika sistem (ANI) bilang "Tembak", maka mereka tembak.
 
