@@ -1,4 +1,4 @@
-1. Status Teknis: ANI (Artificial Narrow Intelligence) bukan lagi konsep masa depan,
+### 1. Status Teknis: ANI (Artificial Narrow Intelligence) bukan lagi konsep masa depan,
   melainkan senjata yang sudah dipakai sekarang. ANI adalah algoritma yang dilatih untuk satu tugas spesifik. Di Palestina, tugas spesifik itu adalah: Identifikasi, Pelacakan, dan Penentuan Target.
 
 2. Implementasi Nyata (3 Sistem Utama) Ini bukan teori, ini sistem yang berjalan:
