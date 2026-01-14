@@ -3,21 +3,21 @@
 <h2>📌 Hubungan AGI dengan Palestina</h2>
 <h3>1. <strong>Militerisasi AI menuju AGI</strong></h3>
 <ul>
-<li>Israel sudah menggunakan <strong>AI sempit (ANI)</strong> untuk sistem targeting (<em>Lavender</em>, <em>Habsora</em>).</li>
+<li>Israel sudah menggunakan <strong>AI sempit ([[ANI]])</strong> untuk sistem targeting (<em>[[Lavender]]</em>, <em>[[Habsora]]</em>).</li>
 <li>Jika kelak AGI tercapai, sistem militer bisa <strong>menggeneralisasi</strong>: bukan hanya memilih target, tapi juga merancang strategi perang, propaganda, dan kontrol populasi secara otomatis.</li>
 <li>Dampak: risiko <strong>pembersihan etnis otomatis</strong> dengan skala lebih besar, tanpa intervensi manusia.</li>
 </ul>
 <hr>
 <h3>2. <strong>Pengawasan Populasi</strong></h3>
 <ul>
-<li>Unit 8200 dan MAMRAM sudah mengumpulkan data warga Palestina (rekaman suara, wajah, komunikasi digital).</li>
+<li>Unit [[8200]] dan [[MAMRAM]] sudah mengumpulkan data warga Palestina (rekaman suara, wajah, komunikasi digital).</li>
 <li>AGI berpotensi mengolah data ini dengan <strong>fleksibilitas manusia</strong>: mengenali pola perlawanan, memprediksi gerakan sosial, bahkan mengantisipasi narasi politik.</li>
 <li>Dampak: <strong>privasi rakyat Palestina hilang total</strong>, karena sistem bisa “belajar” dari semua aktivitas mereka.</li>
 </ul>
 <hr>
 <h3>3. <strong>Perang Informasi &amp; Propaganda</strong></h3>
 <ul>
-<li>Saat ini, ribuan bot (Team Jorge, AIMS) menyerang narasi pro-Palestina.</li>
+<li>Saat ini, ribuan bot ([[Team Jorge]], [[AIMS]]) menyerang narasi pro-Palestina.</li>
 <li>AGI bisa membuat propaganda jauh lebih <strong>meyakinkan dan adaptif</strong>, meniru gaya bahasa aktivis, memalsukan video, atau menyusup ke komunitas digital.</li>
 <li>Dampak: <strong>suara Palestina makin dibungkam</strong>, opini publik global dimanipulasi dengan presisi.</li>
 </ul>
