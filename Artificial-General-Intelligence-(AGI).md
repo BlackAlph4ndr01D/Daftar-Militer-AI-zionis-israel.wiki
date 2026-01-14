@@ -3,7 +3,7 @@
 <h2>📌 Hubungan AGI dengan Palestina</h2>
 <h3>1. <strong>Militerisasi AI menuju AGI</strong></h3>
 <ul>
-<li>Israel sudah menggunakan <strong>AI sempit ([[ANI]])</strong> untuk sistem targeting (<em>[[Lavender]]</em>, <em>[[Habsora]]</em>).</li>
+<li>Israel sudah menggunakan <strong>AI sempit ( [ANI](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ANI-(Artificial-Narrow-Intelligence)))</strong> untuk sistem targeting (<em>[[Lavender]]</em>, <em>[[Habsora]]</em>).</li>
 <li>Jika kelak AGI tercapai, sistem militer bisa <strong>menggeneralisasi</strong>: bukan hanya memilih target, tapi juga merancang strategi perang, propaganda, dan kontrol populasi secara otomatis.</li>
 <li>Dampak: risiko <strong>pembersihan etnis otomatis</strong> dengan skala lebih besar, tanpa intervensi manusia.</li>
 </ul>
