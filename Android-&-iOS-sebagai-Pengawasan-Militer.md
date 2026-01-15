@@ -1,0 +1,1 @@
+  Smartphone telah bertransformasi dari alat komunikasi menjadi alat pelacak militer yang tak terhindarkan
