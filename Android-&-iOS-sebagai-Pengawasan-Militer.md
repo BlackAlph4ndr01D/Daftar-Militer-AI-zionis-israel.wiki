@@ -37,15 +37,5 @@ Hampir semua traffic smartphone di wilayah konflik harus lewat infrastruktur yan
 5. Baterai adalah Mata-mata
 Ini yang paling gila. Ada riset yang menunjukkan kalau pola penggunaan baterai (kapan   nge-charge, seberapa cepat habis) bisa dipakai buat mengidentifikasi identitas pengguna secara unik (fingerprinting), bahkan kalau   pakai VPN atau ganti kartu SIM sekalipun. OS punya akses penuh ke data sensor baterai ini.
 
-Mass Profiling: Stellar menyaring jutaan titik data untuk memetakan jaringan hubungan antar individu (siapa bertemu siapa, di mana, dan kapan).
-
-Feed for AI Targeters: Data matang dari Stellar dikirimkan secara langsung sebagai input utama bagi:
-
-* Lavender: Untuk memverifikasi keberadaan target di lokasi tertentu.
-
-* Where's Daddy?: Untuk melacak kapan target pulang ke rumah berdasarkan koneksi Wi-Fi/GPS smartphone mereka.
-
-Automated Intelligence: Menghilangkan peran manusia dalam analisis, beralih ke penentuan target berbasis algoritma sepenuhnya.
-
 
 [[Home]]
