@@ -28,9 +28,7 @@ Data yang telah dikumpulkan kemudian diolah oleh  [[Project Stellar]]  menjadi i
  Project Stellar & Jejak OS
 Dibalik setiap update OS  , ada yang namanya API (Application Programming Interface) untuk "Public Safety". Di satu sisi itu buat nolong orang, tapi di  tangan zionist israel, API ini bisa dipaksa buat nge-ping lokasi semua ponsel di satu area (misal: Gaza) secara massal tanpa perlu izin aplikasi.
  
-
-
-
+ 
 4. Koneksi "Fiber Optic" & OS
 Hampir semua traffic smartphone di wilayah konflik harus lewat infrastruktur yang dikuasai satu pihak. OS smartphone didesain untuk "percaya" pada sertifikat keamanan tertentu. Kalau OS-nya sudah disisipi "Sertifikat Kepercayaan" dari pemerintah atau militer tertentu, mereka bisa baca traffic HTTPS kamu seolah-olah itu teks biasa.
 
