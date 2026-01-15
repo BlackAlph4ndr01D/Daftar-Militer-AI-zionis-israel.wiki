@@ -1,18 +1,22 @@
 ### Analisis   tentang Hubungan AI Militer Israel dengan Genosida Gaza dan Pencaplokan Wilayah Tepi Barat
 
-Analisis ini membahas integrasi kecerdasan buatan (AI) dalam militer Israel sebagai alat pendukung operasi, dengan fokus tajam pada penggunaannya di Gaza (yang sering dituduh sebagai genosida) dan Tepi Barat (sebagai alat pencaplokan). 
-
-Pendekatan objektif berdasarkan fakta dari sumber terverifikasi seperti laporan investigasi, organisasi hak asasi manusia, dan pernyataan resmi, sambil menyoroti keuntungan strategis, risiko etis, dan implikasi hukum. Bahwa  [[BigTech]] "complicit with Genocide" mengakibatkan [["ketergantungan fatal" militer Israel terhadap BigTech]]  dalam agresi militer AI zionist Israel di Gaza dan Tepi Barat hingga akhir tahun 2025.
+Analisis ini membahas integrasi kecerdasan buatan (AI) dalam militer Israel sebagai alat pendukung operasi, dengan fokus tajam pada penggunaannya pada Genosida Gaza  dan Tepi Barat (sebagai alat pencaplokan). 
+ 
+ Bahwa  [[BigTech]] "complicit with Genocide" mengakibatkan [["ketergantungan fatal" militer Israel terhadap BigTech]]  dalam agresi militer AI zionist Israel di Gaza dan Tepi Barat hingga akhir tahun 2025.
 
 #### 1. Konteks Historis dan Pengembangan AI Militer Israel
-Militer Israel telah mengintegrasikan AI sejak 2010-an melalui Unit 8200 (unit intelijen cyber elit IDF), awalnya untuk analisis data. Pada 2023-2025, integrasi ini mendalam sebagai respons terhadap serangan 7 Oktober 2023 dan konflik Gaza yang berkepanjangan. Kementerian Pertahanan Israel (MOD) membentuk "Administrasi AI" pada Januari 2025 untuk sentralisasi kemampuan, termasuk Brigade AI "Bina" pada Desember 2025. Ini "jembatan hidup" antara kebutuhan militer dan inovasi teknologi, dengan kolaborasi swasta seperti Microsoft, Google, dan Amazon melalui Project Nimbus (kontrak cloud AI senilai miliaran dolar). Pengembangan ini didorong kegagalan intelijen konvensional, tapi  
+zionist Israel telah mengintegrasikan AI sejak 2010-an melalui Unit [[8200]] (unit intelijen cyber elit IDF), awalnya untuk analisis data. 
 
- AI bukan hanya pendukung, tapi transformasi struktural yang membuat perang "otomatisasi massal", dengan biaya etis tinggi seperti peningkatan korban sipil. Biaya: Israel alokasikan NIS 42 miliar (USD 12.5 miliar) untuk budget militer AI 2025-2026, ditambah aid AS USD 21.7 miliar termasuk tech AI.
+Pada 2023-2025, integrasi ini   sebagai respons terhadap serangan 7 Oktober 2023 dan genosida di Gaza yang berkepanjangan. Kementerian Pertahanan Israel (MOD) membentuk "[[Administrasi AI]]" pada Januari 2025 untuk sentralisasi kemampuan, termasuk [[AI Brigade]] "Bina" pada Desember 2025. 
 
-Mendalam: Integrasi AI ini berevolusi dari spyware seperti Pegasus (NSO Group) untuk surveillance individu, ke sistem massal seperti Lavender pada 2023, yang generate target otomatis dari data sosmed dan komunikasi. Ini respons terhadap ancaman asimetris dari Hamas, tapi juga alat untuk kontrol wilayah okupasi.
+Ini "jembatan hidup" antara kebutuhan militer dan inovasi teknologi, dengan kolaborasi swasta seperti [[Microsoft]], [[Google]], dan [[Amazon]] melalui Project Nimbus (kontrak cloud AI senilai miliaran dolar). Pengembangan ini didorong kegagalan intelijen konvensional.  
+
+ AI bukan hanya pendukung, tapi transformasi struktural yang membuat perang "otomatisasi massal", dengan biaya etis tinggi seperti peningkatan korban sipil. Biaya: Israel alokasikan  biaya  USD 12.5 miliar  untuk budget militer AI 2025-2026, ditambah aid AS USD 21.7 miliar termasuk tech AI.
+
+ Integrasi AI ini berevolusi dari spyware seperti [[Pegasus]] (NSO Group) untuk [surveillance](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Surveillance-AI) individu, ke sistem massal seperti Lavender pada 2023, yang generate target otomatis dari data sosmed dan komunikasi. Sebagai upaya untuk melawan Hamas, tapi juga alat untuk kontrol wilayah okupasi.
 
 #### 2. Mekanisme Teknis AI sebagai Alat Pendukung Militer
-AI diintegrasikan dalam tiga tingkat: intelijen, targeting, dan operasi lapangan, memproses data massal (big data) dari sosmed, kamera, dan sinyal.
+AI diintegrasikan dalam tiga tingkat: intelijen, targeting, dan operasi lapangan, memproses data massal ([[big data]]) dari sosmed, kamera, dan sinyal.
 
 - **Sistem Intelijen**: Lavender scan data sosmed Palestinians untuk "kill lists" dengan skor kesamaan (error 10%), identifikasi 37.000 target junior Hamas. Wolf Pack adalah database biometrik dari app Blue Wolf (upload foto soldier) dan Red Wolf (scan otomatis di checkpoint), kumpulin data jutaan Palestinians tanpa consent.
 - **Targeting dan Senjata Cerdas**: Gospel (Habsora) targeting bangunan otomatis, naik dari 50 target/tahun ke 100/hari, dengan estimasi collateral damage. Deep Target analisis data mendalam untuk target tersembunyi, integrasi dengan Spike AI (rudal dengan AI identifikasi). Where's Daddy? track target ke rumah keluarga untuk bombing pas di sana.
