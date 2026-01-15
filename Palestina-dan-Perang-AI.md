@@ -15,7 +15,7 @@ Ada AI yang tugasnya jadi "mesin pembunuh":
 
 - [[Lavender]]: AI yang pilih siapa yang harus diserang cuma berdasarkan data HP atau sosmed.
 
-- [[Where’s Daddy]]?: AI yang lacak orang sampai ke rumahnya sebelum diserang.
+- [[Where's Daddy]]?: AI yang lacak orang sampai ke rumahnya sebelum diserang.
 
 Kenapa Bangsa Palestina "Sakti" (Tangguh)?
 Mesin-mesin canggih itu bingung, karena orang Palestina punya hal yang nggak ada di komputer:
