@@ -25,14 +25,16 @@ AI diintegrasikan dalam tiga tingkat: intelijen, targeting, dan operasi lapangan
 Tajam: Mekanisme ini efisien (oversight manusia cuma 20 detik/target), tapi mendalamnya: Bias data (latih pada pola Israel-centric) sebabkan error, seperti salah identifikasi sipil sebagai militan, langgar prinsip IHL soal distinction dan proporsionalitas. Collateral diizinkan 15-20 sipil/target junior, naik ke 100 untuk senior.
 
 #### 3. Hubungan dengan Genosida Gaza
-Di Gaza, AI jadi alat pendukung untuk operasi "Iron Swords" yang disebut genosida oleh UN dan HRW karena hancurin sistematis populasi sipil. Lavender dan Gospel automate "mass assassination factory", generate ribuan target dengan minimal check, sebabkan 70.000+ korban sipil (kebanyakan wanita/anak) di 2023-2025. 
+Di Gaza, AI jadi alat pendukung untuk operasi "[Iron Swords](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Operation-Iron-Swords)" yang disebut genosida oleh UN dan HRW karena hancurin sistematis populasi sipil. Lavender dan Gospel automate "mass assassination factory", generate ribuan target dengan minimal check, sebabkan 71.000+ korban sipil (kebanyakan wanita/anak) di 2023-2025. 
 
- AI kurangi risiko soldier Israel tapi tingkatkan korban Palestina, karena bombing rumah keluarga (Where's Daddy?) dan penggunaan "dumb bombs" untuk target junior. Mendalam: Integrasi dengan Project Nimbus (Google/Amazon) kasih cloud AI untuk analisis, tapi karyawan Google protes karena complicit genosida. Microsoft potong akses AI pada September 2025 karena pelanggaran, tapi kolaborasi tetap tingkatkan "genocide battle-tested" untuk ekspor tech.
+Militer  AI zinist israel , claiming kurangi risiko pasukan Israel tapi malah  meningkatkan korban tewas rakyat Palestina, karena bombing rumah keluarga ([[Where's Daddy]]?) dan penggunaan "[[dumb bombs]]" untuk target junior. 
 
-Objektif: IDF klaim AI selamatkan nyawa dengan presisi, tapi data UN tunjukkan 90% korban sipil dari serangan AI-assisted, langgar Konvensi Jenewa soal genosida (intentional destruction of group).
+ Integrasi dengan Project Nimbus (Google/Amazon) kasih cloud AI untuk analisis, tapi karyawan Google protes karena complicit genosida. Microsoft potong akses AI pada September 2025 karena pelanggaran, tapi kolaborasi tetap tingkatkan "[[genocide battle-tested]]" untuk ekspor tech.
+
+ zionist israel (IDF) klaim AI selamatkan nyawa pasukan mereka dengan presisi, tapi data UN tunjukkan 90% korban sipil dari serangan AI-assisted, langgar Konvensi Jenewa soal genosida (intentional destruction of group).
 
 #### 4. Hubungan dengan Pencaplokan Tepi Barat
-Di Tepi Barat, AI jadi alat pencaplokan (annexation) melalui surveillance massal dan kontrol populasi. Wolf Pack dan Blue Wolf kumpulin biometrik Palestinians untuk predictive policing, scan wajah di checkpoint tanpa consent, dan restriksi gerak.  
+Di Tepi Barat, AI jadi alat pencaplokan (annexation) melalui [surveillance](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Surveillance-AI) massal dan kontrol populasi. [[Wolf Pack]] dan [[Blue Wolf]] kumpulin biometrik Palestinians untuk predictive policing, scan wajah di checkpoint tanpa consent, dan restriksi gerak.  
 
 Ini automate "apartheid digital", dengan AI prediksi arrest sebelum kejahatan, dukung pencaplokan dengan buat hidup Palestinians sulit (misalnya, blokir akses ke pekerjaan atau keluarga). Mendalam: Di 2025, UN laporkan Israel gunakan AI untuk ekspansi pemukiman, dengan surveillance tingkatkan kekerasan settler (1.000+ insiden), dan hubungkan ke genosida melalui "transfer paksa" populasi. Objektif: Israel klaim AI untuk keamanan dari teror, tapi Amnesty sebut ini "automated apartheid" yang langgar hak, tingkatkan ketidakseimbangan kekuatan untuk pencaplokan permanen.
 
