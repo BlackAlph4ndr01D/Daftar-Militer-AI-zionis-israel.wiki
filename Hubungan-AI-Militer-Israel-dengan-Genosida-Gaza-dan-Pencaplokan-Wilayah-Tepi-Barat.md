@@ -18,9 +18,9 @@ Ini "jembatan hidup" antara kebutuhan militer dan inovasi teknologi, dengan kola
 #### 2. Mekanisme Teknis AI sebagai Alat Pendukung Militer
 AI diintegrasikan dalam tiga tingkat: intelijen, targeting, dan operasi lapangan, memproses data massal ([[big data]]) dari sosmed, kamera, dan sinyal.
 
-- **Sistem Intelijen**: Lavender scan data sosmed Palestinians untuk "kill lists" dengan skor kesamaan (error 10%), identifikasi 37.000 target junior Hamas. Wolf Pack adalah database biometrik dari app Blue Wolf (upload foto soldier) dan Red Wolf (scan otomatis di checkpoint), kumpulin data jutaan Palestinians tanpa consent.
-- **Targeting dan Senjata Cerdas**: Gospel (Habsora) targeting bangunan otomatis, naik dari 50 target/tahun ke 100/hari, dengan estimasi collateral damage. Deep Target analisis data mendalam untuk target tersembunyi, integrasi dengan Spike AI (rudal dengan AI identifikasi). Where's Daddy? track target ke rumah keluarga untuk bombing pas di sana.
-- **Operasi Lapangan**: AI di drone seperti Eitan (Heron TP) untuk navigasi otomatis, atau robot Jaguar untuk patrol border. Edge 360 surveillance 360 derajat dengan AI deteksi ancaman.
+- **Sistem Intelijen**: Lavender scan data sosmed Palestinians untuk "kill lists" dengan skor kesamaan (error 10%), identifikasi 37.000 target junior Hamas. [[Wolf Pack]] adalah database biometrik dari app [[Blue Wolf]] (upload foto soldier) dan [[Red Wolf]] (scan otomatis di checkpoint), kumpulin data jutaan Palestinians tanpa consent.
+- **Targeting dan Senjata otomate**: Gospel ([[Habsora]]) targeting bangunan otomatis, naik dari 50 target/tahun ke 100/hari, dengan estimasi collateral damage. Deep Target analisis data mendalam untuk target tersembunyi, integrasi dengan [[Spike AI]] (rudal dengan AI identifikasi). [[Where's Daddy]]? track target ke rumah keluarga untuk bombing pas di sana.
+- **Operasi Lapangan**: AI di drone seperti Eitan ([[Heron TP]]) untuk navigasi otomatis, atau robot [[Jaguar]] untuk patrol border. [[Edge 360]] surveillance 360 derajat dengan AI deteksi ancaman.
 
 Tajam: Mekanisme ini efisien (oversight manusia cuma 20 detik/target), tapi mendalamnya: Bias data (latih pada pola Israel-centric) sebabkan error, seperti salah identifikasi sipil sebagai militan, langgar prinsip IHL soal distinction dan proporsionalitas. Collateral diizinkan 15-20 sipil/target junior, naik ke 100 untuk senior.
 
