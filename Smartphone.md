@@ -2,19 +2,19 @@
 
 ### 📂 Dokumentasi Investigatif: Arsitektur Pengawasan Digital Massal
 ---
-📑 Bagian 1: Infrastruktur Global & Aliansi Big Tech
+📑 Bagian 1: Infrastruktur Global & Aliansi [[BigTech]]
 Di balik setiap serangan presisi, terdapat infrastruktur awan (Cloud) yang masif. Perusahaan teknologi besar bukan sekadar penyedia layanan, melainkan penyedia "medan perang digital".
 
-Penyedia Backbone: Peran Project Nimbus (Google & Amazon) serta keterlibatan infrastruktur Microsoft Azure dalam menyediakan daya komputasi bagi AI militer.
+Penyedia Backbone: Peran [[Project Nimbus]] (Google & Amazon) serta keterlibatan infrastruktur Microsoft Azure dalam menyediakan daya komputasi bagi AI militer.
 
 Logika Kontrak: Mengapa kontrak penyimpanan data warga sipil seringkali memiliki "celah" yang memungkinkan akses intelijen melalui protokol keamanan nasional.
 
 #### Akses Data Massal: Bagaimana data mentah di seluruh wilayah konflik dialirkan ke server pusat melalui kabel bawah laut dan data center regional.
 ---
-AI pengintai seperti Stellar sangat bergantung pada ketergantungan manusia terhadap gadget
+AI pengintai seperti [[Project Stellar]] sangat bergantung pada ketergantungan manusia terhadap gadget
 ---
 
-# 📊 Tabel Fitur / API: Fungsi User vs Fungsi Intelijen
+# 📊 Tabel Fitur / [API](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Application-Programming-Interface-(API)): Fungsi User vs Fungsi Intelijen
 
 | Fitur / API       | Fungsi Bagi Pengguna (User)                  | Fungsi Bagi Pengintaian [[Surveillance AI]] (Intelijen)                                |
 |-------------------|-----------------------------------------------|--------------------------------------------------------------------|
