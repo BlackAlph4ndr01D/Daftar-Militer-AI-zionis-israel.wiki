@@ -1,3 +1,5 @@
+#### Di Palestina: Penggunaan Play Integrity memastikan bahwa setiap warga yang masuk ke zona pengawasan tidak bisa menggunakan ponsel "bodong" atau OS modifikasi untuk menyembunyikan identitas mereka. Sistem memastikan bahwa "mata-mata" di saku mereka bekerja 100% tanpa gangguan.
+
 1. Mematikan "Perlawanan" Digital (Anti-Root/Anti-Spoofing)
 Bagi warga techy cara untuk menghindar adalah dengan Rooting ponsel, mengganti OS, atau menggunakan aplikasi Mock Location (GPS palsu).
 
@@ -17,11 +19,9 @@ Setiap kali ponsel terhubung ke internet, Play Integrity mengeluarkan Verdict To
 
 Vonis ini dikirim ke server aplikasi. Dalam skenario pengawasan, server ini terhubung ke [[Project Nimbus]] (Cloud).
 
-Jika vonis menyatakan perangkat "aman" (asli), maka aliran data lokasi dari API lain dianggap Valid. Ini adalah filter untuk memastikan data yang masuk ke AI Lavender bukan data sampah atau data palsu.
+Jika vonis menyatakan perangkat "aman" (asli), maka aliran data lokasi dari API lain dianggap Valid. Ini adalah filter untuk memastikan data yang masuk ke AI [[Lavender]] bukan data sampah atau data palsu.
 
-Hubungan Play Integrity dengan Rakyat Palestina vs Indonesia:
-Di Palestina: Penggunaan Play Integrity memastikan bahwa setiap warga yang masuk ke zona pengawasan tidak bisa menggunakan ponsel "bodong" atau OS modifikasi untuk menyembunyikan identitas mereka. Sistem memastikan bahwa "mata-mata" di saku mereka bekerja 100% tanpa gangguan.
-
-Di Indonesia: Kita justru bangga dengan "keamanan" yang diberikan Play Integrity (biar bisa pakai m-Banking, dsb), tanpa sadar bahwa kita sedang menyerahkan kunci rumah kita kepada penyedia OS yang secara kontrak terikat dengan infrastruktur Cloud militer (Nimbus).
+Hubungan Play Integrity dengan   Indonesia:
+ Di Indonesia: Kita justru bangga dengan "keamanan" yang diberikan Play Integrity (biar bisa pakai m-Banking, dsb), tanpa sadar bahwa kita sedang menyerahkan kunci rumah kita kepada penyedia OS yang secara kontrak terikat dengan infrastruktur Cloud militer (Nimbus).
 
  [[Home]] >> [[Smartphone]] >>  [Android & iOS](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Android-&-iOS-sebagai-Pengawasan-Militer)
