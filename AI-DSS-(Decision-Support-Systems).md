@@ -35,3 +35,4 @@ The Loophole: zionist israel bisa berkata, ***"Bukan saya yang memilih target, A
 ---
 ### 🔍 KESIMPULAN  :
 "AI-DSS di Gaza adalah perwujudan dari 'Banality of Evil' dalam bentuk kode. Google tidak hanya menjual server; mereka menjual kecepatan, skala, dan alibi moral. Melalui AI-DSS, setiap klik warga Palestina di [[smartphone]] mereka menjadi voting untuk kematian mereka sendiri. Ini bukan lagi sistem pendukung keputusan; ini adalah sistem otomatisasi genosida yang menjadikan [[Silicon Valley]] sebagai ruang komando bayangan."
+---
