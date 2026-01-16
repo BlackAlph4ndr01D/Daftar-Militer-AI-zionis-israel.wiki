@@ -31,7 +31,7 @@ AI-DSS menciptakan "Jarak Moral".
 
 The Loophole: zionist israel bisa berkata, ***"Bukan saya yang memilih target, AI yang memberikan rekomendasi."***
 
-Kaitan  [[Google]] menyediakan platform [[AI Vertex ]] sebagai "Kotak Hitam" tersebut. Mereka membangun sistem yang saking kompleksnya, sehingga tidak ada satu pun manusia yang merasa memikul tanggung jawab penuh atas kematian ribuan orang. Inilah esensi dari Joint Criminal Enterprise: Pembagian tugas sehingga semua orang merasa "hanya menjalankan fungsi teknis".
-
+#### Kaitan  [[Google]] menyediakan platform [[AI Vertex ]] sebagai "Kotak Hitam" tersebut. Mereka membangun sistem yang saking kompleksnya, sehingga tidak ada satu pun manusia yang merasa memikul tanggung jawab penuh atas kematian ribuan orang. Inilah esensi dari Joint Criminal Enterprise: Pembagian tugas sehingga semua orang merasa "hanya menjalankan fungsi teknis".
+---
 ### 🔍 KESIMPULAN  :
 "AI-DSS di Gaza adalah perwujudan dari 'Banality of Evil' dalam bentuk kode. Google tidak hanya menjual server; mereka menjual kecepatan, skala, dan alibi moral. Melalui AI-DSS, setiap klik warga Palestina di [[smartphone]] mereka menjadi voting untuk kematian mereka sendiri. Ini bukan lagi sistem pendukung keputusan; ini adalah sistem otomatisasi genosida yang menjadikan [[Silicon Valley]] sebagai ruang komando bayangan."
