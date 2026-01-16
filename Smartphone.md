@@ -1,5 +1,5 @@
  #  📱  Smartphone — Suar Penanda di Saku Target
-### 📂 Dokumentasi Investigatif: Arsitektur Pengawasan Digital Massal Bagaimana perangkat sehari-hari diubah menjadi alat pelacak tanpa henti melalui manipulasi Sistem Operasi ([Android & iOS](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Android-&-iOS-sebagai-Pengawasan-Militer)). 
+### 📂 Docs Investigatif: Arsitektur Pengawasan Digital Massal Bagaimana perangkat sehari-hari diubah menjadi alat pelacak tanpa henti melalui manipulasi Sistem Operasi ([Android & iOS](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Android-&-iOS-sebagai-Pengawasan-Militer)). 
 
 ---
  
@@ -20,10 +20,7 @@ Di balik setiap serangan presisi, terdapat infrastruktur awan (Cloud) yang masif
 >> Sensor Barometer: Menentukan ketinggian (lantai gedung) tempat target berada.
 
 >> Silent Extraction: OS melakukan pengambilan data lokasi secara pasif meski GPS dimatikan, menggunakan pemetaan sinyal Wi-Fi dan Bluetooth di sekitar.
-
-
-
----
+ ---
 AI pengintai seperti [[Project Stellar]] sangat bergantung pada ketergantungan manusia terhadap gadget
 ---
 
@@ -37,17 +34,14 @@ AI pengintai seperti [[Project Stellar]] sangat bergantung pada ketergantungan m
 | Push Notification | Menerima pesan/berita terbaru.                | "Ping" paksa untuk tahu ponsel target sedang aktif/tidak.          |
 | Layanan Darurat   | Memanggil bantuan saat kecelakaan.            | Jalur bypass untuk menarik data tanpa izin privasi user.           |
 | Barometer         | Mengukur ketinggian/tekanan udara.            | Mengetahui target ada di lantai berapa dalam gedung.               |
-
-
+ 
 
 🌉   [API](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Application-Programming-Interface-(API)) & [[Project Stellar]] — Jembatan Eksekusi
 Bagaimana data mentah dari smartphone dikonversi menjadi koordinat serangan melalui Application Programming Interface (API).
 
 Mekanisme API (Antarmuka Pemrograman Aplikasi)
 Privileged APIs: Jalur khusus "Emergency Services" yang melewati izin privasi pengguna untuk menarik lokasi real-time.
-
-
-
+ 
 >> Silent Wake-up: Menggunakan API notifikasi (FCM/APNs) untuk "membangunkan" ponsel target sesaat sebelum serangan guna memastikan koordinat terakhir.
 
 >> The Core: Proyek Stellar
