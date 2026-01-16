@@ -1,4 +1,5 @@
-📂 Dokumentasi Investigatif: Arsitektur Pengawasan Digital Massal
+# 📂 Dokumentasi Investigatif: Arsitektur Pengawasan Digital Massal
+
 📑 Bagian 1: Infrastruktur Global & Aliansi Big Tech
 Di balik setiap serangan presisi, terdapat infrastruktur awan (Cloud) yang masif. Perusahaan teknologi besar bukan sekadar penyedia layanan, melainkan penyedia "medan perang digital".
 
