@@ -60,7 +60,7 @@ Teknologi AI Google (Gemini & Vertex AI) dilaporkan terintegrasi ke dalam sistem
 ## 🧱  Tepi Barat: Automated Apartheid & Pencaplokan
 Google memfasilitasi "Digital Occupation" (Pendudukan Digital) yang memperpermanenkan kontrol terhadap warga sipil di wilayah yang diduduki.
 
-* **Google Photos & Face Recognition:** Penggunaan terselubung teknologi pengenalan wajah untuk melatih sistem surveilans di checkpoint (Red Wolf & Wolf Pack).
+* **[Google Photos](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Google-Photos-API) & [Face Recognition](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/FRT):** Penggunaan terselubung teknologi pengenalan wajah untuk melatih sistem surveilans di checkpoint (Red Wolf & Wolf Pack).
 * **Pemetaan Bias:** Penggunaan Google Maps yang secara sistematis mengecilkan/menghilangkan nama desa Palestina sementara menonjolkan pemukiman ilegal zionis (Eksklusi Geospasial).
 * **Sumber Kredibel:**
     * [Amnesty International: Automated Apartheid Report](https://www.amnesty.org/en/latest/news/2023/05/israels-automated-apartheid-facial-recognition-fragments-segregates-and-controls-palestinians-in-the-opt/)
