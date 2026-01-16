@@ -1,4 +1,4 @@
- ### Smartphone telah bertransformasi dari alat komunikasi menjadi alat pelacak militer yang tak terhindarkan.
+ ### [[Smartphone]] telah bertransformasi dari alat komunikasi menjadi alat pelacak militer yang tak terhindarkan.
 
 🛡️ 1. The Entry Point: Kerentanan Level OS
 OS smartphone (Android & iOS) bukan sekadar antarmuka pengguna, melainkan sensor raksasa yang bekerja 24/7.
