@@ -1,12 +1,14 @@
-## 🌐 LAPORAN INVESTIGASI: GOOGLE  DALAM INFRASTRUKTUR GENOSIDA DIGITAL.
+## 🌐    GOOGLE  DALAM INFRASTRUKTUR GENOSIDA DIGITAL.
 
 Kategori: Cloud Computing, [[AI-DSS (Decision Support Systems)]], & Surveilans Massal Entitas Kunci: [[Project Nimbus]], Google [[Cloud]] Platform (GCP),  [[AI Vertex]]
 
  
 **Status:** Vendor Utama Infrastruktur Cloud & AI Militer
-**Proyek Utama:** Project Nimbus (Kontrak senilai $1,2 Miliar)
-**Dampak:** Otomatisasi Penargetan (Gaza) & Apartheid Digital (Tepi Barat)
 
+**Proyek Utama:** Project Nimbus (Kontrak senilai $1,2 Miliar)
+
+**Dampak:** Otomatisasi Penargetan (Gaza) & Apartheid Digital (Tepi Barat)
+---
 
 🔍 Hubungan Operasional dengan Genosida Gaza
 Berdasarkan laporan PBB (Francesca Albanese, 2024/2025) dan investigasi +972 Magazine, Google bukan sekadar vendor sipil, melainkan bagian dari "[[Joint Criminal Enterprise]]".
@@ -24,7 +26,7 @@ Penyimpanan Data Massal: Google [[Cloud]] menyediakan kapasitas penyimpanan raks
     * [The Guardian: Google and Amazon workers protest $1.2bn Israel contract](https://www.theguardian.com/business/2021/oct/12/google-amazon-workers-protest-israel-contract)
 
 Sumber: [+972 Magazine - Inside Israel's deal with Google and Amazon](https://www.972mag.com/project-nimbus-contract-google-amazon-israel/)
-
+---
 2. Integrasi AI (Vertex AI & [[Gemini]]) dalam Penargetan
 Investigasi The Washington Post (Januari 2025) mengungkapkan bahwa militer Israel (IDF) menggunakan platform Vertex AI milik Google untuk mempercepat pemilihan target serangan.
 
@@ -36,16 +38,16 @@ Sumber: [The Washington Post / Ahlulbait Indonesia - Google Fasilitasi Israel AI
 
 🏗️ Peran dalam Pencaplokan & Apartheid di Tepi Barat
 Google menyediakan alat untuk mempermanenkan pendudukan melalui "[[Automated Apartheid]]".
-
+---
 3. Surveilans Biometrik & Pengenalan Wajah
 [[Google Photos API]]: Digunakan secara terselubung untuk melatih algoritma pengenalan wajah militer. Militer Israel memaksa warga Palestina melewati checkpoint yang dilengkapi kamera canggih untuk memetakan identitas mereka ke dalam database digital.
 
 Amnesty International: Melaporkan sistem [[Red Wolf]] yang mengandalkan infrastruktur teknologi besar untuk membatasi ruang gerak warga Palestina di Hebron dan Yerusalem Timur.
 
 Sumber: [Amnesty International - Automated Apartheid](https://www.google.com/search?q=https://www.amnesty.org/en/latest/news/2023/05/israels-automated-apartheid-facial-recognition-fragments-segregates-and-controls-palestinians-in-the-opt/)
-
+---
 4. Penghapusan Narasi & Pemetaan Pemukiman Ilegal
-[[Google Maps]] : Sering dikritik karena tidak menampilkan desa-desa Palestina di Tepi Barat dengan detail yang sama seperti pemukiman ilegal zionis, secara digital "menghapus" keberadaan Palestina dari peta dunia.
+[[Google Maps]] : Sering dikritik karena tidak menampilkan desa-desa Palestina di Tepi Barat dengan detail yang sama seperti pemukiman ilegal zionis, ***secara digital "menghapus" keberadaan Palestina dari peta dunia.***
 
 ## 🎯  Gaza: Algorithmic Warfare & Penargetan Massal
 Teknologi AI Google (Gemini & Vertex AI) dilaporkan terintegrasi ke dalam sistem penargetan IDF untuk mempercepat efisiensi serangan kinetik.
@@ -85,7 +87,7 @@ Link: [UN Report - From Economy of Occupation to Economy of Genocide](https://ww
 * **Sumber Kredibel:**
     * [UN News: UN experts warn on weapons and tech transfers to Israel](https://www.ohchr.org/en/press-releases/2024/06/united-nations-experts-warn-weapons-and-tech-transfers-israel)
  
-Ketika Google "netral", lihat dan cermati kembali   laporan PBB (Francesca Albanese) di atas. Itu adalah "senjata" riset  
+Ketika Google "netral", lihat dan cermati kembali   laporan PBB (Francesca Albanese) di atas.  
 
 ---
 
@@ -97,7 +99,6 @@ Gerakan karyawan Google yang membongkar keterlibatan perusahaan ini dari dalam, 
 Google lebih memilih memecat teknisi terbaiknya daripada kehilangan kontrak militer dengan Israel.
  
  * **Situs Kampanye:** [No Tech For Apartheid](https://www.notechforapartheid.com/)
-
----
+ 
 
 [[Home]]
