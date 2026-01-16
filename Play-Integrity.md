@@ -1,4 +1,4 @@
-#### Di Palestina: Penggunaan Play Integrity memastikan bahwa setiap warga yang masuk ke zona pengawasan tidak bisa menggunakan ponsel "bodong" atau OS modifikasi untuk menyembunyikan identitas mereka. Sistem memastikan bahwa "mata-mata" di saku mereka bekerja 100% tanpa gangguan.
+##   Di Palestina: Penggunaan Play Integrity memastikan bahwa setiap warga yang masuk ke zona pengawasan tidak bisa menggunakan ponsel "bodong" atau OS modifikasi untuk menyembunyikan identitas mereka. Sistem memastikan bahwa "mata-mata" di saku mereka bekerja 100% tanpa gangguan.
 
 1. Mematikan "Perlawanan" Digital (Anti-Root/Anti-Spoofing)
 Bagi warga techy cara untuk menghindar adalah dengan Rooting ponsel, mengganti OS, atau menggunakan aplikasi Mock Location (GPS palsu).
