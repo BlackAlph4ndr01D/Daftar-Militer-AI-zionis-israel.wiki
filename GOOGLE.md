@@ -1,6 +1,6 @@
 ## 🌐 LAPORAN INVESTIGASI: GOOGLE  DALAM INFRASTRUKTUR GENOSIDA DIGITAL.
 
-Kategori: Cloud Computing, AI-DSS (Decision Support Systems), & Surveilans Massal Entitas Kunci: [[Project Nimbus]], Google [[Cloud]] Platform (GCP),  [[AI Vertex]]
+Kategori: Cloud Computing, [[AI-DSS (Decision Support Systems)]], & Surveilans Massal Entitas Kunci: [[Project Nimbus]], Google [[Cloud]] Platform (GCP),  [[AI Vertex]]
 
  
 **Status:** Vendor Utama Infrastruktur Cloud & AI Militer
