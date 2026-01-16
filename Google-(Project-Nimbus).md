@@ -1,20 +1,20 @@
-Google adalah pemain kunci melalui kontrak Project Nimbus senilai $1,2 miliar (bersama Amazon).
+###   Keterlibatan Google dalam Project Nimbus dengan AI Militer Israel
 
-Peran: Menyediakan platform cloud yang memungkinkan militer Israel menyimpan data massal warga Palestina.
+Project Nimbus adalah kontrak cloud computing senilai $1,2 miliar antara Google, Amazon, dan pemerintah/militer Israel. 
 
+Kontrak ini  diumumkan pada 2021 dan mulai beroperasi penuh pada 2023 dengan Menyediakan platform cloud (menyimpan data massal warga Palestina) dan AI untuk berbagai keperluan pemerintahan, termasuk militer, yang menjadi sorotan karena keterlibatannya dalam genosida di  Gaza 2023-2025. Analisis ini   berdasarkan fakta dari laporan investigasi seperti The Guardian, New York Times, dan Al Jazeera, serta kritik dari organisasi hak asasi manusia (HAM) seperti Amnesty International dan HRW. 
+ 
+
+ Keuntungan teknologi nyata, tapi risiko etis dan hukum mendominasi, dengan bukti kuat bahwa Project Nimbus memfasilitasi pelanggaran HAM. 
+  Ini bukan kolaborasi netral, melainkan complicity big tech dalam  genosida    dengan Google sadar risiko (dokumen internal tunjukkan kekhawatiran HAM), tapi tetap lanjutkan  karena kontrak  
+ 
+  
 Teknologi: Memberikan akses ke alat Machine Learning (ML) dan AI (seperti Vertex AI) yang mampu melakukan deteksi objek, ekstraksi teks dari gambar, dan pengenalan wajah.
 
 Kontroversi: Di 2025, kontrak ini tetap aktif meski protes internal (1.000+ karyawan Google mundur) dan eksternal, nenuntut Google "No Tech for Apartheid/No Azure for Apartheid" untuk batalkan kontrak.   karena teknologi ini digunakan untuk memantau warga di Gaza dan Tepi Barat secara otomatis.
 
-###   Keterlibatan Google dalam Project Nimbus dengan AI Militer Israel
 
-Project Nimbus adalah kontrak cloud computing senilai $1,2 miliar antara Google, Amazon, dan pemerintah/militer Israel, diumumkan pada 2021 dan mulai beroperasi penuh pada 2023. 
 
-Kontrak ini menyediakan layanan cloud dan AI untuk berbagai keperluan pemerintahan, termasuk militer, yang menjadi sorotan karena keterlibatannya dalam operasi Gaza 2023-2025. Analisis ini objektif berdasarkan fakta dari laporan investigasi seperti The Guardian, New York Times, dan Al Jazeera, serta kritik dari organisasi hak asasi manusia (HAM) seperti Amnesty International dan HRW.
-
- Keuntungan teknologi nyata, tapi risiko etis dan hukum mendominasi, dengan bukti kuat bahwa Project Nimbus memfasilitasi pelanggaran HAM. 
-  Ini bukan kolaborasi netral, melainkan complicity big tech dalam konflik yang disebut genosida oleh UN, dengan Google sadar risiko tapi tetap lanjutkan. 
-Pembahasan mekanisme teknis, penggunaan, risiko, kritik, dan implikasi jangka panjang:
 
 #### 1. Konteks dan Sejarah Keterlibatan Google
 Project Nimbus dimenangkan Google dan Amazon pada 2021 untuk sediakan infrastruktur cloud ke pemerintah Israel, termasuk MOD (Kementerian Pertahanan). 
@@ -38,7 +38,7 @@ Ini automate "mass assassination factory", naikkan serangan dari 50/tahun ke 100
  Google klaim "tidak untuk militer sensitif", tapi laporan The Guardian 2025 ungkap  [wink rahasia](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/The-Wink-Protocol) untuk bypass, izinkan IDF pakai untuk melakukan pembunuhan massal terhadap rakyat Palestina baik di Gaza maupun di Tepi Barat .
 
 #### 3. Keterlibatan dalam Agresi Militer Gaza dan Tepi Barat
-Di Gaza, Project Nimbus dukung genosida (disebut  oleh UN karena hancurin sistematis populasi), dengan AI Google bantu bombing otomatis.  Google sadar—dokumen internal tunjukkan kekhawatiran HAM, tapi lanjutkan karena kontrak   
+Di Gaza, Project Nimbus dukung genosida (disebut  oleh UN karena hancurin sistematis populasi), dengan AI Google bantu bombing otomatis.  
  
 Di Tepi Barat, AI dukung pencaplokan (aneksasi) dengan surveillance massal, seperti [[Wolf Pack]] yang scan wajah untuk restriksi gerak.  Ini " [digital apartheid](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Apartheid-Digital)", di mana AI Google bantu kontrol populasi Palestina, tingkatkan kekerasan pemukim ilegal zionist israel (1.000+ insiden 2025).   [[Cloud]] Google simpan data biometrik dari checkpoint, prediksi arrest, dan dukung pemukiman ilegal, langgar hukum hak asasi manusia.
 
