@@ -25,7 +25,7 @@ Penyimpanan Data Massal: Google [[Cloud]] menyediakan kapasitas penyimpanan raks
 
 Sumber: [+972 Magazine - Inside Israel's deal with Google and Amazon](https://www.972mag.com/project-nimbus-contract-google-amazon-israel/)
 
-2. Integrasi AI (Vertex AI & Gemini) dalam Penargetan
+2. Integrasi AI (Vertex AI & [[Gemini]]) dalam Penargetan
 Investigasi The Washington Post (Januari 2025) mengungkapkan bahwa militer Israel (IDF) menggunakan platform Vertex AI milik Google untuk mempercepat pemilihan target serangan.
 
 Fungsi: Menganalisis dokumen, rekaman audio, dan data intelijen secara otomatis untuk membantu asisten virtual militer.
