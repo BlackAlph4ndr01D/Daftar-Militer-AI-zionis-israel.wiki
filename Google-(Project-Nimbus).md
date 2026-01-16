@@ -4,7 +4,7 @@ Peran: Menyediakan platform cloud yang memungkinkan militer Israel menyimpan dat
 
 Teknologi: Memberikan akses ke alat Machine Learning (ML) dan AI (seperti Vertex AI) yang mampu melakukan deteksi objek, ekstraksi teks dari gambar, dan pengenalan wajah.
 
-Kontroversi: Karyawan Google melakukan protes besar-besaran (gerakan No Azure for Apartheid) karena teknologi ini digunakan untuk memantau warga di Gaza dan Tepi Barat secara otomatis.
+Kontroversi: Di 2025, kontrak ini tetap aktif meski protes internal (1.000+ karyawan Google mundur) dan eksternal, nenuntut Google "No Tech for Apartheid/No Azure for Apartheid" untuk batalkan kontrak.   karena teknologi ini digunakan untuk memantau warga di Gaza dan Tepi Barat secara otomatis.
 
 ###   Keterlibatan Google dalam Project Nimbus dengan AI Militer Israel
 
@@ -21,7 +21,7 @@ Project Nimbus dimenangkan Google dan Amazon pada 2021 untuk sediakan infrastruk
 
 Google sediakan AI Vertex (model bahasa mirip Gemini) dan cloud storage, sementara Amazon AWS dukung pemrosesan data massal. Pasca-serangan 7 Oktober 2023, Google percepat akses AI terbaru ke IDF, meski publik bilang "tidak untuk kerja sensitif atau militer". 
 
-Di 2025, kontrak ini tetap aktif meski protes internal (1.000+ karyawan Google mundur) dan eksternal, dengan Google tolak tuntutan No Tech for Apartheid untuk batalkan.  
+ 
  Dokumen internal Google tunjukkan kekhawatiran bahwa AI bisa dipake untuk "[[pelanggaran HAM]]" di Palestina, tapi kontrak punya klausul "wink" rahasia untuk izinkan penggunaan militer tanpa pengawasan ketat.
 
    Kontrak ini bagian dari tren "tech-washing" di mana big tech seperti Google klaim "etis" (misalnya, tolak Project Maven AS 2018 karena risiko HAM), tapi lanjut Nimbus karena tekanan politik AS-Israel. Nilai: $1,2 miliar untuk 7 tahun, dengan Google dapat $600 juta, tapi risiko reputasi tinggi karena boikot global.
@@ -38,17 +38,16 @@ Ini automate "mass assassination factory", naikkan serangan dari 50/tahun ke 100
  Google klaim "tidak untuk militer sensitif", tapi laporan The Guardian 2025 ungkap  [wink rahasia](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/The-Wink-Protocol) untuk bypass, izinkan IDF pakai untuk melakukan pembunuhan massal terhadap rakyat Palestina baik di Gaza maupun di Tepi Barat .
 
 #### 3. Keterlibatan dalam Agresi Militer Gaza dan Tepi Barat
-Di Gaza, Project Nimbus dukung genosida (disebut  oleh UN karena hancurin sistematis populasi), dengan AI Google bantu bombing otomatis.   
+Di Gaza, Project Nimbus dukung genosida (disebut  oleh UN karena hancurin sistematis populasi), dengan AI Google bantu bombing otomatis.  Google sadar—dokumen internal tunjukkan kekhawatiran HAM, tapi lanjutkan karena kontrak   
  
 Di Tepi Barat, AI dukung pencaplokan (aneksasi) dengan surveillance massal, seperti [[Wolf Pack]] yang scan wajah untuk restriksi gerak.  Ini " [digital apartheid](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Apartheid-Digital)", di mana AI Google bantu kontrol populasi Palestina, tingkatkan kekerasan pemukim ilegal zionist israel (1.000+ insiden 2025).   [[Cloud]] Google simpan data biometrik dari checkpoint, prediksi arrest, dan dukung pemukiman ilegal, langgar hukum hak asasi manusia.
 
-  Google sadar—dokumen internal tunjukkan kekhawatiran HAM, tapi lanjutkan karena kontrak, meski karyawan protes "No Tech for Genocide".
 
 #### 4. Risiko dan Kritik
 - **Risiko**: Overreliance AI sebabkan error fatal (false positive tingkatkan korban sipil), kerawanan cyber (Iran hack Nimbus 2024), dan bias data (AI latih data pro-Israel, abaikan konteks sipil).  
 Ini risiko eksistensial—AI automate genosida tanpa empati manusia, seperti di Gaza di mana collateral diizinkan tinggi.   
 Risiko global: Google fasilitasi "[[battle-tested AI]]" untuk ekspor, tapi bisa picu [[perang AI]] dengan bias rasial.
-- **Kritik**: HRW dan Amnesty sebut Google "abetting genosida" melalui Nimbus, langgar IHL soal distinction sipil-militan.  Karyawan Google (1.000+ mundur) protes complicity, dan UN panggil Google untuk transparansi.  Kritik hukum: Langgar prinsip proporsionalitas, dengan AI tingkatkan korban sipil 70.000+ di Gaza.  Kritik etis: Google klaim etis (tolak Maven 2018), tapi Nimbus buat " [digital apartheid](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Apartheid-Digital)" di Tepi Barat, dukung pencaplokan wilayah.
- n
+- **Kritik**: HRW dan Amnesty sebut Google "abetting genosida" melalui Nimbus, langgar IHL soal distinction sipil-militan.  Karyawan Google   protes complicity, dan UN panggil Google untuk transparansi.  Kritik hukum: Langgar prinsip proporsionalitas, dengan AI tingkatkan korban sipil 70.000+ di Gaza.  Kritik etis: Google klaim etis (tolak Maven 2018), tapi Nimbus buat " [digital apartheid](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Apartheid-Digital)" di Tepi Barat, dukung pencaplokan wilayah.
+  
 
 [[BigTech]] [[Home]]
