@@ -1,4 +1,4 @@
-# 🔴   AI-DSS SEBAGAI "MESIN VONIS MATI"
+# 🔴   AI-DSS >> "MESIN VONIS MATI"
 > 1. Komodifikasi Nyawa: Sistem Skoring "Hens" (The Binary Execution)
 Di dalam server Google Cloud melalui platform Vertex AI, rakyat Palestina tidak lagi dianggap manusia, melainkan "Data Point" dengan skor numerik.
 
