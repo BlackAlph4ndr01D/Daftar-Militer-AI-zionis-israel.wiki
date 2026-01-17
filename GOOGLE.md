@@ -4,10 +4,8 @@ Kategori: Cloud Computing, [[AI-DSS (Decision Support Systems)]], & Surveilans M
 
  
 **Status:** Vendor Utama Infrastruktur Cloud & AI Militer
-
-**Proyek Utama:** Project Nimbus (Kontrak senilai $1,2 Miliar)
-
-**Dampak:** Otomatisasi Penargetan (Gaza) & Apartheid Digital (Tepi Barat)
+ **Proyek Utama:** Project Nimbus (Kontrak senilai $1,2 Miliar)
+ **Dampak:** Otomatisasi Penargetan (Gaza) & Apartheid Digital (Tepi Barat)
 ---
 
 🔍 Hubungan Operasional dengan Genosida Gaza
@@ -75,7 +73,7 @@ Google bukan hanya mesin pencari; dalam konteks ini, Google adalah Gudang Senjat
 
  ---
 
-5 ⚖️   Status Hukum Internasional (Update 2025/2026)
+## 5 ⚖️   Status Hukum Internasional (Update 2025/2026)
 Laporan Pelapor Khusus PBB (Francesca Albanese) menyebut Google secara langsung memfasilitasi kejahatan terhadap kemanusiaan.
 
 📚 Dokumen & Laporan PBB Terbaru (2025)
