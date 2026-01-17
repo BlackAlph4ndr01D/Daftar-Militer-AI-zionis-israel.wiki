@@ -1,15 +1,12 @@
 ##  Lavender 2.0: The Autonomous Death List
   Jika Lavender versi awal adalah sistem yang bertugas menyusun "daftar target" individu, maka Lavender 2.0 adalah sistem yang telah berevolusi menjadi jauh lebih otonom dan mematikan.
-
  
-
-
-Lavender 2.0 adalah pemutakhiran algoritma yang menggunakan Machine Learning tingkat tinggi dengan Menggunakan infrastruktur Cloud ( Project Nimbus) untuk melakukan [Visual Grounding](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/VGI-(Visual-Grounding-Intelligence)). AI tidak lagi cuma percaya pada sinyal HP, tapi dia "melihat" lewat drone atau satelit untuk memastikan secara visual: "Apakah pria yang memegang HP ini adalah pria yang wajah/posturnya sesuai dengan profil target?"
+Lavender 2.0 adalah pemutakhiran algoritma yang menggunakan Machine Learning tingkat tinggi dengan Menggunakan infrastruktur Cloud ( Project Nimbus) untuk melakukan [Visual Grounding](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/VGI-(Visual-Grounding-Intelligence)). AI tidak lagi cuma percaya pada sinyal HP, tapi   "melihat" lewat drone atau satelit untuk memastikan secara visual: "Apakah pria yang memegang HP ini adalah pria yang wajah/posturnya sesuai dengan profil target?"
   
 
 1. Perubahan Drastis dari Versi 1.0
 
-The "Rubber Stamping" (Persetujuan Otomatis): Jika pada versi awal tentara masih menghabiskan beberapa menit untuk mengecek target, di versi 2.0, personel militer dilaporkan hanya membutuhkan waktu 20 detik untuk menyetujui target AI. Mereka hanya memastikan target tersebut pria (bukan wanita atau anak-anak).
+The "Rubber Stamping" (Persetujuan Otomatis): Pada versi 1.0, tentara zionist israel   menghabiskan beberapa menit untuk mengecek target, di versi 2.0,   hanya  butuh  waktu 20 detik untuk   target AI. Mereka hanya memastikan target tersebut pria (bukan wanita atau anak-anak).
 
 Margin Kesalahan yang Disengaja: Lavender 2.0 memiliki tingkat akurasi sekitar 90%. Militer secara sadar menerima 10% kesalahan (warga sipil yang salah target) demi kecepatan produksi daftar yang mencapai ribuan orang.
 
