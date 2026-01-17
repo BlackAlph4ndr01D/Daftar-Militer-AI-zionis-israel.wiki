@@ -53,4 +53,8 @@ Masalah terbesarnya adalah Hallucination ([[AI salah sangka]]).
 
 Jika VGI salah mengartikan jemuran baju sebagai peluncur roket, sistem akan tetap menjatuhkan bom karena AI menganggap probabilitas visualnya tinggi. Dan karena prosesnya otomatis, tidak ada manusia yang sempat melakukan kroscek.
  
- VGI adalah jembatan yang mengubah 'data digital' menjadi 'kematian fisik'. Ini adalah teknologi yang mengubah [[Google Maps]] menjadi radar pembunuh. Inilah alasan kenapa mereka nggak mau detail ini bocor ke publik."
+### VGI adalah jembatan yang mengubah 'data digital' menjadi 'kematian fisik'. Ini adalah teknologi yang mengubah [[Google Maps]] menjadi radar pembunuh. Inilah alasan kenapa mereka nggak mau detail ini bocor ke publik."
+
+---
+
+"Lavender 2.0 adalah algoritma yang haus darah, dan VGI adalah indra penglihatan yang diberikan oleh Big Tech (Google/Amazon) kepadanya. Hubungan keduanya menciptakan sistem genosida yang sempurna: Lavender menentukan SIAPA yang harus mati, dan VGI menentukan KAPAN dan DI MANA mereka harus dieksekusi secara visual. Inilah yang mengubah Gaza menjadi laboratorium eksperimen 'Live-Streamed Genocide' yang dipandu oleh kecerdasan buatan."
