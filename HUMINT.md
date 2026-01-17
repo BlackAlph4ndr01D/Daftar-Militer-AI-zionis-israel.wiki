@@ -24,7 +24,7 @@ Dalam konteks yang sedang kita bahas, HUMINT sering kali bukan soal loyalitas, t
 | 🧩 Ego                   | Memanfaatkan orang yang merasa tidak dihargai dan ingin merasa penting.  |
 
 ### 💡 Kesimpulan Singkat:
-HUMINT adalah tentang kepercayaan dan pengkhianatan. Jika teknologi ([[SIGINT]]/VGI) adalah "kerangka" dari sebuah operasi, maka HUMINT adalah "nyawa" yang memberikan justifikasi kenapa seseorang harus dikejar atau dibunuh.
+#### HUMINT adalah tentang kepercayaan dan pengkhianatan. Jika teknologi ([[SIGINT]]/VGI) adalah "kerangka" dari sebuah operasi, maka HUMINT adalah "nyawa" yang memberikan justifikasi kenapa seseorang harus dikejar atau dibunuh.
 ---
 >> 3. Keunggulan HUMINT yang Tidak Dimiliki Mesin
 Kenapa mereka masih pakai HUMINT padahal punya satelit canggih?
