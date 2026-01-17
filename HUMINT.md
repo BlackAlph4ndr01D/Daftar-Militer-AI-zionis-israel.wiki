@@ -14,7 +14,7 @@
 >> 2. Mekanisme "Recruitment" (Cara Mencari Informan)
 Dalam konteks yang sedang kita bahas, HUMINT sering kali bukan soal loyalitas, tapi soal eksploitasi kelemahan. Intelijen (seperti Shin Bet atau Unit 504) menggunakan rumus klasik ***M.I.C.E***:
 
-#### 📊 Tabel Komparatif: Metode Rekrutmen Intelijen
+####   Metode Rekrutmen Intelijen
 
 | Metode                  | Deskripsi                                                                 |
 |--------------------------|---------------------------------------------------------------------------|
