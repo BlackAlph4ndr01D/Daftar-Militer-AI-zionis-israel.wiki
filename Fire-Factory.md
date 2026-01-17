@@ -1,4 +1,4 @@
- Fire Factory adalah komponen krusial dari doktrin militer berbasis AI zionist Israel yang digunakan secara intensif dalam agresi militer di Jalur Gaza. 
+### Fire Factory adalah komponen krusial dari doktrin militer berbasis AI zionist Israel yang digunakan secara intensif dalam agresi militer di Jalur Gaza. 
 
 Jika sistem seperti The [[Gospel]] (Habsora) atau [[Lavender]] berfungsi sebagai "mata" (menemukan target), maka Fire Factory adalah "otak logistik" yang merencanakan eksekusi serangan tersebut.
 
@@ -11,7 +11,7 @@ Berikut adalah detail mendalam mengenai cara kerja dan peran Fire Factory:
 
 * Senjata apa yang paling efisien digunakan (misalnya [[rudal SPIKE]], bom GBU, atau artileri).
 
-Platform mana yang akan meluncurkannya (jet tempur F-16, drone, helikopter, atau kapal perang).
+* Platform mana yang akan meluncurkannya (jet tempur F-16, drone, helikopter, atau kapal perang).
  Waktu yang tepat untuk menyerang berdasarkan rute penerbangan dan ketersediaan amunisi.
  Sudut serang dengan klaim meminimalkan risiko terhadap warga sipil .
 
