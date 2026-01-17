@@ -1,4 +1,4 @@
-#### Lavender 2.0: The Autonomous Death List
+##  Lavender 2.0: The Autonomous Death List
   Jika Lavender versi awal adalah sistem yang bertugas menyusun "daftar target" individu, maka Lavender 2.0 adalah sistem yang telah berevolusi menjadi jauh lebih otonom dan mematikan.
 
  
@@ -34,7 +34,7 @@ Spesifikasi Teknis (The Profiling Engine)
 
 | Fitur            | Deskripsi                                                                 |
 |------------------|----------------------------------------------------------------------------|
-| **Data Inputs**  | [[VGI]] (Visual Intelligence), [[SIGINT]] (Signals Intelligence), dan [[HUMINT]] (Human Intelligence) |
+| **Data Inputs**  |  [VGI](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/VGI-(Visual-Grounding-Intelligence)) (Visual Intelligence), [[SIGINT]] (Signals Intelligence), dan [[HUMINT]] (Human Intelligence) |
 | **Logic Type**   | Probabilistic Classification (Klasifikasi berdasarkan kemungkinan)         |
 | **Training Data**| Melatih algoritma menggunakan data dari ribuan orang yang sudah terbunuh atau ditahan sebelumnya |
 | **Output**       | "Target Bank" yang siap dieksekusi kapan saja                              |
