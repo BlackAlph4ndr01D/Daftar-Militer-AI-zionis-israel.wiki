@@ -1,6 +1,6 @@
-# Military AI Israel zionist Systems — Public Documentation >> [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
- 
-## Hubungan dengan PALESTINA: teknologi militer AI zionist israel  di uji-coba dan juga digunakan dalam agresi militer di Gaza & Tepi Barat (genosida dan pencaplokan wilayah Palestina). Penggunaan Militer AI ini, dipandang bukan  sebagai inovasi, tetapi juga sebagai **alat perang yang curang**. 
+## Military AI Israel zionist Systems — Public Documentation >> [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
+--- 
+### Hubungan dengan PALESTINA: teknologi militer AI zionist israel  di uji-coba dan juga digunakan dalam agresi militer di Gaza & Tepi Barat (genosida dan pencaplokan wilayah Palestina). Penggunaan Militer AI ini, dipandang bukan  sebagai inovasi, tetapi juga sebagai **alat perang yang curang**. 
 
  * Sehingga menimbulkan **kritik internasional** karena dianggap memperkuat penjajahan zionist Israel dengan mengunakan militer dengan cara yang **tidak adil terhadap rakyat Palestina**.
  
