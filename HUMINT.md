@@ -12,15 +12,16 @@
 * Informan (Assets): Orang lokal yang berkhianat atau dipaksa bekerja sama karena motif uang, ideologi, atau ancaman (pemerasan).
 
 >> 2. Mekanisme "Recruitment" (Cara Mencari Informan)
-Dalam konteks yang sedang kita bahas, HUMINT sering kali bukan soal loyalitas, tapi soal eksploitasi kelemahan. Intelijen (seperti Shin Bet atau Unit 504) menggunakan rumus klasik M.I.C.E:
+Dalam konteks yang sedang kita bahas, HUMINT sering kali bukan soal loyalitas, tapi soal eksploitasi kelemahan. Intelijen (seperti Shin Bet atau Unit 504) menggunakan rumus klasik ***M.I.C.E***:
 
-* Money (Uang): Menyogok orang yang kesulitan ekonomi.
+#### 📊 Tabel Komparatif: Metode Rekrutmen Intelijen
 
-* Ideology (Ideologi): Mencari orang yang kecewa dengan kelompoknya sendiri.
-
-* Compromise/Coercion (Pemerasan): Ini yang paling kotor. Mengancam akan menyebarkan rahasia pribadi, mencabut izin medis keluarga, atau menghancurkan rumah jika orang tersebut tidak mau menjadi mata-mata.
-
-* Ego: Memanfaatkan orang yang merasa tidak dihargai dan ingin merasa penting.
+| Metode                  | Deskripsi                                                                 |
+|--------------------------|---------------------------------------------------------------------------|
+| 💰 Money (Uang)          | Menyogok orang yang kesulitan ekonomi.                                   |
+| 📖 Ideology (Ideologi)   | Mencari orang yang kecewa dengan kelompoknya sendiri.                    |
+| ⚠️ Compromise/Coercion   | Pemerasan paling kotor: mengancam menyebarkan rahasia pribadi, mencabut izin medis keluarga, atau menghancurkan rumah jika menolak jadi mata-mata. |
+| 🧩 Ego                   | Memanfaatkan orang yang merasa tidak dihargai dan ingin merasa penting.  |
 
 ### 💡 Kesimpulan Singkat:
 HUMINT adalah tentang kepercayaan dan pengkhianatan. Jika teknologi ([[SIGINT]]/VGI) adalah "kerangka" dari sebuah operasi, maka HUMINT adalah "nyawa" yang memberikan justifikasi kenapa seseorang harus dikejar atau dibunuh.
