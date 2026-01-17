@@ -50,4 +50,4 @@ Dengan VGI, Lavender 2.0 tidak perlu database foto terbaru setiap hari. Ia Mengg
  
  
 
-[[Home]] >> [[Psyops AI]] >> [Lavender]]
+[[Home]] >> [[Psyops AI]] >> [[Lavender]]
