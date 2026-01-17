@@ -48,4 +48,4 @@ Efisiensi vs. Moralitas: Militer zionist Israel mengklaim sistem ini membuat ser
 
 +972 Magazine: 'A target factory': Inside Israel's automated killing in Gaza (https://www.google.com/search?q=https://www.972mag.com/mass-assassination-factory-israel-gaza-targets/)— Investigasi kritis mengenai dampak sistem AI ini terhadap warga sipil.
 
- >> [[home]]  >> [[Targeting AI]] >>  [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
+ >> [[home]]  >> [[Targeting AI]]    
