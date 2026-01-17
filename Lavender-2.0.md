@@ -48,12 +48,8 @@ Dengan VGI, Lavender 2.0 tidak perlu database foto terbaru setiap hari. Ia Mengg
 | **Output**       | "Target Bank" yang siap dieksekusi kapan saja                              |
 
 
-"Lavender 2.0: ini peringatan keras bagi dunia tentang bahaya Profiling AI.  Mesin Penghakim yang Tidak Mengenal Ampun.  Ia tidak mencari bukti, ia hanya mencari probabilitas. Di dalam sistem ini, kemanusiaan telah dihapus dan digantikan oleh kuota kematian yang dihitung oleh komputer. Lavender 2.0 adalah bukti nyata ketika AI berubah menjadi instrumen genosida massal yang efisien."
+## "Lavender 2.0: ini peringatan keras bagi dunia tentang bahaya Profiling AI.  Mesin Penghakim yang Tidak Mengenal Ampun.  Ia tidak mencari bukti, ia hanya mencari probabilitas. Di dalam sistem ini, kemanusiaan telah dihapus dan digantikan oleh kuota kematian yang dihitung oleh komputer. Lavender 2.0 adalah bukti nyata ketika AI berubah menjadi instrumen genosida massal yang efisien."
  
-
-  
- 
----
  
 
 [[Home]] >> [[Psyops AI]] >> [Lavender]]
