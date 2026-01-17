@@ -1,7 +1,7 @@
 ##  Lavender 2.0: The Autonomous Death List
   Jika Lavender versi awal adalah sistem yang bertugas menyusun "daftar target" individu, maka Lavender 2.0 adalah sistem yang telah berevolusi menjadi jauh lebih otonom dan mematikan.
  
-Lavender 2.0 adalah pemutakhiran algoritma yang menggunakan Machine Learning tingkat tinggi dengan Menggunakan infrastruktur Cloud ( Project Nimbus) untuk melakukan [Visual Grounding](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/VGI-(Visual-Grounding-Intelligence)). AI tidak lagi cuma percaya pada sinyal HP, tapi   "melihat" lewat drone atau satelit untuk memastikan secara visual: "Apakah pria yang memegang HP ini adalah pria yang wajah/posturnya sesuai dengan profil target?"
+Lavender 2.0 adalah pemutakhiran algoritma yang menggunakan Machine Learning tingkat tinggi dengan Menggunakan infrastruktur Cloud ( [[Project Nimbus]]) untuk melakukan [Visual Grounding](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/VGI-(Visual-Grounding-Intelligence)). AI tidak lagi cuma percaya pada sinyal HP, tapi   "melihat" lewat drone atau citra satelit untuk memastikan secara visual: "Apakah pria yang memegang HP ini adalah pria yang wajah/posturnya sesuai dengan profil target?"
   
 
 1. Perubahan Drastis dari Versi 1.0
