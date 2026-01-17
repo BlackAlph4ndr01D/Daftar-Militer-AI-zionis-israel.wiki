@@ -1,6 +1,8 @@
 ## Blue Wolf: Sistem Pengawasan Facial Recognition Militer Zionist Israel
 
-[Blue Wolf](https://puc.overheid.nl/mrt/doc/PUC_794610_11/) adalah aplikasi pengawasan facial recognition yang dikembangin oleh angkatan darat Israel (IDF) buat monitor Palestinians di West Bank dan Gaza. Ini app mobile yang sambung ke database [[Wolf Pack]], buat identifikasi dan kumpulin data pribadi tanpa consent, termasuk foto, lokasi rumah, dan status "wanted". Blue Wolf adalah bagian dari ekosistem surveillance yang disebut "automated apartheid" oleh Amnesty International, karena automate restriksi gerak dan hak asasi manusia.
+[Blue Wolf](https://puc.overheid.nl/mrt/doc/PUC_794610_11/) adalah aplikasi pengawasan facial recognition yang dikembangin oleh angkatan darat Israel (IDF) buat monitor Palestinians di West Bank dan Gaza. 
+
+Ini app mobile yang sambung ke database [[Wolf Pack]], buat identifikasi dan kumpulin data pribadi tanpa consent, termasuk foto, lokasi rumah, dan status "wanted". Blue Wolf adalah bagian dari ekosistem surveillance yang disebut "automated apartheid" oleh Amnesty International, karena automate restriksi gerak dan hak asasi manusia.
 
 //sumber:
 [incidentdatabase](https://incidentdatabase.ai/cite/368/)
@@ -25,9 +27,9 @@ Dikembangin oleh Unit 8200 IDF sebagai bagian ekosistem surveillance, mulai seki
 
 | Periode / Lokasi        | Bentuk Penggunaan                                                                 | Kritik / Dampak Hak Asasi Manusia                                      |
 |--------------------------|----------------------------------------------------------------------------------|------------------------------------------------------------------------|
-| 🏙️ Hebron (West Bank)   | Soldier wajib kumpulkan ±50 foto Palestinians per shift untuk bangun database biometrik. | Mass surveillance tanpa consent, invasi privasi, pemaksaan sistematis. |
+| 🏙️ Hebron (West Bank)   | Soldier wajib kumpulkan ±50 foto Palestinians per shift untuk bangun database biometrik. | Mass [[surveillance AI]] tanpa consent, invasi privasi, pemaksaan sistematis. |
 | ⚔️ Gaza (2023–2025)     | Identifikasi target & restriksi gerak; termasuk **predictive arrest** (tangkap sebelum kejahatan). | UN/HRW kritik sebagai *digital apartheid*; pelanggaran kebebasan gerak & hak sipil. |
-| 🔗 Integrasi 2025        | Blue Wolf terhubung dengan **Lavender** untuk tingkatkan targeting otomatis.      | Disebut *automated apartheid*: menekan aktivisme & kehidupan sosial Palestinians. |
+| 🔗 Integrasi 2025        | Blue Wolf terhubung dengan **[[Lavender]]** untuk tingkatkan targeting otomatis.      | Disebut *automated apartheid*: menekan aktivisme & kehidupan sosial Palestinians. |
 
 
 >> [[Surveillance AI]] >> [[home]] >> [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
