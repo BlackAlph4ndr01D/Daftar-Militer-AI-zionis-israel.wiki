@@ -6,9 +6,11 @@ Lavender 2.0 adalah pemutakhiran algoritma yang menggunakan Machine Learning tin
 
 1. Perubahan Drastis dari Versi 1.0
 
-The "Rubber Stamping" (Persetujuan Otomatis): Pada versi 1.0, tentara zionist israel   menghabiskan beberapa menit untuk mengecek target, di versi 2.0,   hanya  butuh  waktu 20 detik untuk   target AI. Mereka hanya memastikan target tersebut pria (bukan wanita atau anak-anak).
+The "Rubber Stamping" (Persetujuan Otomatis): Pada versi 1.0, butuh beberapa menit  , Lavender 2.0,   zionist israel menggunakan VGI untuk meyakinkan operator manusia yang ragu-ragu (hanya 20 detik) untuk   target AI. 
+ 
  
  Algoritma versi 2.0 bisa menandai seseorang sebagai target hanya karena ia berada di dalam grup WhatsApp yang sama dengan   "target" , atau karena ia sering mengisi daya ponselnya di tempat yang pernah dikunjungi target lain.
+
 ---
 2. Fitur "Collateral Damage Pre-Authorization"
  Inilah bagian yang paling mengerikan dari Mark 2.0:
@@ -20,12 +22,13 @@ Jika targetnya adalah pejabat tinggi, sistem mengizinkan kematian ratusan warga 
 3. Automating the "Where's Daddy?" Logic
 [VGI](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/VGI-(Visual-Grounding-Intelligence)) adalah alasan kenapa Lavender 2.0 bisa sangat efisien dalam menyerang rumah tinggal.
 
-Prosesnya: Lavender 2.0 memberikan skor pada individu. VGI kemudian ditugaskan untuk memantau rumah target.
+* Prosesnya: Lavender 2.0 memberikan skor pada individu. VGI  memantau rumah target. Karena VGI      otomatis  mendeteksi "Visual Event"  (meskipun sering kali berupa halusinasi AI atau salah identifikasi),  padahal AI hanya mencocokkan pola piksel yang tidak pasti. Kemudian melakukan grounding terhadap deskripsi tersebut pada citra drone secara real-time (misalnya: mobil target masuk garasi, atau lampu di kamar utama menyala).  
 
-Grounding-nya: VGI secara otomatis mendeteksi "Visual Event" (misalnya: mobil target masuk garasi, atau lampu di kamar utama menyala).
+  
+* Eksekusi:  Zero-Shot Targeting (Targeting Tanpa Label)
+Dengan VGI, Lavender 2.0 tidak perlu database foto terbaru setiap hari. Ia Menggunakan model   Vision-Language Models (VLM) yang ada di [[Gemini]] atau  [[AI Vertex]].  Lavender 2.0  memvalidasi apakah "objek" yang ditemukan VGI itu layak dibunuh berdasarkan skor intelijennya. VGI yang menarik "pelatuknya" secara visual (dengan mengirimkan pesawat tempur/drone). 
 
-Eksekusi: Begitu VGI melakukan grounding bahwa target sudah berada di dalam struktur bangunan, sistem langsung mengirimkan koordinat ke pesawat tempur. Lavender 2.0 yang memberikan "izin", VGI yang menarik "pelatuknya" secara visual.
-
+ 
 
 4. Integrasi ke Ekosistem "Kill Chain"
 
@@ -51,22 +54,6 @@ Eksekusi: Begitu VGI melakukan grounding bahwa target sudah berada di dalam stru
   
  
 ---
-
-
-
-5. Zero-Shot Targeting (Targeting Tanpa Label)
-Dengan VGI, Lavender 2.0 tidak perlu database foto terbaru setiap hari. Ia Menggunakan model seperti Vision-Language Models (VLM) yang ada di Gemini atau  [[AI Vertex]].
  
 
-Perintah: Militer cukup memasukkan perintah teks: "Cari individu dengan pola pergerakan X di area Y."  VGI melakukan "grounding" terhadap deskripsi tersebut pada citra drone secara real-time. Lavender 2.0 kemudian memvalidasi apakah "objek" yang ditemukan VGI itu layak dibunuh berdasarkan skor intelijennya. VGI menciptakan ilusi bahwa target sudah "terkonfirmasi secara visual", padahal AI hanya mencocokkan pola piksel yang tidak pasti.
-
-
- 
-6. Pengurangan Peran Manusia (The 20-Second Rule)
-Lavender 2.0 menggunakan VGI untuk meyakinkan operator manusia yang ragu-ragu.
-
-Karena VGI bisa menyajikan "bukti visual" (meskipun sering kali berupa halusinasi AI atau salah identifikasi), operator manusia merasa lebih aman untuk memberikan persetujuan dalam waktu singkat (hanya 20 detik).
-
-
-
-[[Home]] >> [[Psyops AI]]
+[[Home]] >> [[Psyops AI]] >> [Lavender]]
