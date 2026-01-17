@@ -13,29 +13,33 @@ Platform mana yang akan meluncurkannya (jet tempur F-16, drone, helikopter, atau
  Waktu yang tepat untuk menyerang berdasarkan rute penerbangan dan ketersediaan amunisi.
  Sudut serang yang meminimalkan risiko terhadap warga sipil (menurut klaim teknis sistem tersebut).
 
-2. Hubungan dengan Sistem AI Lainnya
- * Fire Factory adalah bagian dari ekosistem yang disebut militer Israel sebagai "[[Target Factory]]":
- * [[Lavender]] / [[Where's Daddy]]?: 
-Mengidentifikasi individu yang diduga anggota kelompok bersenjata (personel).
- * The [[Gospel]] (Habsora): 
-Mengidentifikasi bangunan atau infrastruktur yang dianggap sebagai target militer.
- * Fire Factory: Menghubungkan target dari kedua sistem di atas dengan unit penyerang yang tersedia untuk melakukan serangan nyata.
+2.   Hubungan dengan Sistem AI Lainnya
+
+
+| Sistem AI            | Fungsi Utama                                                                 | Posisi dalam Ekosistem "Target Factory"                           |
+|-----------------------|------------------------------------------------------------------------------|-------------------------------------------------------------------|
+| 🔎 Lavender / Where's Daddy? | Mengidentifikasi individu yang diduga anggota kelompok bersenjata (personel). | Memberikan daftar target manusia (person-based targeting).        |
+| 🏢 The Gospel (Habsora)      | Mengidentifikasi bangunan atau infrastruktur yang dianggap sebagai target militer. | Memberikan daftar target fisik (building/infrastructure targeting). |
+| 🔥 Fire Factory              | Menghubungkan target dari Lavender & Gospel dengan unit penyerang yang tersedia. | Menjadi penghubung eksekusi: rekomendasi senjata, pesawat, waktu serangan. |
+
 
 3. Operasi di Jalur Gaza
  Sejak Genosida 2023 hingga akhir 2025, Fire Factory telah digunakan untuk memproses ribuan serangan dengan kecepatan yang belum pernah terjadi sebelumnya dalam sejarah perang modern.
 
-Efisiensi vs. Moralitas: Militer Israel mengklaim sistem ini membuat serangan lebih akurat. Namun, para kritikus dan peneliti internasional (seperti laporan dari +972 Magazine) mencatat bahwa kecepatan sistem ini menghasilkan "banjir target" yang membuat manusia di dalam rantai komando (human-in-the-loop) hanya memiliki waktu beberapa detik untuk memverifikasi serangan, sehingga meningkatkan risiko kesalahan fatal.
+Efisiensi vs. Moralitas: Militer zionist Israel mengklaim sistem ini membuat serangan lebih akurat. Namun, para kritikus dan peneliti internasional (seperti laporan dari +972 Magazine) mencatat bahwa kecepatan sistem ini menghasilkan "banjir target" yang membuat manusia di dalam rantai komando (human-in-the-loop) hanya memiliki waktu beberapa detik untuk memverifikasi serangan, sehingga meningkatkan lebih banyak korban jiwa .
 
 4. Peran Perusahaan Teknologi
- Fire Factory tidak dikembangkan sendirian oleh militer, melainkan melibatkan kolaborasi dengan sektor teknologi pertahanan Israel seperti Elbit Systems dan Israel Aerospace Industries (IAI). Teknologi ini memanfaatkan Machine Learning untuk terus belajar dari setiap misi yang berhasil atau gagal, sehingga ia semakin "cerdas" dalam mengalokasikan sumber daya militer.
+ Fire Factory tidak dikembangkan sendirian oleh militer, tapi juga melibatkan berkolaborasi dengan   [[Elbit Systems]] dan Israel Aerospace Industries (IAI). Teknologi ini memanfaatkan Machine Learning untuk terus belajar dari setiap misi yang berhasil atau gagal, sehingga ia semakin efisien.
+ 
+### flow
 
-Ringkasan Alur Kerja
+| Tahap Sistem yang Digunakan | Deskripsi                                                                 |
+|------------------------------|---------------------------------------------------------------------------|
+| 🔍 Identifikasi (The Gospel / Lavender) | Menghasilkan daftar koordinat dan identitas target.                     |
+| 📑 Perencanaan (Fire Factory)           | Memberikan rekomendasi jenis bom, pesawat, dan waktu serangan.          |
+| 🎯 Eksekusi (Rudal SPIKE / Amunisi Presisi) | Meluncurkan senjata dengan koordinat presisi sesuai rekomendasi.        |
+| 💥 Serangan Fisik                        | Dampak langsung terhadap target: penghancuran lokasi/individu yang dituju. |
 
-Tahap Sistem yang Digunakan : 
-Hasil Identifikasi The [[Gospel]] / [[Lavender]] Daftar koordinat dan identitas target >>
-Perencanaan Fire Factory Rekomendasi jenis bom, pesawat, dan waktu serangan >>
-Eksekusi [[Rudal SPIKE]] / Amunisi presisi >>
-Serangan fisik terhadap target.
 
   Sumber Terkait
   Bloomberg (2023): (https://www.google.com/search?q=https://www.bloomberg.com/news/articles/2023-07-16/israel-is-using-ai-to-pick-air-strike-targets-and-manage-logistics) — Penjelasan awal mengenai penggunaan Fire Factory untuk logistik serangan.
