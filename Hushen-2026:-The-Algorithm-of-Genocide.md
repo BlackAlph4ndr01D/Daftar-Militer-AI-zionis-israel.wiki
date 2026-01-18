@@ -54,5 +54,20 @@ Ketergantungan Energi: Sistem AI raksasa ini butuh daya listrik dan pendinginan 
 | ⚙️ Fungsi Utama              | Mengintegrasikan algoritma & robotik ke dalam operasi militer, mempercepat siklus OODA (Observe–Orient–Decide–Act). | Memusatkan semua data intelijen ke dalam satu “otak” AI untuk mempercepat eksekusi target. |
 | 🔗 Hubungan                  | Divisi ini adalah infrastruktur pendukung yang menjalankan visi Hushen.                   | Menjadi eksekutor teknis dari rencana Hushen, memastikan data & AI terintegrasi. |
 
+###  Struktur Ekosistem AI Israel >> langsung menghubungkan data → target → eksekusi.
+
+ 
+→  [[Lavender]] → Identifikasi individu (scoring otomatis).
+
+→ [[Gospel]] (Habsora) → Identifikasi bangunan/infrastruktur.
+
+→ [[Fire Factory]] → Rekomendasi senjata, pesawat, waktu serangan.
+
+→ [[ Blue Wolf]] → Database biometrik & surveillance massal.
+
+Hushen → Payung strategis yang menyatukan semua sistem di atas ke dalam rencana multi‑tahun.
+
+👉 Jadi, Hushen bukan sistem tunggal, melainkan kerangka strategis yang mengintegrasikan seluruh ekosistem AI militer Israel
+---
 
 [[Home]]
