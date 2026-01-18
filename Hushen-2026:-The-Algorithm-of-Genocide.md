@@ -44,6 +44,15 @@ Data Overload: Mereka mengumpulkan terlalu banyak data. Akibatnya, sistem sering
 
 Ketergantungan Energi: Sistem AI raksasa ini butuh daya listrik dan pendinginan server yang masif. Tanpa infrastruktur yang stabil, "otak" ini tidak bisa berfungsi.
 
+---
+###  Proyek Hushen & Divisi AI Baru
+
+| Aspek                        | Proyek Hushen (2026–2030)                                                                 | Divisi Informasi & AI (2025–2026)                                      |
+|------------------------------|--------------------------------------------------------------------------------------------|------------------------------------------------------------------------|
+| 📅 Waktu Peluncuran          | Diumumkan Januari 2026 oleh Kepala Staf Kementerian Pertahanan Israel (Eyal Zamir).        | Diresmikan Desember 2025 – Januari 2026 di bawah Direktorat C4I.       |
+| 🎯 Tujuan Strategis          | Rencana multi-tahun untuk memperbarui kemampuan tempur pasca evaluasi perang 2 tahun. Fokus pada **AI-driven warfare** & integrasi robotik di garis depan. | Menyatukan unit pengkodean legendaris (Mamram, Shahar, Matzpen) untuk membangun pusat komando AI. |
+| ⚙️ Fungsi Utama              | Mengintegrasikan algoritma & robotik ke dalam operasi militer, mempercepat siklus OODA (Observe–Orient–Decide–Act). | Memusatkan semua data intelijen ke dalam satu “otak” AI untuk mempercepat eksekusi target. |
+| 🔗 Hubungan                  | Divisi ini adalah infrastruktur pendukung yang menjalankan visi Hushen.                   | Menjadi eksekutor teknis dari rencana Hushen, memastikan data & AI terintegrasi. |
 
 
 [[Home]]
