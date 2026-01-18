@@ -70,4 +70,28 @@ Hushen → Payung strategis yang menyatukan semua sistem di atas ke dalam rencan
 👉 Jadi, Hushen bukan sistem tunggal, melainkan kerangka strategis yang mengintegrasikan seluruh ekosistem AI militer Israel
 ---
 
+Berikut faktanya:
+
+1. Rencana Strategis "Hoshen" (2026–2030)
+Baru saja diumumkan secara resmi pada 12 Januari 2026 oleh Kepala Staf IDF, Letjen Eyal Zamir.
+
+The Times of Israel: [Zamir unveils multi-year plan for reinvigorating IDF after two years of war](https://www.timesofisrael.com/zamir-unveils-multi-year-plan-for-reinvigorating-idf-after-two-years-of-war/)
+
+Kutipan: "The plan, dubbed 'Hoshen'... prioritizes digital, data and AI capabilities as force multipliers, greater use of robotic and autonomous platforms."
+
+The Jerusalem Post: [IDF unveils five-year plan with AI and robotics focus](https://www.jpost.com/israel-news/defense-news/article-883121)
+
+Kutipan: "Plan dubbed 'Hoshen'... cover the years 2026-2030... integrate robots to a larger extent."
+
+2. Pembentukan Divisi AI Baru (Desember 2025 - Januari 2026)
+IDF telah melakukan restrukturisasi besar-besaran untuk menyatukan unit-unit teknologi mereka (seperti Mamram) ke dalam satu divisi AI di bawah Direktorat C4I.
+
+Calcalist (Ctech): [IDF unveils new AI command as Israel prepares for the next decade of warfare](https://www.calcalistech.com/ctechnews/article/sj8w1anbzg) (Diterbitkan Desember 2025)
+
+Kutipan: "The division, named Bina (Hebrew for 'intelligence'), will consolidate nearly all of the military's existing AI units under a single command."
+
+Techstrong.ai: [Israeli Army Stands Up AI Division as Military AI Innovations Increase](https://techstrong.ai/features/israeli-army-stands-up-ai-division-as-military-ai-innovations-increase/) (Januari 2026)
+
+Kutipan: "The Israeli Defense Forces (IDF) is standing up a new AI Division... a targeting system called the 'Gospel' tied to Lavender."
+
 [[Home]]
