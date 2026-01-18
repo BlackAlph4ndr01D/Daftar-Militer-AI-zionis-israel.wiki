@@ -44,6 +44,6 @@ Data Overload: Mereka mengumpulkan terlalu banyak data. Akibatnya, sistem sering
 
 Ketergantungan Energi: Sistem AI raksasa ini butuh daya listrik dan pendinginan server yang masif. Tanpa infrastruktur yang stabil, "otak" ini tidak bisa berfungsi.
 
-Ide Visualisasi/Narasi buat Kamu: Kamu bisa gambarkan ini sebagai "Jaring Laba-laba Digital" yang menutupi peta, di mana di tengahnya ada laba-laba mekanis (AI Divisi) yang menarik benang-benang dari data warga sipil. Judulnya bisa: "Hushen 2026: The Algorithm of Genocide."
+
 
 [[Home]]
