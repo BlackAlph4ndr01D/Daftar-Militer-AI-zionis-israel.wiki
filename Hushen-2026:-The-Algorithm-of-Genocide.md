@@ -94,4 +94,31 @@ Techstrong.ai: [Israeli Army Stands Up AI Division as Military AI Innovations In
 
 Kutipan: "The Israeli Defense Forces (IDF) is standing up a new AI Division... a targeting system called the 'Gospel' tied to Lavender."
 
+---
+
+ ### 📊 Timeline Visual: Divisi AI & Proyek Hushen (2025–2030)
+
+```mermaid
+timeline
+    title Evolusi Strategi AI Militer Israel
+    2025 : 📌 Desember 2025  
+           Peresmian Divisi Informasi & AI (Direktorat C4I).  
+           Integrasi unit coding Mamram, Shahar, Matzpen.
+    2026 : 📌 Januari 2026  
+           Kepala Staf Eyal Zamir umumkan Proyek Hushen (Multi-Year Plan 2026–2030).  
+           Fokus: AI-driven warfare & Autonomous Edge.
+    2026–2027 : 🔗 Integrasi awal  
+           Divisi AI mulai memusatkan data intelijen ke dalam satu "otak" AI.  
+           Uji coba integrasi dengan sistem Lavender, Gospel, Fire Factory.
+    2028 : ⚙️ Implementasi penuh  
+           Robotik & drone otonom dipakai di garis depan.  
+           Autonomous Edge diuji untuk keputusan real-time.
+    2029 : 📡 Konsolidasi  
+           Semua sensor darat, udara, siber terhubung ke ekosistem Hushen.  
+           Targeting otomatis semakin dominan.
+    2030 : 💥 Evaluasi akhir  
+           IDF menilai efektivitas Hushen setelah 5 tahun.  
+           Kritik HAM: automated apartheid, bias algoritmik, korban sipil.
+
+
 [[Home]]
