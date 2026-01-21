@@ -1,4 +1,4 @@
-# 🛰️ Drone ISR (Intelligence, Surveillance, Reconnaissance)
+### 🛰️ Drone ISR (Intelligence, Surveillance, Reconnaissance)
 
 # 🇵🇸 Drone ISR dan Palestina: Dari Pengawasan ke Kekerasan yang Dimediasi AI
 
@@ -6,8 +6,8 @@
 Palestina—terutama Gaza dan Tepi Barat—sering diposisikan sebagai **ruang uji (test case)** bagi integrasi **Drone ISR, AI analitik, dan sistem komando militer**. Dalam konteks ini, Drone ISR tidak sekadar alat pengawasan, tetapi bagian dari **arsitektur kekerasan yang berkelanjutan**, di mana kehidupan sipil dipantau, diprofilkan, dan diubah menjadi data operasional.
 
 
-### Ringkasan Eksekutif
-**Drone ISR** adalah tulang punggung pengumpulan data dalam peperangan modern. Fungsinya bukan menembak, melainkan **melihat, mendengar, merekam, dan mengalirkan data** secara persisten. Dalam ekosistem perang berbasis AI, Drone ISR berperan sebagai **sensor layer** yang memberi makan analitik otomatis, mempercepat siklus keputusan, dan memperluas skala pengawasan—dengan konsekuensi langsung terhadap warga sipil di wilayah padat.
+### **Drone ISR**
+ adalah tulang punggung pengumpulan data dalam peperangan modern. Fungsinya bukan menembak, melainkan **melihat, mendengar, merekam, dan mengalirkan data** secara persisten. Dalam ekosistem perang berbasis AI, Drone ISR berperan sebagai **sensor layer** yang memberi makan analitik otomatis, mempercepat siklus keputusan, dan memperluas skala pengawasan—dengan konsekuensi langsung terhadap warga sipil di wilayah padat.
 
 ---
 
