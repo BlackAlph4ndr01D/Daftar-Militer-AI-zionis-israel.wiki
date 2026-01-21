@@ -1,15 +1,13 @@
-# Torch 700: “WhatsApp Kematian”  
-**Sistem C4I untuk Integrasi Data, Targeting, dan Percepatan Kill-Chain**
+### Torch 700: “WhatsApp Kematian”  
+**Sistem [[C4I]] untuk Integrasi Data, Targeting, dan Percepatan Kill-Chain**
 
 ---
-
-## Ringkasan Eksekutif
-
+ 
 **Torch 700** adalah sistem **[[C4I]] (Command, Control, Communications, Computers, and Intelligence)** yang berfungsi sebagai *intelligence backbone* modern. Dalam berbagai analisis kritis, sistem seperti Torch 700 dijuluki **“WhatsApp Kematian”** bukan karena ia aplikasi pesan, tetapi karena **cara kerjanya menyerupai platform komunikasi instan**: cepat, terintegrasi, lintas unit, dan minim friksi—namun diterapkan pada **aliran data intelijen dan keputusan mematikan**.
 
-> **Masalah utamanya bukan “AI menekan tombol”,  
-> melainkan manusia kehilangan waktu, konteks, dan friksi untuk benar-benar memilih.**
+  **Masalah utamanya bukan “AI menekan tombol”,   melainkan manusia kehilangan waktu, konteks, dan friksi untuk benar-benar memilih.**
 
+ 
 ---
 
 ## 1. Apa itu Torch 700 (Secara Teknis)
