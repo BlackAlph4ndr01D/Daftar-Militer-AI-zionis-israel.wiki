@@ -4,8 +4,8 @@ NVIDIA Jetson bukan sekadar kartu grafis buat main game.
 
  
  
-1. Mengapa Jetson Dipakai di Militer (The Technical Reason)
----
+### 1. Mengapa Jetson Dipakai di Militer (The Technical Reason)
+ 
 * Militer zionis dan kontraktor pertahanan sangat menyukai Jetson karena SWaP (Size, Weight, and Power):
 
 * Low Power: Bisa jalan hanya dengan baterai kecil (5W - 60W), tapi sanggup memproses ribuan gambar per detik.3
@@ -14,8 +14,8 @@ NVIDIA Jetson bukan sekadar kartu grafis buat main game.
 
 Ruggedization: Ada versi "Industrial" (Jetson Orin Industrial) yang tahan getaran ekstrem dan suhu gurun, sangat cocok ditempel di rudal atau drone tempur.4
 
-2. Jejak Jetson dalam Ekosistem Militer
----
+### 2. Jejak Jetson dalam Ekosistem Militer
+ 
 Meskipun [[NVIDIA]] secara resmi memposisikan Jetson untuk industri, medis, dan robotika sipil, kenyataannya produk ini masuk ke jalur militer melalui System Integrators.
 
  
@@ -25,14 +25,14 @@ Meskipun [[NVIDIA]] secara resmi memposisikan Jetson untuk industri, medis, dan 
 
 * [[UGCV (Unmanned Ground Combat Vehicle)]]: Tank-tank mini tanpa awak yang beroperasi di jalur Gaza kemungkinan besar menggunakan seri Jetson Xavier atau Orin untuk navigasi otonom menghindari rintangan 
 
-3. Masalah "Dual-Use" (Guna Ganda)
----
+### 3. Masalah "Dual-Use" (Guna Ganda)
+ 
 Inilah celah hukum yang bikin pusing. NVIDIA bisa bilang mereka menjual Jetson ke distributor umum (seperti Arrow atau Avnet).6 Tapi kemudian, kontraktor militer (seperti [[Elbit Systems]] atau [[Rafael]]) membelinya secara massal untuk dimasukkan ke dalam sistem senjata mereka.
 
  
 Banyak makalah penelitian dari universitas pertahanan di sana yang secara terang-terangan menyebut penggunaan NVIDIA Jetson TX2 atau Xavier dalam pengembangan sistem "[[Automatic Target Recognition" (ATR)]].
 
-4. NVIDIA Jetson ke dalam kategori "Enablers of Autonomous Edge" :
+### 4. NVIDIA Jetson ke dalam kategori "Enablers of Autonomous Edge" :
  
  
 [[Framework TensorRT]]: Ini adalah software NVIDIA yang digunakan untuk mempercepat AI. Tanpa ini, AI pembunuh itu bakal "lemot" dan nggak efektif.
