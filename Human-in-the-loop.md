@@ -1,5 +1,5 @@
-# Human-in-the-Loop  
-**Antara Kontrol Nyata dan Teater Hukum dalam Sistem AI Militer**
+### Human-in-the-Loop  >> **Antara Kontrol Nyata dan Teater Hukum dalam Sistem AI Militer**
+
 
 ---
 
