@@ -18,7 +18,7 @@ Dalam sistem **[[Autonomous Edge]]**, Xilinx digunakan untuk tugas-tugas yang ba
 
 Di dalam sistem militer zionis,   Xilinx ada di dalam produk-produk buatan **[[Elbit Systems]]** dan **[[IAI (Israel Aerospace Industries)]]**:
 
-* **Rudal "Tamir" ([[Iron Dome]]):** Otak yang menghitung lintasan proyektil dalam kecepatan supersonik seringkali menggunakan FPGA karena butuh kecepatan pemrosesan yang mustahil dilakukan CPU biasa.
+* **Rudal "Tamir" ( [Iron Dome](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Iron-Dome-AI)):** Otak yang menghitung lintasan proyektil dalam kecepatan supersonik seringkali menggunakan FPGA karena butuh kecepatan pemrosesan yang mustahil dilakukan CPU biasa.
 * **Drone "[Hermes](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Hermes-900)":** Menggunakan Xilinx untuk pemrosesan citra satelit dan navigasi otonom tanpa GPS (Anti-Jamming).
 * **Sistem Active Protection ([Trophy](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Trophy-APS)):** Sistem di tank Merkava yang mendeteksi rudal anti-tank yang datang dan menembakkan proyektil penghalau. Kecepatan reaksinya adalah hasil kerja **Xilinx UltraScale+**.
 
