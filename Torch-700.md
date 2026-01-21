@@ -5,7 +5,7 @@
 
 ## Ringkasan Eksekutif
 
-**Torch 700** adalah sistem **C4I (Command, Control, Communications, Computers, and Intelligence)** yang berfungsi sebagai *intelligence backbone* modern. Dalam berbagai analisis kritis, sistem seperti Torch 700 dijuluki **“WhatsApp Kematian”** bukan karena ia aplikasi pesan, tetapi karena **cara kerjanya menyerupai platform komunikasi instan**: cepat, terintegrasi, lintas unit, dan minim friksi—namun diterapkan pada **aliran data intelijen dan keputusan mematikan**.
+**Torch 700** adalah sistem **[[C4I]] (Command, Control, Communications, Computers, and Intelligence)** yang berfungsi sebagai *intelligence backbone* modern. Dalam berbagai analisis kritis, sistem seperti Torch 700 dijuluki **“WhatsApp Kematian”** bukan karena ia aplikasi pesan, tetapi karena **cara kerjanya menyerupai platform komunikasi instan**: cepat, terintegrasi, lintas unit, dan minim friksi—namun diterapkan pada **aliran data intelijen dan keputusan mematikan**.
 
 > **Masalah utamanya bukan “AI menekan tombol”,  
 > melainkan manusia kehilangan waktu, konteks, dan friksi untuk benar-benar memilih.**
@@ -30,11 +30,11 @@ Torch 700 **bukan senjata**, tetapi **pengganda efektivitas senjata**.
 
 ### 2.1 Input Data
 Torch 700 mengonsolidasikan:
-- SIGINT (intersepsi komunikasi)
-- IMINT (drone, satelit, ISR)
-- HUMINT yang telah didigitalkan
+- [[SIGINT]] (intersepsi komunikasi)
+- [[IMINT]] (drone, satelit, ISR)
+- [[HUMINT]] yang telah didigitalkan
 - data biometrik & metadata sipil
-- output sistem AI (Lavender, Gospel, Habsora, dll.)
+- output sistem AI ([[Lavender]], [[Gospel]], [[Habsora]], dll.)
 
 ➡️ **Semua data masuk ke satu “ruang kesadaran operasional”.**
 
@@ -55,7 +55,7 @@ Di titik ini:
 ### 2.3 Output
 - rekomendasi target
 - notifikasi real-time lintas unit
-- integrasi langsung ke Fire Factory / Target Factory
+- integrasi langsung ke [[Fire Factory]] / Target Factory
 - pemicu keputusan operasional
 
 ➡️ **Keputusan bergerak secepat pesan instan.**
@@ -66,34 +66,27 @@ Di titik ini:
 
 Julukan ini bersifat **analitis-kritis**, bukan teknis.
 
-### 3.1 Kesamaan Struktural
-- komunikasi instan
-- sinkronisasi banyak aktor
-- notifikasi cepat
-- minim hambatan verifikasi
+### 📊 Kesamaan Struktural vs Perbedaan Fundamental
 
-### 3.2 Perbedaan Fundamental
-- yang dikirim bukan pesan
-- melainkan **rekomendasi kematian**
-- yang diterima bukan teman
-- melainkan **unit bersenjata**
-
+| Dimensi                  | Kesamaan Struktural                                      | Perbedaan Fundamental                                      |
+|---------------------------|----------------------------------------------------------|------------------------------------------------------------|
+| 📡 Komunikasi             | Instan, real-time, mirip aplikasi pesan cepat            | Yang dikirim bukan pesan biasa, melainkan rekomendasi kematian |
+| 🔗 Sinkronisasi Aktor     | Banyak aktor tersambung, koordinasi simultan             | Yang menerima bukan teman/kerabat, melainkan unit bersenjata |
+| 🔔 Notifikasi             | Cepat, langsung, minim delay                             | Notifikasi bukan sekadar info, tapi instruksi operasional mematikan |
+| ✅ Verifikasi             | Minim hambatan, proses cepat                             | Verifikasi bukan validasi sosial, tapi persetujuan eksekusi serangan
 ➡️ **Kecepatan komunikasi + senjata = hilangnya jeda moral.**
 
 ---
 
 ## 4. Hubungan dengan AI Targeting
 
-Torch 700:
-- **tidak memilih target sendirian**
-- tetapi **mengalirkan hasil AI** ke seluruh struktur komando
+### 📊 Torch 700 – Peran dalam Kill-Chain
 
-Perannya:
-- membuat output AI terasa “resmi”
-- mempercepat legitimasi keputusan
-- menghilangkan ruang keraguan individual
+| Aspek                  | Detail Teknis                                                                 | Dampak Etis & Kemanusiaan                                      |
+|-------------------------|-------------------------------------------------------------------------------|----------------------------------------------------------------|
+| ⚙️ Fungsi Inti          | Tidak memilih target sendirian; berperan sebagai saluran distribusi hasil AI ke seluruh struktur komando. | Menjadikan output AI terasa “resmi” dan otoritatif.            |
+| 🔗 Posisi di Killchain ➡️ **AI + C4I = kekerasan terstandardisasi.**
 
-➡️ **AI + C4I = kekerasan terstandardisasi.**
 
 ---
 
