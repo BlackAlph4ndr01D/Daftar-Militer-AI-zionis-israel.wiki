@@ -1,21 +1,21 @@
-### **IAI (Israel Aerospace Industries)** adalah arsitek utamanya. Mereka yang merakit semua chip itu menjadi monster otonom yang kita lihat di lapangan.
+### **IAI (Israel Aerospace Industries)** adalah arsitek utamanya. Mereka yang merakit semua chip itu menjadi monster otonom yang kita lihat di lapangan. IAI bukan sekadar perusahaan pesawat; mereka adalah raksasa pertahanan milik negara yang fokus pada **integrasi sistem**. Dalam konteks **[[Autonomous Edge]]**, IAI adalah pihak yang memastikan algoritma AI bisa berjalan di perangkat sekecil drone hingga sebesar satelit.
 
-IAI bukan sekadar perusahaan pesawat; mereka adalah raksasa pertahanan milik negara yang fokus pada **integrasi sistem**. Dalam konteks **[[Autonomous Edge]]**, IAI adalah pihak yang memastikan algoritma AI bisa berjalan di perangkat sekecil drone hingga sebesar satelit.
+
 --- 
-IAI: "Combat Proven" sebagai Jualan
- IAI sering menggunakan wilayah konflik sebagai "lab hidup" untuk mengetes [[Autonomous Edge]] mereka. Ini yang bikin harga saham dan nilai ekspor mereka tinggi.
+- IAI: "Combat Proven" sebagai Jualan >>  IAI sering menggunakan wilayah konflik sebagai "lab hidup" untuk mengetes [[Autonomous Edge]] mereka. Ini yang bikin harga saham dan nilai ekspor mereka tinggi.
+
  
-[[Divisi ELTA Systems]] Ini adalah anak perusahaan IAI yang spesialis di bidang intelijen elektronik. Kalau IAI itu tubuhnya, ELTA adalah inderanya.
+- [[Divisi ELTA Systems]] Ini adalah anak perusahaan IAI yang spesialis di bidang intelijen elektronik. Kalau IAI itu tubuhnya, ELTA adalah inderanya.
  Produk: Radar ELM-2084 (yang dipakai Iron Dome).
 
-[[Autonomous Edge]]: Mereka mengembangkan [[System Othello]]. Ini adalah sensor optik yang bisa mendeteksi tembakan musuh secara instan menggunakan AI.
+- [[Autonomous Edge]]: Mereka mengembangkan [[System Othello]]. Ini adalah sensor optik yang bisa mendeteksi tembakan musuh secara instan menggunakan AI.
 
-  ELTA banyak bekerja sama dengan perusahaan global. Mereka sering "menyelundupkan" teknologi mereka ke dalam radar-radar sipil atau sistem keamanan bandara di seluruh dunia.
+-  ELTA banyak bekerja sama dengan perusahaan global. Mereka sering "menyelundupkan" teknologi mereka ke dalam radar-radar sipil atau sistem keamanan bandara di seluruh dunia.
 
  
-Satelit Komersial: IAI memproduksi satelit komunikasi ([[AMOS]]). Tapi, teknologi image processing yang dipakai di satelit sipil itu seringkali adalah versi "ringan" dari yang dipakai di satelit mata-mata ([[OFEK]]).
+- Satelit Komersial: IAI memproduksi satelit komunikasi ([[AMOS]]). Tapi, teknologi image processing yang dipakai di satelit sipil itu seringkali adalah versi "ringan" dari yang dipakai di satelit mata-mata ([[OFEK]]).
 
-Konversi Pesawat: IAI jago mengubah pesawat penumpang bekas menjadi pesawat militer ([[AWACS]]/Tanker). Di sini mereka memasang "otak" Autonomous Edge dalam skala besar untuk memproses sinyal radio di seluruh area pertempuran.
+- Konversi Pesawat: IAI jago mengubah pesawat penumpang bekas menjadi pesawat militer ([[AWACS]]/Tanker). Di sini mereka memasang "otak" Autonomous Edge dalam skala besar untuk memproses sinyal radio di seluruh area pertempuran.
 ---
 
 ### 1. Produk Unggulan: "[[The Harpy]]" & "[[Harop]]" (Loitering Munition)
