@@ -1,7 +1,7 @@
 ### Autonomous Edge bukan sekadar efisiensi teknologi, tapi soal kecepatan eksekusi tanpa intervensi manusia  Autonomous Edge dalam arsitektur militer modern >> adalah alasan mengapa serangan bisa terjadi secara masif dalam waktu singkat.
 
  
->> 1. Desentralisasi Target (Targeting at the Edge)
+>>   Desentralisasi Target (Targeting at the Edge)
 Sistem seperti Gospel ([[Habsora]]) atau [[Lavender]] yang sering dibahas itu, awalnya mungkin butuh daya komputasi besar ([[Cloud]]). Tapi sekarang, mereka mendorong algoritma itu ke unit-unit kecil (Edge) seperti [drone](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/blob/main/lists/drones.md) atau menara pengawas otomatis.
 
 Bahayanya: Keputusan untuk mengunci target dilakukan oleh prosesor kecil di perangkat itu sendiri. Jika algoritma "salah mengidentifikasi" warga sipil sebagai kombatan, tidak ada operator manusia yang sempat melakukan cancel. Keputusannya instan di "ujung".
@@ -31,7 +31,13 @@ Ada sistem di tembok pembatas yang menggunakan senapan mesin otomatis dengan kem
 
 Hardware Autonomous Edge militer tidak dibuat di ruang hampa. Mereka butuh komponen komersial yang dimodifikasi (COTS - Commercial Off-The-Shelf).
 
-KomponenFungsi di Autonomous EdgeTitik AuditSoC (System on Chip)Otak pemroses algoritma di drone/rudal.Cek suplai dari perusahaan seperti [[NVIDIA]], [[Ambarella]], atau [[MediaTek]] ke kontraktor militer. [[FPGAChip]] yang bisa diprogram ulang untuk enkripsi dan pemrosesan radar cepat.Dominasi oleh [[Intel (Altera)]] dan  AMD (Xilinx) . Edge OSSistem operasi ringan (Real-Time OS) yang menjalankan AI. Apakah menggunakan sistem berbasis Linux yang dimodifikasi?
+### 📊   Komponen di Autonomous Edge
+
+| Komponen | Fungsi di Autonomous Edge                                           | Fungsi                                                                 |
+|----------|----------------------------------------------------------------------|------------------------------------------------------------------------------|
+| SoC (System on Chip) | Otak pemroses algoritma di drone/rudal.                          | Cek suplai dari perusahaan seperti **[[NVIDIA]], [[Ambarella]], atau [[MediaTek]]** ke kontraktor militer. |
+| FPGA     | Chip yang bisa diprogram ulang untuk enkripsi dan pemrosesan radar cepat. | Dominasi oleh **[[Intel (Altera)]]** dan **AMD (Xilinx)**.                       |
+| Edge OS  | Sistem operasi ringan (Real-Time OS) yang menjalankan AI.            | Apakah menggunakan sistem berbasis **Linux** yang dimodifikasi?              |
 ---
 3. Masalah Etika: "Human-out-of-the-loop"
 
