@@ -1,4 +1,4 @@
-## Autonomous Edge bukan sekadar efisiensi teknologi, tapi soal kecepatan eksekusi tanpa intervensi manusia  Autonomous Edge dalam arsitektur militer modern >> adalah alasan mengapa serangan bisa terjadi secara masif dalam waktu singkat.
+### Autonomous Edge bukan sekadar efisiensi teknologi, tapi soal kecepatan eksekusi tanpa intervensi manusia  Autonomous Edge dalam arsitektur militer modern >> adalah alasan mengapa serangan bisa terjadi secara masif dalam waktu singkat.
 
  
 >> 1. Desentralisasi Target (Targeting at the Edge)
