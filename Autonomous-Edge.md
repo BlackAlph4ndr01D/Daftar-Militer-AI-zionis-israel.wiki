@@ -56,4 +56,4 @@ Communication Protocols: Bagaimana perangkat Edge ini sinkronisasi (Swarm)? Bias
 
 ### Autonomous Edge , ketika memindahkan tanggung jawab moral dari manusia ke chip silikon. Chip tidak bisa dipenjara, chip tidak punya rasa bersalah.
 
-  [[H0me]]
+  [[Home]]
