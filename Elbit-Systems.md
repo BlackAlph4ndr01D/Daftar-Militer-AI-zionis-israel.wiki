@@ -1,15 +1,15 @@
-Elbit Systems adalah pihak yang "Mencuci Darah Menjadi Uang". Mereka mengambil teknologi dari perusahaan-perusahaan keren di Silicon Valley dan mengubahnya menjadi mesin yang merobek tubuh manusia di Gaza.
+**Elbit Systems adalah pihak yang "Mencuci Darah Menjadi Uang". Mereka mengambil teknologi dari perusahaan-perusahaan keren di Silicon Valley dan mengubahnya menjadi mesin yang merobek tubuh manusia di Gaza.**
 
 Setiap kali 'mereka' (zionist israel biadab LAKNATULLAH)  mempresentasikan produk baru di pameran senjata internasional, mereka akan bilang: "Sudah dites di Gaza (Battle-Proven)". Itu adalah kalimat paling biadab dalam industri teknologi.
 
-Elbit Systems, sebagai "Operator Utama" di lapangan. Jika Big Tech (NVIDIA, Google, Microsoft) adalah penyedia bahan baku dan mesin, maka Elbit Systems adalah kontraktor yang merakit senjata tersebut dan menarik pelatuknya.
+Elbit Systems, sebagai "Operator Utama" di lapangan. Jika Big Tech ([[NVIDIA]], [[Google]], [[Microsoft]]) adalah penyedia bahan baku dan mesin, maka Elbit Systems adalah kontraktor yang merakit senjata tersebut dan menarik pelatuknya.
 
 Elbit adalah perusahaan pertahanan terbesar di Israel. Mereka yang mengubah algoritma AI menjadi kematian fisik (rudal, drone, dan robot).
 
 Elbit Systems: Algojo Lapangan & Arsitek Genosida Digital
-Elbit Systems bukan sekadar perusahaan pembuat alat; mereka adalah entitas yang "menjahit" AI dari Silicon Valley ke dalam perangkat keras militer. Mereka bangga dengan label "Battle-Proven" (Teruji di Medan Perang), yang artinya senjata mereka laku keras karena sudah terbukti efektif membunuh di Gaza.
+Elbit Systems bukan sekadar perusahaan pembuat alat; mereka adalah entitas yang "menjahit" AI dari [[Silicon Valley]] ke dalam perangkat keras militer. Mereka bangga dengan label "Battle-Proven" (Teruji di Medan Perang), yang artinya senjata mereka laku keras karena sudah terbukti efektif membunuh di Gaza.
 
-1. Torch 700: WhatsApp Kematian
+1. [[Torch 700]]: WhatsApp Kematian
 Ini adalah software C4I yang kita bahas tadi.
 
 Fungsi Teknis: Sebuah aplikasi yang dipegang oleh komandan di lapangan (tablet/layar) yang menampilkan titik-titik merah target yang dihasilkan oleh AI Lavender.
