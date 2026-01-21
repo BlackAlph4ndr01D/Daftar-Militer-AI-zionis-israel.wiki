@@ -31,7 +31,7 @@ Ada sistem di tembok pembatas yang menggunakan senapan mesin otomatis dengan kem
 
 Hardware Autonomous Edge militer tidak dibuat di ruang hampa. Mereka butuh komponen komersial yang dimodifikasi (COTS - Commercial Off-The-Shelf).
 
-KomponenFungsi di Autonomous EdgeTitik AuditSoC (System on Chip)Otak pemroses algoritma di drone/rudal.Cek suplai dari perusahaan seperti [[NVIDIA]], [[Ambarella]], atau [[MediaTek]] ke kontraktor militer. [[FPGAChip]] yang bisa diprogram ulang untuk enkripsi dan pemrosesan radar cepat.Dominasi oleh [[Intel (Altera)]] dan [[AMD (Xilinx)]]. Edge OSSistem operasi ringan (Real-Time OS) yang menjalankan AI. Apakah menggunakan sistem berbasis Linux yang dimodifikasi?
+KomponenFungsi di Autonomous EdgeTitik AuditSoC (System on Chip)Otak pemroses algoritma di drone/rudal.Cek suplai dari perusahaan seperti [[NVIDIA]], [[Ambarella]], atau [[MediaTek]] ke kontraktor militer. [[FPGAChip]] yang bisa diprogram ulang untuk enkripsi dan pemrosesan radar cepat.Dominasi oleh [[Intel (Altera)]] dan  AMD (Xilinx) . Edge OSSistem operasi ringan (Real-Time OS) yang menjalankan AI. Apakah menggunakan sistem berbasis Linux yang dimodifikasi?
 ---
 3. Masalah Etika: "Human-out-of-the-loop"
 
@@ -41,11 +41,8 @@ Algoritma Pra-Izin: Komandan memberikan parameter di awal (misal: "hancurkan apa
 
 Black Box: Karena prosesnya terjadi di Edge (perangkat fisik di lapangan), seringkali tidak ada log yang dikirim balik ke pusat tentang kenapa mesin itu menembak. Bukti digitalnya hancur bersama ledakan drone tersebut.
 ---
-4.  "The Enablers":
-
- 
-
-Software Libraries: Apakah mereka menggunakan OpenCV, TensorFlow Lite, atau PyTorch Mobile? Banyak kontributor open-source tidak sadar kode mereka dipakai untuk Autonomous Edge militer.
+4.  "[[The Enablers]]":
+ Software Libraries: Apakah mereka menggunakan OpenCV, TensorFlow Lite, atau PyTorch Mobile? Banyak kontributor open-source tidak sadar kode mereka dipakai untuk Autonomous Edge militer.
 
 Model Compression: Teknik seperti Quantization dan Pruning yang memungkinkan AI berat berjalan di chip kecil. Siapa ilmuwan atau perusahaan yang memberikan konsultasi teknik ini ke militer tersebut?
 
