@@ -1,4 +1,4 @@
-# 🛰️ ELTA Systems (IAI): Integrasi AI dan Dampaknya di Palestina
+### 🛰️ ELTA Systems (IAI): Integrasi AI dan Dampaknya di Palestina
 
 ## Inti Analisis
 **ELTA Systems**, divisi kunci dari Israel Aerospace Industries (IAI), berfungsi sebagai **produsen infrastruktur persepsi militer**: radar, sensor, dan sistem pengumpulan sinyal berskala besar. Dalam perang modern, kekuatan ELTA tidak terletak pada senjata, melainkan pada **kemampuan menentukan apa yang terlihat, kapan terlihat, dan bagaimana realitas medan dibingkai untuk pengambilan keputusan**. Di Palestina, peran ini memiliki konsekuensi langsung terhadap warga sipil.
