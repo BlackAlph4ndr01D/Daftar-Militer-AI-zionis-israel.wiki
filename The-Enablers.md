@@ -1,5 +1,5 @@
-# The Enablers  
-**Actors, Systems, and Structures That Make AI-Mediated Violence Possible**
+### The Enablers  **Actors, Systems, and Structures That Make AI-Mediated Violence Possible**
+
 
 ---
 
@@ -48,8 +48,8 @@ Secara praktis: **hilangnya agency manusia**
 | Aspek              | Detail Teknis                                                                 | Catatan Audit / Risiko Etis                                      |
 |---------------------|-------------------------------------------------------------------------------|------------------------------------------------------------------|
 | ⚙️ Peran            | - Komputasi skala besar <br> - Penyimpanan & analitik data <br> - Deployment edge AI | Infrastruktur inti yang memungkinkan operasi militer berbasis AI berjalan secara masif. |
-| 🏢 Ciri            
-➡️ **Autonomous kill-web tidak berjalan tanpa cloud & silicon.**
+| ➡️ **Autonomous kill-web tidak berjalan tanpa cloud & silicon.**
+            
 
 #### 3.2 Hardware tanpa Constraint Etis
 - GPU, FPGA, edge modules
@@ -96,8 +96,8 @@ Akibat:
 | Aspek                  | Detail Teknis                                               | Dampak Etis & Kemanusiaan                                   |
 |-------------------------|-------------------------------------------------------------|-------------------------------------------------------------|
 | 🛰️ Remote Warfare       | Operasi dilakukan jarak jauh melalui drone, sensor, dan AI. | Mengurangi keterlibatan langsung; keputusan jadi abstrak.    |
-| 💻 Keputusan Ber
-➡️ **AI memperlebar jarak tindakan–konsekuensi.**
+| ➡️ **AI memperlebar jarak tindakan–konsekuensi.**
+
 
 ---
 
@@ -130,3 +130,5 @@ Membongkar *The Enablers* bertujuan untuk:
 - mengembalikan tanggung jawab ke manusia
 - menghentikan mitos netralitas teknologi
 - mencegah masa depan kekerasan yang sepenuhnya terotomatisasi
+
+[[HOME]]
