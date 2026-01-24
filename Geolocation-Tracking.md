@@ -1,9 +1,6 @@
-## Geolocation Tracking  
-### Infrastruktur Pengawasan Spasial dalam Perang AI dan Konteks Palestina
+## Geolocation Tracking,  Infrastruktur Pengawasan Spasial dalam Perang AI dan Konteks Palestina
 
----
-
-## Ringkasan Eksekutif
+   
 
 **Geolocation Tracking** adalah teknologi inti dalam sistem pengawasan modern yang memungkinkan pelacakan posisi individu atau kelompok secara kontinu. Dalam konteks militer AI, teknologi ini tidak lagi berfungsi sebagai alat navigasi, melainkan sebagai **mekanisme seleksi target**, **kontrol populasi**, dan **penyusunan pola hidup ([[Pattern of Life Analysis]])**.  
 Di Palestina—khususnya Gaza dan Tepi Barat—geolocation tracking bertransformasi menjadi **alat kekuasaan struktural**, bukan sekadar instrumen teknis.
@@ -147,7 +144,7 @@ Tanpa verifikasi manusia mutlak dan akuntabilitas hukum,**shutdown sistem** buka
  
 ---
   
- [[ISR]]  [[Pattern of Life Analysis]] [[Digital Apartheid]] [[Algorithmic Warfare]] [[Autonomous Kill-Web]]
+ [[ISR]]  [[Pattern of Life Analysis]] [[Apartheid Digital]] [[Algorithmic Warfare]] [[Autonomous Kill-Web]]
   
   
   
