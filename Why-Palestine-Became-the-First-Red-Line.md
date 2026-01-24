@@ -1,4 +1,4 @@
-# From Gaza to Global AI Safety  
+## From Gaza to Global AI Safety  
 ### Why Palestine Became the First Red Line, Palestina menjadi garis merah pertama bukan karena dunia peduli, tetapi karena dunia melihat terlalu jelas apa yang terjadi jika tidak ada batas.
  
 Jika Gaza gagal menjadi peringatan,
