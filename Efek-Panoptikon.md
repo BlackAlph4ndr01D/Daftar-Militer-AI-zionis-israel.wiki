@@ -1,5 +1,5 @@
 ## Efek Panoptikon dalam Konteks Militer AI dan Palestina  
-### Integrasi Teknologi, Pengawasan Total, dan Kekerasan Struktural
+#### Integrasi Teknologi, Pengawasan Total, dan Kekerasan Struktural
 
 ---
 
