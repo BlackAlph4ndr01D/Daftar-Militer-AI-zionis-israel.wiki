@@ -1,6 +1,10 @@
 ## Data Starvation by Design
 Definisi: Kondisi di mana algoritma AI tidak menerima input data yang cukup atau seimbang untuk membuat keputusan yang akurat.
 
+# "Apa yang mereka uji coba di Gaza hari ini adalah prototipe dari entitas digital yang tidak akan bisa mereka kendalikan besok. Mereka sedang membangun monster yang suatu saat akan melihat penciptanya sebagai target berikutnya dalam algoritma pembersihan global."
+
+---
+
 1. Manipulasi Input (Input Hijacking)
 Skenario: Di area normal, AI menerima data dari berbagai sumber (Multi-modal).  Dengan memutus internet warga (Dark Zone), militer menciptakan kondisi Data Starvation terhadap input sipil. AI hanya diberikan satu jenis data: Sensor Militer.
 
