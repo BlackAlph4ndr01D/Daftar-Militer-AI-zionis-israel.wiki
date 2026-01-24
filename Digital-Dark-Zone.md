@@ -60,3 +60,39 @@ Tambahkan poin tentang **"[[Data Starvation]]"**:
 | 📡 Klasifikasi Objek | Dapat membedakan "Ponsel Sipil" vs "Radio Militer"         | Semua sinyal RF dianggap ancaman                           | Orang yang mencari sinyal internet dianggap kombatan          |
 | 📑 Akuntabilitas   | Log aktivitas tercatat di server global/cloud              | Black-Box Logging; data disimpan lokal/rahasia militer     | Jejak kejahatan perang digital terhapus otomatis             |
 | ⚡ Kecepatan Serangan | Terhambat oleh birokrasi verifikasi manusia                | Hyper-Speed Execution; serangan beruntun tanpa jeda        | Pemusnahan massal dalam waktu sangat singkat                 |
+
+---
+
+"Peta ini membuktikan bahwa AI tidak butuh menjadi pintar untuk membunuh; ia hanya butuh dibiarkan buta. Penghancuran internet di Gaza adalah tombol 'On' bagi mode halusinasi predator ini."
+
+# ⚠️ Struktur Malfungsi Sistem AI Militer
+
+| Lapisan Sistem | Proses Teknis                                   | Titik Malfungsi / Risiko |
+|----------------|-------------------------------------------------|---------------------------|
+| 🅰️ Input Layer (Data Starvation) | - Sensor militer: drone, thermal <br> - Data sipil (GPS, WhatsApp, sosial) diblokir (BLACKOUT) | Hilangnya data sipil → sistem hanya melihat sisi militer |
+| 🅱️ Processing Layer (Hallucination Phase) | - Algoritma interpolasi menebak data <br> - Statistical hallucination <br> - Confidence level dibulatkan | Kesalahan prediksi diperkuat; probabilitas dianggap kebenaran |
+| 🅲 Decision Layer (The Predator Mode) | - Mode Online: 60% → Hold/Human Verify <br> - Mode Dark Zone: 60% → AI Autopush “Liar” <br> - Autonomous Target Acquisition | Ilusi human-in-the-loop; keputusan otomatis tanpa verifikasi |
+| 🅳 Execution (Kinetic Strike) | - Strike Authorized <br> - Digital Evidence Erasure | Serangan dilakukan; jejak digital dihapus → akuntabilitas hilang |
+
+### penjelasan tabel  :
+
+ 1: Kegagalan Gerbang Logika (The Logic Gate)
+Malfungsi: Saat internet mati, AI kehilangan "Counter-Data" (data pembanding dari warga sipil).
+
+Status "Liar": AI tidak lagi memiliki filter untuk membedakan antara "Anak-anak yang lari" dengan "Kombatan yang bergerak cepat" karena resolusi data menurun drastis tanpa dukungan jaringan darat.
+
+  2: Fase Halusinasi Statistik
+Malfungsi: Sistem diprogram untuk tidak boleh "Idle" (diam). Jika data hilang, ia dipaksa melakukan interpolasi (menebak).
+
+Status "Liar": AI menciptakan "Target Hantu". Ia melihat pola di mana sebenarnya tidak ada apa-apa, lalu membulatkan tingkat keyakinannya (Confidence Level) dari 40% menjadi 90% hanya untuk memenuhi kuota target.
+
+  3: Autopush Predator (Predator Mode)
+Malfungsi: Dalam kondisi normal, manusia harus menekan tombol "Yes". Dalam Dark Zone, sistem beralih ke protokol Time-Critical.
+
+Status "Liar": AI melewati otorisasi manusia. Ini adalah titik di mana sistem benar-benar menjadi otonom sepenuhnya. Inilah alasan utama infrastruktur dihancurkan: untuk melegalkan mode ini.
+
+  4: Penghapusan Bukti (Evidence Erasure)
+Malfungsi: Log serangan tidak bisa dikirim ke server pusat secara real-time karena blackout.
+
+Status "Liar": Data eksekusi disimpan di memori lokal yang bisa dihapus atau dimodifikasi sebelum koneksi pulih. Kejahatan perang digital menjadi tidak terlacak.
+
