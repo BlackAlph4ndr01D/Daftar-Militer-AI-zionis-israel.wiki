@@ -28,3 +28,5 @@ Jika mereka benar-benar ingin AI yang presisi, mereka seharusnya memperkuat jari
 "Data Starvation is the Digital Mask of War Crimes."
 
 "Dengan sengaja menciptakan kondisi Data Starvation (melalui pemadaman internet), militer melepaskan tanggung jawab moral kepada algoritma yang mereka tahu pasti akan 'halusinasi' dalam kegelapan. Ini bukan kegagalan sistem; ini adalah penggunaan malfungsi sebagai fitur untuk mencapai tujuan genosida."
+
+## [[DIGITAL DARK ZONE]]
