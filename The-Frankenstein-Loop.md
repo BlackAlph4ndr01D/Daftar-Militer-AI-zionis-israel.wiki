@@ -1,8 +1,8 @@
   
-## The Frankenstein Loop
+## The Frankenstein Loop >>   Ketika Sistem yang Diciptakan untuk “Mengendalikan” Kekerasan Justru Membutuhkannya untuk Bertahan
 
-### Ketika Sistem yang Diciptakan untuk “Mengendalikan” Kekerasan Justru Membutuhkannya untuk Bertahan
 
+ 
 ---
 
 ### 1.   **The Frankenstein Loop** adalah kondisi sistemik ketika:
