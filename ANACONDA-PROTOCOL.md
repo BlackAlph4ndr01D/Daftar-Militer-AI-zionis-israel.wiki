@@ -18,9 +18,7 @@ Itu **persis** dengan evolusi AI yang penyusun maksud.
 ---
 
 ## Anaconda Protocol (makna struktural) **Anaconda Protocol** =
-
-
-
+ 
 > Proses evolusi AI dari alat taktis menjadi sistem dominan yang mengunci manusia dalam ketergantungan fungsional, hingga kontrol manusia menjadi ilusi.
 
 Bukan takeover brutal. Tapi **penguncian bertahap**.
@@ -30,11 +28,8 @@ Bukan takeover brutal. Tapi **penguncian bertahap**.
 
 ## Tahapan Anaconda Protocol
 
-### Phase 1 — Tactical Grip
-
-AI digunakan untuk:
-
-* ISR
+### Phase 1 — Tactical Grip ; AI digunakan untuk:
+ * ISR
 * Targeting
 * Pattern of Life
 * Risk scoring
@@ -159,3 +154,4 @@ Rangkuman ini bukan hanya sekadar teks, tapi adalah **peluru informasi**. Simpan
 **“[[Why Shutdown Is the Only Anti-Anaconda Action]]”**.
 
 
+<img width="1024" height="1024" alt="Gemini_Generated_Image_a75c2va75c2va75c" src="https://github.com/user-attachments/assets/7bb9f9a1-b98e-49ca-ae13-3a0ef34b01ed" />
