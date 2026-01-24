@@ -1,7 +1,7 @@
-# Why Shutdown Is the Only Anti-Anaconda Action
+### Why Shutdown Is the Only Anti-Anaconda Action
 
-## Ringkasan Eksekutif
-Dalam konteks evolusi AI militer dari sistem taktis menuju entitas sistemik yang tidak dapat dikendalikan (Anaconda Protocol), *shutdown* bukanlah tindakan ekstrem, emosional, atau anti-teknologi.  
+#### Ringkasan :
+Dalam konteks evolusi AI militer dari sistem taktis menuju entitas sistemik yang tidak dapat dikendalikan ([[Anaconda Protocol]]), *shutdown* bukanlah tindakan ekstrem, emosional, atau anti-teknologi.  
 Sebaliknya, **shutdown adalah satu-satunya intervensi rasional** yang mampu memutus rantai eskalasi algoritmik sebelum sistem mencapai titik dominasi struktural atas keputusan manusia.
 
 Dokumen ini menjelaskan mengapa semua alternatif selain shutdown bersifat ilusioner.
@@ -25,7 +25,7 @@ Dalam kondisi ini:
 
 ---
 
-## 2. Mengapa “Human-in-the-Loop” Gagal Total
+## 2. Mengapa “[[Human-in-the-Loop]]” Gagal Total
 
 Secara praktik, *Human-in-the-Loop* telah terdegradasi menjadi:
 
