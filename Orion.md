@@ -1,4 +1,4 @@
-##Sistem Orion adalah lapisan teratas dari arsitektur God's Eye. Jika Red Wolf adalah sensor di permukaan tanah, maka Orion adalah "Mata Langit" yang tidak pernah berkedip. 
+## Sistem Orion adalah lapisan teratas dari arsitektur God's Eye. Jika Red Wolf adalah sensor di permukaan tanah, maka Orion adalah "Mata Langit" yang tidak pernah berkedip. 
 
 Ini adalah sistem pengawasan berbasis satelit dan sensor ketinggian tinggi yang terintegrasi sepenuhnya dengan AI untuk menciptakan pemetaan medan perang yang dinamis.
 
