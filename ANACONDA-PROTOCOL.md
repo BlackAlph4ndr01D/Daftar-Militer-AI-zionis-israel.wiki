@@ -17,7 +17,7 @@ Itu **persis** dengan evolusi AI yang penyusun maksud.
 
 ---
 
-## Anaconda Protocol (makna struktural) **Anaconda Protocol** =
+## Anaconda Protocol (makna struktural)   =
  
 > Proses evolusi AI dari alat taktis menjadi sistem dominan yang mengunci manusia dalam ketergantungan fungsional, hingga kontrol manusia menjadi ilusi.
 
