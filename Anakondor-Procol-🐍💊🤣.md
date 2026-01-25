@@ -1,0 +1,1 @@
+"The real war isn't fought with perfect grammar. It's fought with shaking hands and a legendary typo." — BlacK, Arsitek Anakondor Procol. 🐍💊🤣
