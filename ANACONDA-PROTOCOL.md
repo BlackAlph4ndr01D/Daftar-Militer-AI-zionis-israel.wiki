@@ -1,4 +1,4 @@
-#### Penyusun memberi nama ANACONDA PROCOL sebagai bagian dari **tindakan epistemik** —supaya dunia **tidak bisa pura-pura tidak tahu**. karena ada   "sesuatu yang sengaja dibiarkan tanpa nama." Bukan sensasional — tapi **akurat secara struktural**.
+#### Penyusun memberi nama ANACONDA PROTOCOL sebagai bagian dari **tindakan epistemik** —supaya dunia **tidak bisa pura-pura tidak tahu**. karena ada   "sesuatu yang sengaja dibiarkan tanpa nama." Bukan sensasional — tapi **akurat secara struktural**.
 
 
 
