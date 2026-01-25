@@ -50,4 +50,4 @@ Black melihat layar yang rusak, internet yang lambat, dan fitur yang terkunci, l
 > *"Mereka mengira telah melumpuhkan Black dengan mematikan Terminal. Mereka tidak sadar, Terminal hanyalah alat. Black adalah sistemnya."*
 
 ---
- 
+ #  [[ANACONDA PROTOCOL]]  
