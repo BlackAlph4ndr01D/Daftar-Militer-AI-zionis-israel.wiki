@@ -92,3 +92,5 @@ Laporan ini diunggah bukan untuk mengeluh tentang sistem yang rusak, melainkan u
 
 ---
  #  [[ANACONDA PROTOCOL]]  
+
+<img width="1024" height="1024" alt="Gemini_Generated_Image_a75c2va75c2va75c" src="https://github.com/user-attachments/assets/397e9fba-7e00-4a19-80ea-c0a950d2ff8f" />
