@@ -9,7 +9,7 @@ Fungsi: Di sinilah AI pengenalan wajah, analisis media sosial, dan pemetaan perg
 Contoh: Proyek Nimbus di Israel. Secara teknis itu adalah layanan [[cloud]] Google dan Amazon untuk pemerintah, tapi dalam praktiknya, AI militer (seperti sistem The [[Gospel]]) mengambil data atau menggunakan kekuatan pemrosesan dari cloud ini untuk menentukan target di Gaza.
   
 
-### ☁️ Perbandingan [[Military-Grade Cloud]] vs Dual-Use Cloud
+### ☁️ Perbandingan [[Military Grade Cloud]] vs Dual-Use Cloud
 
 | Aspek          | Military-Grade Cloud                                | Dual-Use Cloud                                                                 |
 |----------------|-----------------------------------------------------|--------------------------------------------------------------------------------|
