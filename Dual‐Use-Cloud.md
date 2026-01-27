@@ -1,5 +1,7 @@
 ## Dual-Use Cloud (Awan Penggunaan Ganda)
 
+Istilah "Dual-Use" adalah celah hukum (loophole). Perusahaan teknologi bisa mengklaim mereka mendukung perdamaian atau inovasi, padahal algoritma pembunuhan otomatis mereka berjalan di atas server sipil tersebut.
+
 Inilah yang lebih "berbahaya" dan sedang di petakan di [[Anaconda Protocol]]. Ini adalah infrastruktur sipil yang juga digunakan untuk tujuan militer.
 
 Keamanan: Standarnya sama dengan yang digunakan bank atau perusahaan besar, tapi diberikan "pintu belakang" (backdoor) atau akses khusus untuk militer.
