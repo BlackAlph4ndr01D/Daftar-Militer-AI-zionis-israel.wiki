@@ -55,7 +55,7 @@
 ---
 # ⚔️ Perbandingan Morpheus Socmed vs Morpheus Lockheed (5G.MIL)
 
-| Fitur        | Morpheus Socmed                                | Morpheus Lockheed (5G.MIL)                      |
+| Fitur        | Morpheus Socmed                                | [[Morpheus & Lockheed Israel]] (5G.MIL)                      |
 |--------------|------------------------------------------------|-------------------------------------------------|
 | 📥 Input Data | Teks, Gambar, Video Publik                     | Sinyal Radio, Biometrik, Satelit, Radar         |
 | 📤 Output     | Konten kreatif / Jawaban chat                  | Koordinat target / Perintah serangan            |
