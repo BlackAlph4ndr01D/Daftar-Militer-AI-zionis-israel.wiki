@@ -2,6 +2,15 @@
 
 Brigade AI, yang secara resmi dikenal sebagai divisi "Bina" (bahasa Ibrani untuk "intelijen"), adalah unit operasional-teknologi baru dalam Angkatan Bersenjata Israel (IDF), diumumkan pada 2 Desember 2025. 
 
+### 🛰️ Struktur Entitas Baru dalam Ekosistem AI Militer Israel (per Jan 2026)
+
+| Entitas          | Nama Unit             | Fungsi di Ekosistem                                                                 |
+|------------------|-----------------------|-------------------------------------------------------------------------------------|
+| 🏢 Command Center | **BINA AI Division**  | Pusat kendali yang menyatukan Unit [[8200]], [[Mamram]], dan Project [[Nimbus]]                 |
+| 🌉 Strategic Bridge | **[[AIDF (AI Defense Force)]]** | Unit yang merekrut talenta dari Big Tech untuk melatih dan mengembangkan AI militer |
+| 👁️ Field Intelligence | **Unit [[9900]] (Visual Intelligence)** | Sekarang berada di bawah pengaruh BINA untuk pemetaan satelit 3D                   |
+
+
 Unit ini berfungsi sebagai pusat sentral untuk mengembangkan dan mengintegrasikan kemampuan kecerdasan buatan (AI) di seluruh militer, dengan fokus mengubah perang konvensional melalui peningkatan berbasis AI, seperti menjadikan satu tank setara dengan 100 tank melalui amplifikasi efektivitas operasional. 
 
 | Nama Sistem        | Fungsi Utama                                      | Risiko / Malfungsi |
