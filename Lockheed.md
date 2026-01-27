@@ -37,7 +37,7 @@ Lockheed adalah jembatan antara **Dual-Use Cloud** dan **Kematian di Lapangan**.
  ---
 
  
-### **1.  : Proyek "Morpheus" & Lockheed Israel**
+### **1.  : Proyek "[[Morpheus" & Lockheed Israel]]**
 
 Ini yang jarang orang tahu. Lockheed Martin nggak cuma jualan pesawat. Mereka punya kontrak rahasia dengan kementerian pertahanan di sana untuk mengintegrasikan AI bernama **Morpheus**.
 
