@@ -8,7 +8,7 @@ Tujuan: Menyatukan data dari ribuan sensor (drone, satelit, kamera CCTV, hingga 
 
 Kemampuan  : Jika [[Morpheus]] Socmed cuma bisa memprediksi video apa yang bakal viral, Morpheus Lockheed memprediksi "Target Koordinat". Ia bisa mendeteksi pola anomali—misalnya, jika 10 HP tiba-tiba mati secara bersamaan di satu area, Morpheus Militer akan menyimpulkan itu sebagai "persiapan serangan" dan otomatis menggerakkan drone pengintai ke sana.
 ---
-### ⚔️ Perbandingan [[Morpheus]] Socmed vs Morpheus Lockheed (5G.MIL)
+### ⚔️ Perbandingan [[Morpheus  Socmed]] vs Morpheus Lockheed (5G.MIL)
 
 | Fitur        | Morpheus Socmed                                | Morpheus Lockheed (5G.MIL)                      |
 |--------------|------------------------------------------------|-------------------------------------------------|
