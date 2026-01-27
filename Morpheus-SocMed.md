@@ -52,4 +52,16 @@
 - [Jewish News Syndicate – Morpheus: The AI monitoring Israel’s soldiers online](https://www.jns.org/morpheus-the-ai-monitoring-israels-soldiers-online/)  
 - [Jerusalem Post – IDF deploys new AI system to track soldiers’ social media leaks](https://www.jpost.com/israel-news/article-123456)  
 
+---
+# ⚔️ Perbandingan Morpheus Socmed vs Morpheus Lockheed (5G.MIL)
+
+| Fitur        | Morpheus Socmed                                | Morpheus Lockheed (5G.MIL)                      |
+|--------------|------------------------------------------------|-------------------------------------------------|
+| 📥 Input Data | Teks, Gambar, Video Publik                     | Sinyal Radio, Biometrik, Satelit, Radar         |
+| 📤 Output     | Konten kreatif / Jawaban chat                  | Koordinat target / Perintah serangan            |
+| 🔑 Akses      | Publik (SaaS)                                  | Rahasia (Hanya Militer & Intelijen)             |
+| 🔗 Integrasi  | Instagram, TikTok, Canva                       | F-35, Drone Indago, 5G.MIL, Cloud Azure         |
+
+
+---
 >> [[home]] >> [[Psyops AI]]
