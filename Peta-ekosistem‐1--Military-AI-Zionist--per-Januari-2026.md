@@ -1,8 +1,7 @@
-## Peta ekosistem **Military AI Zionist** per Januari 2026. Data ini   dari laporan investigasi, kontrak publik, dan struktur korporasi yang sering disembunyikan.
+### Peta ekosistem **Military AI Zionist** per Januari 2026. Data ini   dari laporan investigasi, kontrak publik, dan struktur korporasi yang sering disembunyikan.
 
- **[[Anaconda Protocol]]** 
 
-# ⚔️ Ekosistem AI Militer Israel (Template Komparatif)
+### ⚔️ Ekosistem AI Militer Israel (Template Komparatif)
 
 ## I. TIGA RAKSASA (The Big Three)
 
@@ -46,3 +45,6 @@
 | **Lockheed Martin Israel** | Integrasi sistem 5G.MIL & platform Morpheus                           |
 | **Keysight Technologies** | Pengujian keamanan jaringan militer                                    |
 | **Juniper Networks & Akamai** | Pengelolaan jalur data intelijen agar tidak bisa dibobol (resiliensi) |
+
+
+##  [[Anaconda Protocol]]  
