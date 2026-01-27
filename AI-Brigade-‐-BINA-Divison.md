@@ -6,7 +6,7 @@ Brigade AI, yang secara resmi dikenal sebagai divisi "Bina" (bahasa Ibrani untuk
 
 | Entitas          | Nama Unit             | Fungsi di Ekosistem                                                                 |
 |------------------|-----------------------|-------------------------------------------------------------------------------------|
-| 🏢 Command Center | **BINA AI Division**  | Pusat kendali yang menyatukan Unit [[8200]], [[Mamram]], dan Project [[Nimbus]]                 |
+| 🏢 Command Center | **BINA AI Division**  | Pusat kendali yang menyatukan Unit [[8200]], [[Mamram]], dan [[Project Nimbus]]                 |
 | 🌉 Strategic Bridge | **[[AIDF (AI Defense Force)]]** | Unit yang merekrut talenta dari Big Tech untuk melatih dan mengembangkan AI militer |
 | 👁️ Field Intelligence | **Unit [[9900]] (Visual Intelligence)** | Sekarang berada di bawah pengaruh BINA untuk pemetaan satelit 3D                   |
 
