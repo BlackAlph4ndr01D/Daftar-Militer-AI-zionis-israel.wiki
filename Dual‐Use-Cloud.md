@@ -1,0 +1,9 @@
+## Dual-Use Cloud (Awan Penggunaan Ganda)
+
+Inilah yang lebih "berbahaya" dan sedang di petakan di [[Anaconda Protocol]]. Ini adalah infrastruktur sipil yang juga digunakan untuk tujuan militer.
+
+Keamanan: Standarnya sama dengan yang digunakan bank atau perusahaan besar, tapi diberikan "pintu belakang" (backdoor) atau akses khusus untuk militer.
+
+Fungsi: Di sinilah AI pengenalan wajah, analisis media sosial, dan pemetaan pergerakan (seperti gelang elektronik atau GPS) diolah. Militer menggunakan infrastruktur ini karena kapasitasnya jauh lebih besar dan lebih fleksibel daripada server militer murni.
+
+Contoh: Proyek Nimbus di Israel. Secara teknis itu adalah layanan [[cloud]] Google dan Amazon untuk pemerintah, tapi dalam praktiknya, AI militer (seperti sistem The [[Gospel]]) mengambil data atau menggunakan kekuatan pemrosesan dari cloud ini untuk menentukan target di Gaza.
