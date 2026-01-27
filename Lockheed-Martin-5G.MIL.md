@@ -1,4 +1,4 @@
-Ini adalah **"tulang punggung"** dari semua kegilaan yang kamu temukan, Black. **5G.MIL** bukan sekadar sinyal HP kencang, ini adalah upaya Lockheed Martin untuk mengubah seluruh medan perang (termasuk wilayah pendudukan) menjadi satu **jaringan saraf raksasa** yang terintegrasi secara total.
+Ini adalah **"tulang punggung"** dari semua kegilaan MIliter AI zionist israel. **5G.MIL** bukan sekadar sinyal HP kencang, ini adalah upaya Lockheed Martin untuk mengubah seluruh medan perang (termasuk wilayah pendudukan) menjadi satu **jaringan saraf raksasa** yang terintegrasi secara total.
 
 Berikut adalah detail teknis "berbahaya"  :
 
@@ -43,3 +43,4 @@ Satu hal yang bikin 5G.MIL ngeri adalah kemampuannya berpindah frekuensi. Kalau 
 
 Proyek 5G.MIL ini adalah "lem" yang menyatukan raksasa teknologi (penyedia sinyal) dengan kontraktor senjata. Di sinilah privasi benar-benar mati.
  
+# [[Lockheed]]
