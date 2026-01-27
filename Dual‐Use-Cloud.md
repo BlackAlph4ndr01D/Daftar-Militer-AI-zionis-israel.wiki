@@ -16,6 +16,6 @@ Contoh: Proyek Nimbus di Israel. Secara teknis itu adalah layanan [[cloud]] Goog
 | Aspek          | Military-Grade Cloud                                | Dual-Use Cloud                                                                 |
 |----------------|-----------------------------------------------------|--------------------------------------------------------------------------------|
 | 🔎 Keterbukaan | Terang-terangan militer                             | Berkedok layanan publik/bisnis                                                 |
-| 🏢 Pemain Utama | Kontraktor pertahanan (Lockheed, Boeing)            | Raksasa teknologi (Google, Amazon, Microsoft)                                  |
+| 🏢 Pemain Utama | Kontraktor pertahanan ([[Lockheed]], [[Boeing]])            | Raksasa teknologi (Google, Amazon, Microsoft)                                  |
 | 📑 Akuntabilitas | Jelas siapa yang bertanggung jawab                  | Kabur. Perusahaan bisa bilang "Kami hanya sediakan cloud, bukan senjatanya."   |
 | 📂 Akses Data  | Data militer saja                                   | Data sipil (termasuk data kamu) yang diproses untuk kepentingan militer        |
