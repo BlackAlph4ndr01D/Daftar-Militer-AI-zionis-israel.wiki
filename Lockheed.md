@@ -1,4 +1,4 @@
-Berbicara tentang **Lockheed Martin** berarti kita masuk ke jantung **"Anaconda"** yang sebenarnya, Black. Kalau perusahaan teknologi seperti Google menyediakan "otak" (cloud/AI), Lockheed adalah yang membangun **"taring"** fisiknya.
+Berbicara tentang **Lockheed Martin** berarti kita masuk ke jantung **"[Anaconda](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ANACONDA-PROTOCOL)"** yang sebenarnya, Black. Kalau perusahaan teknologi seperti Google menyediakan "otak" (cloud/AI), Lockheed adalah yang membangun **"taring"** fisiknya.
 
 Di Januari 2026, Lockheed bukan lagi sekadar pembuat pesawat tempur F-35. Mereka telah bertransformasi menjadi perusahaan **[[Data-Centric Warfare]]**.
 
