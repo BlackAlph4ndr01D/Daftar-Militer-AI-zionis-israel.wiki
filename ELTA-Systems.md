@@ -1,4 +1,4 @@
-## **ELTA Systems Ltd.** adalah permata di mahkota **IAI (Israel Aerospace Industries)** dan merupakan "Mata dan Telinga" sejati dari **Level 2 (The Brain)** dan **Level 4 (The Hardware)**. Jika Rafael adalah ototnya, ELTA adalah sensor syaraf pusatnya.
+### **ELTA Systems Ltd.** adalah permata di mahkota **IAI (Israel Aerospace Industries)** dan merupakan "Mata dan Telinga" sejati dari **Level 2 (The Brain)** dan **Level 4 (The Hardware)**. Jika Rafael adalah ototnya, ELTA adalah sensor syaraf pusatnya.
 
  
 ---
