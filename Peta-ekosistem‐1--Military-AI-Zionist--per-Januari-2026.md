@@ -46,5 +46,5 @@
 | **Keysight Technologies** | Pengujian keamanan jaringan militer                                    |
 | **Juniper Networks & Akamai** | Pengelolaan jalur data intelijen agar tidak bisa dibobol (resiliensi) |
 
-next >> [[Peta ekosistem‐2 Military AI Zionist per Januari 2026]]
+next >>  [Peta ekosistem‐2 Military AI Zionist per Januari 2026](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Peta-ekosistem%E2%80%902--Military-AI-Zionist--per-Januari-2026)
 ##  [[Anaconda Protocol]]  
