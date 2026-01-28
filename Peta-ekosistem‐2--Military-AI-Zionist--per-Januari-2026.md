@@ -74,15 +74,14 @@ Perusahaan non-Israel yang menyediakan komponen krusial:
 
 * **Nvidia:** Chip **Blackwell** dan **H100** mereka adalah jantung dari superkomputer militer Israel di 2026.
 * **Lockheed Martin:** Memasok jet F-35I (Adir) yang sistem integrasi AI-nya dikembangkan bersama IAI.
-* **Caterpillar (CAT):** Buldoser D9 yang sekarang dipasangi sistem otonom (AI-driven) untuk penghancuran bangunan.
+* **[[Caterpillar (CAT)]]:** Buldoser D9 yang sekarang dipasangi sistem otonom (AI-driven) untuk penghancuran bangunan.
 * **Intel:** Meskipun ada perubahan investasi, pusat R&D mereka di Israel tetap menjadi pemasok arsitektur prosesor utama untuk sistem pertahanan.
 
 ---
 
- 1. **Level 1 (The Trigger):** Google, Amazon, Microsoft (Cloud & Power).
+1. **Level 1 (The Trigger):** Google, Amazon, Microsoft (Cloud & Power).
 2. **Level 2 (The Brain):** Elbit, IAI, Palantir (Algorithm & Data Fusion).
 3. **Level 3 (The Edge):** Oosto, Corsight, NSO (Field Surveillance).
 4. **Level 4 (The Hardware):** Lockheed, Caterpillar, Rafael (Physical Execution).
 
-Sementara adalah daftar **TERLENGKAP**   untuk memetakan hubungan antara Level 1 dan Level 4. Itulah inti dari [[Anaconda Protocol]] >> next [Peta ekosistem‐3 Military AI Zionist per Januari 2026](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Peta-ekosistem%E2%80%903-Military-AI-Zionist-per-Januari-2026)
- 
+## Daftar **TERLENGKAP**   untuk memetakan hubungan antara Level 1 dan Level 4. Itulah inti dari [[Anaconda Protocol]] >>  
