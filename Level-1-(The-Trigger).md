@@ -1,4 +1,4 @@
-[ENTITY PROFILE: LEVEL 1 - THE TRIGGER]
+## [ENTITY PROFILE: LEVEL 1 - THE TRIGGER]
 Role in Ecosystem: Infrastruktur Komputasi, Hosting Dataset, & Power Supply. Entities: Google (Project Nimbus), Amazon (AWS), Microsoft (Azure).
 
 1. Cloud Hosting: The "Digital Safe-House"
