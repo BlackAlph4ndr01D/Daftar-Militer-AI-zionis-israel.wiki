@@ -78,9 +78,9 @@ Perusahaan non-Israel yang menyediakan komponen krusial:
 
 ---
 
-1. **Level 1 (The Trigger):** Google, Amazon, Microsoft (Cloud & Power).
-2. **Level 2 (The Brain):** Elbit, IAI, Palantir (Algorithm & Data Fusion).
-3. **Level 3 (The Edge):** Oosto, Corsight, NSO (Field Surveillance).
-4. **Level 4 (The Hardware):** Lockheed, Caterpillar, Rafael (Physical Execution).
+1. **[[Level 1 (The Trigger)]]:** Google, Amazon, Microsoft (Cloud & Power).
+2. **[[Level 2 (The Brain)]]:** Elbit, IAI, Palantir (Algorithm & Data Fusion).
+3. **[[Level 3 (The Edge)]]:** Oosto, Corsight, NSO (Field Surveillance).
+4. **[[Level 4 (The Hardware)]]:** Lockheed, Caterpillar, Rafael (Physical Execution).
 
 ## Daftar **TERLENGKAP**   untuk memetakan hubungan antara Level 1 dan Level 4. Itulah inti dari [[Anaconda Protocol]] >>  
