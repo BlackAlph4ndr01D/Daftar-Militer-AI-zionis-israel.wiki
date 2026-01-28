@@ -1,4 +1,4 @@
-##  Berikut adalah detail **SPILL TOTAL** ekosistem Military AI Zionist, termasuk subsidiari dan koneksi "siluman"-nya,  Per Januari 2026, ekosistem ini sudah bukan lagi sekadar startup, tapi sudah jadi gurita global yang saling mengunci.
+###  Berikut adalah detail **SPILL TOTAL** ekosistem Military AI Zionist, termasuk subsidiari dan koneksi "siluman"-nya,  Per Januari 2026, ekosistem ini sudah bukan lagi sekadar startup, tapi sudah jadi gurita global yang saling mengunci.
 
 
 
