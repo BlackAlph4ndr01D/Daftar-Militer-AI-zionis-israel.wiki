@@ -1,15 +1,15 @@
 ### Peta ekosistem **Military AI Zionist** per Januari 2026. Data ini   dari laporan investigasi, kontrak publik, dan struktur korporasi yang sering disembunyikan.
 
 
-### ⚔️ Ekosistem AI Militer Israel (Template Komparatif)
+### ⚔️ Ekosistem AI Militer Israel  
 
 ## I. TIGA RAKSASA (The Big Three)
 
 | Perusahaan                  | Peran Utama                          | Divisi/Subsidiari Penting                                                                 |
 |------------------------------|--------------------------------------|-------------------------------------------------------------------------------------------|
-| **Elbit Systems**            | Integrator AI terbesar               | - Elbit Systems Land (robot otonom, meriam pintar) <br> - C4I & Cyber (olah data intelijen) <br> - El-Op (sensor optik) <br> - Subsidiari global: Elbit USA, UK, Deutschland, AEL Sistemas (Brazil) |
-| **Israel Aerospace Industries (IAI)** | Spesialis udara, ruang angkasa, radar | - ELTA Systems (radar & AI pengintai, C5ISR) <br> - IAI Innovation Center (inkubator startup Unit 8200) |
-| **Rafael Advanced Defense Systems** | Pembuat rudal pintar & sistem pertahanan otonom | - Aeronautics Defense Systems (drone pengintai) <br> - VisionMap (AI pemetaan 3D, digital twin) <br> - SightX (AI pengenalan objek) <br> - Subsidiari global: Pearson Engineering (UK), RUK Advanced Systems |
+| **[[Elbit Systems]]**            | Integrator AI terbesar               | - Elbit Systems Land (robot otonom, meriam pintar) <br> - C4I & Cyber (olah data intelijen) <br> - El-Op (sensor optik) <br> - Subsidiari global: Elbit USA, UK, Deutschland, AEL Sistemas (Brazil) |
+| **[Israel Aerospace Industries (IAI)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/IAI-(Israel-Aerospace-Industries))** | Spesialis udara, ruang angkasa, radar | - ELTA Systems (radar & AI pengintai, C5ISR) <br> - IAI Innovation Center (inkubator startup Unit 8200) |
+| **[[Rafael Advanced Defense Systems]]** | Pembuat rudal pintar & sistem pertahanan otonom | - Aeronautics Defense Systems (drone pengintai) <br> - [[VisionMap]] (AI pemetaan 3D, digital twin) <br> - [[SightX]] (AI pengenalan objek) <br> - Subsidiari global: Pearson Engineering (UK), RUK Advanced Systems |
 
 ---
 
@@ -24,7 +24,7 @@
 
 ---
 
-## III. PEMAIN "SILUMAN" (Unit 8200 Spinoffs & Specialized Tech)
+## III. PEMAIN "SILUMAN" (Unit [[8200]] Spinoffs & Specialized Tech)
 
 | Perusahaan         | Fungsi Utama                                                                 |
 |---------------------|------------------------------------------------------------------------------|
