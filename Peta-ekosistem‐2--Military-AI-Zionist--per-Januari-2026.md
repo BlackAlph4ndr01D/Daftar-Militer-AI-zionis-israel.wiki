@@ -8,17 +8,16 @@
 
 Ini adalah "Big Three" yang memproduksi hardware tempur berotak AI.
 
-### **1. ELBIT SYSTEMS (The Global Giant)**
-
-* **Pusat:** Haifa, Israel.
-* **Sub-Perusahaan Utama:**
+### **1. ELBIT SYSTEMS (The Global Giant)**  **Pusat:** Haifa 
+ 
+  **Sub-Perusahaan Utama:**
 * **Elbit Systems Land:** Pembuat robot tempur otonom dan sistem **Iron Fist** (APS).
 * **Elbit Systems C4I & Cyber:** Divisi yang mengolah "big data" intelijen lapangan.
 * **El-Op:** Spesialis sensor optik dan laser (pemasok sensor untuk drone dan satelit).
 * **Elisra:** Divisi peperangan elektronik (Electronic Warfare).
 
 
-* **Koneksi Internasional (Update 2026):**
+ >> **Koneksi Internasional (Update 2026):**
 * **Elbit Systems of America:** (Texas, AS) – Mengelola kontrak Pentagon.
 * **Elbit Systems UK:** Mengoperasikan pabrik drone di Inggris (sering jadi target protes).
 * **OIP Sensor Systems:** (Belgia) – Perusahaan sensor yang diakuisisi Elbit.
@@ -52,19 +51,19 @@ Ini adalah "Big Three" yang memproduksi hardware tempur berotak AI.
 Tanpa mereka, algoritma "The Gospel" atau "Lavender" tidak punya tenaga.
 
 * **Google & Amazon (Project Nimbus):** Kontrak **$1.2 Miliar** untuk menyediakan infrastruktur Cloud di mana AI militer dijalankan. Laporan terbaru (Januari 2026) menyebutkan mereka dilarang memutus layanan meskipun ada pelanggaran HAM.
-* **Palantir Technologies:** Menyediakan platform **AIP** yang digunakan IDF untuk memproses data dari Tepi Barat menjadi "Target List".
+* **Palantir Technologies:** Menyediakan platform **[[AIP]]** yang digunakan IDF untuk memproses data dari Tepi Barat menjadi "Target List".
 * **Microsoft (Azure):** Meluncurkan kampanye "No Azure for Apartheid" karena keterlibatan server mereka dalam penyimpanan data biometrik massal.
 
 ---
 
-## **III. UNIT 8200 SPINOFFS (The Surveillance Specialists)**
+## **III. UNIT [[8200]] SPINOFFS (The Surveillance Specialists)**
 
 Perusahaan yang didirikan oleh mantan intelijen elit (Unit 8200) untuk pengawasan warga sipil.
 
 * **NSO Group:** (Pegasus Spyware) – Masih aktif meskipun sering diblacklist.
 * **Oosto (Dulu AnyVision):** AI pengenalan wajah paling agresif di *checkpoint* Tepi Barat.
 * **Corsight AI:** Anak perusahaan dari grup Cortica; spesialis pengenalan wajah dalam kondisi minim cahaya atau tertutup masker.
-* **Cellebrite:** Spesialis pembobol data HP (sering dipakai polisi dan militer global).
+* **[[Cellebrite]]:** Spesialis pembobol data HP (sering dipakai polisi dan militer global).
 
 ---
 
@@ -72,8 +71,8 @@ Perusahaan yang didirikan oleh mantan intelijen elit (Unit 8200) untuk pengawasa
 
 Perusahaan non-Israel yang menyediakan komponen krusial:
 
-* **Nvidia:** Chip **Blackwell** dan **H100** mereka adalah jantung dari superkomputer militer Israel di 2026.
-* **Lockheed Martin:** Memasok jet F-35I (Adir) yang sistem integrasi AI-nya dikembangkan bersama IAI.
+* **Nvidia:** Chip **[[Blackwell]]** dan **[[H100]]** mereka adalah jantung dari superkomputer militer Israel di 2026.
+* **[Lockheed Martin](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Lockheed):** Memasok jet F-35I (Adir) yang sistem integrasi AI-nya dikembangkan bersama IAI.
 * **[[Caterpillar (CAT)]]:** Buldoser D9 yang sekarang dipasangi sistem otonom (AI-driven) untuk penghancuran bangunan.
 * **Intel:** Meskipun ada perubahan investasi, pusat R&D mereka di Israel tetap menjadi pemasok arsitektur prosesor utama untuk sistem pertahanan.
 
