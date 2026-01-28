@@ -27,20 +27,20 @@ Ini adalah "Big Three" yang memproduksi hardware tempur berotak AI.
 
 ### **2. ISRAEL AEROSPACE INDUSTRIES (IAI)**
 
-* **Status:** Milik Negara (State-owned).
-* **Sub-Perusahaan & Divisi:**
-* **ELTA Systems:** Ini adalah "permata mahkota" IAI. Spesialis Radar, AI Intelijen, dan *Signal Intelligence* (SIGINT).
+  **Status:** Milik Negara (State-owned).
+  **Sub-Perusahaan & Divisi:**
+* **[[ELTA Systems]]:** Ini adalah "permata mahkota" IAI. Spesialis Radar, AI Intelijen, dan *Signal Intelligence* (SIGINT).
 * **Bedek Aviation:** Spesialis modifikasi pesawat tempur/drone.
 * **Malam & Mabat:** Integrasi sistem rudal dan satelit pengintai.
 
 
 
-### **3. RAFAEL ADVANCED DEFENSE SYSTEMS**
+### **3. [[RAFAEL ADVANCED DEFENSE SYSTEMS]]**
 
-* **Produk AI:** Pembuat **Iron Dome**, **David's Sling**, dan **Iron Beam** (Laser AI).
-* **Sub-Perusahaan:**
+  **Produk AI:** Pembuat **Iron Dome**, **David's Sling**, dan **Iron Beam** (Laser AI).
+  **Sub-Perusahaan:**
 * **Aeronautics Defense Systems:** Spesialis drone pengintai taktis.
-* **RDC (Rafael Development Corporation):** Inkubator yang mengubah teknologi militer menjadi aplikasi "sipil" yang bisa dijual global.
+* **[[RDC (Rafael Development Corporation)]]:** Inkubator yang mengubah teknologi militer menjadi aplikasi "sipil" yang bisa dijual global.
 
 
 
