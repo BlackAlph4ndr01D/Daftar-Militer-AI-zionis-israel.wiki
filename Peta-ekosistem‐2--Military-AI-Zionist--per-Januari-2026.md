@@ -84,5 +84,5 @@ Perusahaan non-Israel yang menyediakan komponen krusial:
 3. **Level 3 (The Edge):** Oosto, Corsight, NSO (Field Surveillance).
 4. **Level 4 (The Hardware):** Lockheed, Caterpillar, Rafael (Physical Execution).
 
-Sementara adalah daftar **TERLENGKAP**   untuk memetakan hubungan antara Level 1 dan Level 4. Itulah inti dari [[Anaconda Protocol]].
+Sementara adalah daftar **TERLENGKAP**   untuk memetakan hubungan antara Level 1 dan Level 4. Itulah inti dari [[Anaconda Protocol]] >> next [Peta ekosistem‐2 Military AI Zionist per Januari 2026](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Peta-ekosistem%E2%80%903-Military-AI-Zionist-per-Januari-2026)
  
