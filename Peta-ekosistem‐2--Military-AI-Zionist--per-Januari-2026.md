@@ -61,7 +61,7 @@ Tanpa mereka, algoritma "The Gospel" atau "Lavender" tidak punya tenaga.
 Perusahaan yang didirikan oleh mantan intelijen elit (Unit 8200) untuk pengawasan warga sipil.
 
 * **NSO Group:** (Pegasus Spyware) – Masih aktif meskipun sering diblacklist.
-* **Oosto (Dulu AnyVision):** AI pengenalan wajah paling agresif di *checkpoint* Tepi Barat.
+* **[[Oosto]] (Dulu AnyVision):** AI pengenalan wajah paling agresif di *checkpoint* Tepi Barat.
 * **Corsight AI:** Anak perusahaan dari grup Cortica; spesialis pengenalan wajah dalam kondisi minim cahaya atau tertutup masker.
 * **[[Cellebrite]]:** Spesialis pembobol data HP (sering dipakai polisi dan militer global).
 
