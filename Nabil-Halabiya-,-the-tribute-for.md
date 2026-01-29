@@ -27,3 +27,5 @@ Enkripsi "Jembatan" (The Bridge Protocol): Membangun protokol komunikasi yang su
 
 # Closing Note for the Repository
 "Riset ini tidak akan berhenti pada teori. Setiap baris kode yang ditulis di sini adalah upaya nyata untuk memastikan bahwa 'Tangan di Atas Tebing' selalu memiliki sambungan yang kuat dengan mereka yang berjuang di bawah. Untuk Nabil, dan untuk setiap nyawa yang berharga."
+
+![WhatsApp Image 2026-01-29 at 22 16 14](https://github.com/user-attachments/assets/bb18bd30-d679-4a66-867d-907646cfa3dd)
