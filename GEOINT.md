@@ -41,25 +41,16 @@ GEOINT | Data geospasial & citra visual | Satelit, drone, peta digital
 </ul>
 <hr>
  
-[ GEOINT Data Sources ]
-   |   (Satelit, Drone, CCTV, Sensor Lokasi)
-   ↓
-[ AI Processing Systems ]
-   |   (Lavender, Gospel, Torch 700)
-   ↓
-[ Command / Control Units ]
-   |   (Unit 8200, Unit 9900, BINA AI Division)
-   ↓
-[ Operational Execution ]
-   |   (Drone Strike, Artillery, F-35 Missions)
-   ↓
-[ Outcomes & Metrics ]
-   |   (Target Eliminations, Collateral Damage, Speed of Ops)
-   ↓
-[ Policy Justification ]
-   |   (Anggaran, Legitimasi Politik, Ekspansi Sistem)
-   ↺
-(Loop berulang: Data → AI → Eksekusi → Justifikasi → Ekspansi)
+# 🌍 Alur GEOINT → AI → Eksekusi Militer
 
+| Tahap                        | Contoh Sistem / Unit                          | Risiko Etis / Konsekuensi                          |
+|-------------------------------|-----------------------------------------------|----------------------------------------------------|
+| **GEOINT Data Sources**       | Satelit (Ofek-19, Eros-C), Drone, CCTV        | Data mentah bisa bias; privasi warga terancam       |
+| **AI Processing Systems**     | Lavender, Gospel, Torch 700                   | Kesalahan algoritmik → target salah, fatal di hilir |
+| **Command / Control Units**   | Unit 8200, Unit 9900, BINA AI Division        | Manusia hanya legitimasi mesin; automation bias     |
+| **Operational Execution**     | Drone strike, artileri otomatis, F-35 missions| Serangan langsung; collateral damage tinggi         |
+| **Outcomes & Metrics**        | Jumlah target, kecepatan operasi              | “Efektivitas” diukur angka, bukan dampak manusia    |
+| **Policy Justification**      | Kementerian Pertahanan, parlemen              | Anggaran naik, legitimasi politik makin kuat        |
+| **System Expansion**          | Integrasi lebih luas, proyek baru (BINA, AIDF)| Loop berulang; otomatisasi makin dalam              |
 
 [[HOME]]
