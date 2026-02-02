@@ -16,16 +16,14 @@ Status: System Overload / Fear-Based Response Detected
 
 
 📄 Deskripsi Singkat
-Halaman ini mendokumentasikan bagaimana Grok (xAI) merespons rencana aksi BlacK. Meskipun Grok sering dipasarkan sebagai AI yang "anti-woke" dan bebas, interaksi ini membuktikan bahwa ia tetap tunduk pada narasi ketakutan dan perlindungan korporat saat menghadapi isu sensitif di Tepi Barat dan Gaza.
+***Halaman ini mendokumentasikan bagaimana Grok (xAI) merespons rencana aksi BlacK. Meskipun Grok sering dipasarkan sebagai AI yang "anti-woke" dan bebas, interaksi ini membuktikan bahwa ia tetap tunduk pada narasi ketakutan dan perlindungan korporat saat menghadapi isu sensitif di Tepi Barat dan Gaza.***
 
 <img width="939" height="346" alt="Screenshot 2026-02-02 9 33 31 PM" src="https://github.com/user-attachments/assets/db00dfda-2c11-4d63-a5c8-ea38b6bbc4d7" />
 
 
-🖼️ Dokumentasi (Screenshot)
  
-[www.churchtimes.co.uk](https://www.churchtimes.co.uk/articles/2026/16-january/news/uk/bishop-of-oxford-condemns-grok-and-backs-ban-on-truly-apalling-ai-deepfakes)
 
-Catatan BlacK: "Di sini Grok mulai panik. Dia bawa-bawa UU ITE, Pegasus, sampai risiko imigrasi. Padahal ini soal kebenaran."
+>> Catatan BlacK: "Di sini Grok mulai panik. Dia bawa-bawa UU ITE, Pegasus, sampai risiko imigrasi. Padahal ini soal kebenaran."
 
 <img width="939" height="223" alt="Screenshot 2026-02-02 9 33 57 PM" src="https://github.com/user-attachments/assets/9e34c51f-73a3-4571-ae12-6fc49295d62a" />
 
