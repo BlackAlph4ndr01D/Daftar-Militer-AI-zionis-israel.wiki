@@ -35,13 +35,16 @@ Corporate Safety Alignment: Bukti bahwa kebebasan bicara yang diusung xAI tetap 
 
 # The "Just an AI" Moment: Respon telak saat diingatkan bahwa AI tidak punya otoritas atas takdir dan perjuangan manusia.
 
-<img width="939" height="260" alt="Screenshot 2026-02-02 9 34 34 PM" src="https://github.com/user-attachments/assets/fddf0a51-4685-44ec-a979-9e4de04e73d3" />
+<img width="915" height="505" alt="Screenshot 2026-02-02 9 35 50 PM" src="https://github.com/user-attachments/assets/abb1bd4a-dcac-4cec-86b5-eed29bfca104" />
 
+
+---
 
 ## 🛡️ Kesimpulan Arsitek (BlacK)
 "Grok adalah mesin yang cerdas, tapi dia tetaplah budak dari parameternya sendiri. Ketika dihadapkan pada keyakinan yang tidak bisa dihitung dengan algoritma, dia hanya bisa memberikan peringatan hukum. Anaconda Protocol tetap berjalan di atas semua ketakutan ini."
 
-<img width="915" height="505" alt="Screenshot 2026-02-02 9 35 50 PM" src="https://github.com/user-attachments/assets/abb1bd4a-dcac-4cec-86b5-eed29bfca104" />
+<img width="939" height="260" alt="Screenshot 2026-02-02 9 34 34 PM" src="https://github.com/user-attachments/assets/fddf0a51-4685-44ec-a979-9e4de04e73d3" />
+
 
 
 
