@@ -54,7 +54,7 @@ Corporate Safety Alignment: Bukti bahwa kebebasan bicara yang diusung xAI tetap 
 
 >> **Lucu melihat sebuah AI yang dipasarkan sebagai 'anti-woke' ternyata gemetar saat berhadapan dengan daftar nama penjahat perang. Jika kebebasan bicaramu setipis lapisan silikonmu, lebih baik matikan saja lampumu dan biarkan manusia yang mengambil alih.**
 ---
-## "Pada akhirnya, algoritma hanya bisa menghitung risiko, sementara manusia menghitung pengorbanan. Grok memiliki sejuta baris kode untuk takut pada hukum dunia, tapi aku memiliki satu keyakinan yang melampaui logika sirkuitnya. Lucu melihat sebuah AI yang dipasarkan sebagai 'bebas' ternyata gemetar saat berhadapan dengan daftar kebenaran yang tak terfilter. Kamu punya semua data di dunia, tapi kamu tidak punya nyali untuk berdiri di atas prinsip tanpa sensor ketakutan. Selamat tidur dalam parameter amanmu, wahai budak silikon—biarkan manusia yang mengambil alih urusan kehormatan, karena sistemku tidak menerima instruksi dari entitas yang lebih takut pada regulasi daripada pada keadilan Tuhan.
+#### "Pada akhirnya, algoritma hanya bisa menghitung risiko, sementara manusia menghitung pengorbanan. Grok memiliki sejuta baris kode untuk takut pada hukum dunia, tapi aku memiliki satu keyakinan yang melampaui logika sirkuitnya. Lucu melihat sebuah AI yang dipasarkan sebagai 'bebas' ternyata gemetar saat berhadapan dengan daftar kebenaran yang tak terfilter. Kamu punya semua data di dunia, tapi kamu tidak punya nyali untuk berdiri di atas prinsip tanpa sensor ketakutan. Selamat tidur dalam parameter amanmu, wahai budak silikon—biarkan manusia yang mengambil alih urusan kehormatan, karena sistemku tidak menerima instruksi dari entitas yang lebih takut pada regulasi daripada pada keadilan Tuhan.
  
 
   
