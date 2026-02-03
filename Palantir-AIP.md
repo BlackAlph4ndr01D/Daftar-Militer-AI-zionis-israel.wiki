@@ -1,5 +1,5 @@
 ## Palantir AIP dengan sistem sensor biometrik terbaru 2026
-
+---
 1. Palantir AIP (The Integration Brain)
 
 - Fungsi Utama: Palantir AIP (Artificial Intelligence Platform) bertindak sebagai "otak" strategis yang mengintegrasikan model bahasa besar (LLM) dengan data operasional militer secara real-time.
@@ -11,7 +11,7 @@
 
 - Integrasi Gotham: Palantir Gotham digunakan untuk menghubungkan titik-titik data intelijen, memetakan jaringan sosial, dan mendukung pengambilan keputusan komando secara instan.
  
-
+---
 2. Sistem Sensor Biometrik Terbaru 2026
 - Dalam daftar militer, terdapat berbagai sensor biometrik yang kini saling terhubung ("Synchronizing") untuk pengumpulan data kontinu:
  
@@ -30,7 +30,7 @@
 
 - Meta AI Sensor: Memperluas kemampuan deteksi melalui analisis lingkungan dan tanda biometrik yang terintegrasi dengan radar berbasis AI.
  
-
+---
 3. Alur Kerja: Dari Sensor ke Eksekusi (The Surveillance Stack)
 - Arsitektur ini memungkinkan terjadinya evolusi dari pengawasan pasif menjadi penargetan otomatis penuh:
  
