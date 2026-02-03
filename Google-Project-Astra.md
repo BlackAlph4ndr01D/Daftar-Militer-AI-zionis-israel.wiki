@@ -1,0 +1,3 @@
+Google Project Astra: Ini bukan cuma kacamata biasa. Dia punya "mata" yang selalu aktif melihat apa yang kamu lihat. Dia bisa ingat di mana kamu naruh kunci, atau siapa orang yang barusan lewat di depanmu. Di sinilah letak isu surveillance-nya: AI ini memproses konteks visual secara real-time.
+
+[[Apple]] & [[Q.ai]] : Ini lebih "gelap" lagi. Kalau kacamata ini dipakai, AI-nya bisa tahu apa yang kamu bicarakan cuma dari gerakan bibir, tanpa kamu mengeluarkan suara. Bayangkan di tempat umum, orang bisa "menguping" pembicaraan bisu kamu.
