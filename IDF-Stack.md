@@ -1,4 +1,4 @@
-✅ **IDF Tech Stack: Tumpukan Teknologi Militer Israel (2026)**
+## ✅ **IDF Tech Stack: Tumpukan Teknologi Militer Israel (2026)**
 
 IDF Tech Stack adalah ekosistem teknologi terintegrasi yang sangat canggih, berpusat pada **AI**, **[[cloud computing]]**, **[surveillance massal](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Surveillance-AI)**, dan **[[autonomous systems]]**. Stack ini dibangun sejak 2010-an dan mencapai puncaknya pasca-7 Oktober 2023, dikenal sebagai "[[First AI War]]" di Gaza.
 
@@ -13,7 +13,7 @@ IDF Tech Stack adalah ekosistem teknologi terintegrasi yang sangat canggih, berp
 **2. Sistem AI Targeting Utama**
 - [[Lavender]] → Targeting manusia dari data sosmed (37.000 target di Gaza)
 - [[Gospel]] (Habsora) → Targeting bangunan otomatis (100 target/hari)
-- [[Where’s Daddy]]? → Tracking target ke rumah keluarga
+-  [Where’s Daddy](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Where's-Daddy)? → Tracking target ke rumah keluarga
 - [[Deep Target]] → Targeting mendalam (deep targeting)
 - [[Fire Weaver 2]] → Koordinasi tembakan artileri otomatis
 
