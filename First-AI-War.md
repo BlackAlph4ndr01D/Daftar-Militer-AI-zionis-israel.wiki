@@ -1,4 +1,4 @@
-✅ **First AI War: Perang AI Pertama di Dunia (Gaza 2023–2025)**
+# ✅ **First AI War: Perang AI Pertama di Dunia (Gaza 2023–2025)**
 
 "First AI War" adalah istilah yang digunakan oleh analis militer, media, dan akademisi untuk menggambarkan perang Gaza 2023–2025 sebagai **perang pertama dalam sejarah yang sangat bergantung pada kecerdasan buatan (AI) untuk targeting, surveillance, dan pengambilan keputusan militer secara otomatis**.
 
@@ -28,9 +28,9 @@
 - Estimasi korban sipil dihitung otomatis (collateral allowance: 15–20 sipil per target junior).
 
 ### Dampak terhadap Palestina
-- **Korban Sipil**: 40.000+ tewas (90% sipil menurut UN), mayoritas dari serangan AI-assisted.
+- **Korban Sipil**: 71.795+ tewas (90% sipil menurut UN), mayoritas dari serangan AI-assisted.
 - **Migrasi Paksa**: 1,9 juta orang mengungsi (85% populasi Gaza).
-- **Penghancuran**: 70% rumah, sekolah, rumah sakit hancur.
+- **Penghancuran**: 90% infrastruktur, rumah, sekolah, rumah sakit hancur.
 - **Tepi Barat**: Predictive arrest dan surveillance AI tingkatkan kekerasan settler dan pembongkaran rumah Palestina.
 
 ### Kritik Tajam
