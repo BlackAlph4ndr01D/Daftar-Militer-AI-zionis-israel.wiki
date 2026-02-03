@@ -258,7 +258,7 @@ melainkan “siapa yang berani menghentikan jika disalahgunakan.”**
 - **Big Tech & Dual-Use AI**
 - Perbandingan Q.ai vs Face ID vs military CV
 
-- Halaman khusus: “Silent Sensors in Occupied Territorie
+- Halaman khusus: “[[Silent Sensors in Occupied Territories]]
 
  
 ---
