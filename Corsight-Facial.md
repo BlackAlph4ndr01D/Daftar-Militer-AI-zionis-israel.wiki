@@ -1,6 +1,6 @@
-### Corsight Facial: Sistem Pengenalan Wajah AI Militer Israel
+##  Corsight Facial: Sistem Pengenalan Wajah AI Militer Israel
 
-Corsight Facial adalah teknologi pengenalan wajah (facial recognition) yang dikembangin oleh Corsight AI, perusahaan Israel yang anak dari Cortica dan didukung Awz Ventures (firma ventura dengan hubungan mantan pejabat intelijen Israel). Ini sistem AI buat identifikasi individu dari jarak jauh, bahkan di kondisi sulit seperti video buram, gelap, atau wajah tertutup. Corsight dipake IDF untuk surveillance massal di Gaza dan West Bank, jadi bagian dari ekosistem AI militer Israel yang automate kontrol populasi Palestina, tapi dikritik sebagai tool "dehumanisasi" dan complicit di pelanggaran hak asasi.
+Corsight Facial adalah teknologi pengenalan wajah (facial recognition) yang dikembangin oleh [[Corsight AI]], perusahaan Israel yang anak dari Cortica dan didukung Awz Ventures (firma ventura dengan hubungan mantan pejabat intelijen Israel). Ini sistem AI buat identifikasi individu dari jarak jauh, bahkan di kondisi sulit seperti video buram, gelap, atau wajah tertutup. Corsight dipake IDF untuk surveillance massal di Gaza dan West Bank, jadi bagian dari ekosistem AI militer Israel yang automate kontrol populasi Palestina, tapi dikritik sebagai tool "dehumanisasi" dan complicit di pelanggaran hak asasi.
 
 #### Detail Teknis Utama
 - **Desain Sistem**: AI yang proses gambar/video untuk identifikasi wajah dengan akurasi tinggi, pakai machine learning buat handle kondisi ekstrem (buram, sudut aneh, wajah tertutup 80%). Sistem "Fortify" bisa scan massal dan cocokin dengan database.
