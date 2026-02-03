@@ -60,6 +60,15 @@ Q.ai adalah perusahaan teknologi AI yang beroperasi dalam mode *stealth*, berfok
 
 ## Kaitan Militer & Intelijen (Analisis Konseptual)
  
+# 🛰️ Ekosistem AI & Surveillance Stack
+
+| Sistem / Layer                | Peran / Fungsi Utama                          | Teknologi / Produk Terkait                                   | Kaitan / Realita                                                                 |
+|-------------------------------|-----------------------------------------------|--------------------------------------------------------------|----------------------------------------------------------------------------------|
+| **Q.ai (The Sensor / The Ear)** | Input Layer                                   | Acoustic & Facial Micromovement Analysis                     | “Mendengar tanpa suara” → memantau target di area bising / melalui kaca tanpa mic fisik |
+| **Palantir (The Brain / The Processor)** | Data Analytics Layer                          | Palantir Gotham, Palantir AIP (Artificial Intelligence Platform) | Menghubungkan titik data: siapa bicara dengan siapa, isi gerakan bibir → prediksi ancaman real-time |
+| **IDF Surveillance Stack (The Executioner)** | Operational Layer                             | The Gospel (Habsora), Lavender AI, integrasi sensor biometrik | Dari pengawasan pasif ke **Target Acquisition** berbasis data biometrik & perilaku; sistem omnipresent |
+
+
 
 ---
 ### A. Pengawasan Pasif, Jika sistem mampu:
@@ -91,8 +100,8 @@ Ini sesuai dengan paradigma **low-visibility intelligence gathering**.
 - kompatibel dengan sistem pengenalan wajah
 - dapat diintegrasikan ke *pattern-of-life analysis*
 
-> Dalam wilayah dengan kepadatan pengawasan tinggi (mis. wilayah konflik),
-> kemampuan ini memperluas **jangkauan pengumpulan sinyal tanpa eskalasi fisik**.
+> Dalam wilayah dengan kepadatan pengawasan tinggi (mis. wilayah konflik), kemampuan ini memperluas **jangkauan pengumpulan sinyal tanpa eskalasi fisik**
+  .
 
 ---
 
@@ -128,13 +137,8 @@ Q.ai dapat dipetakan sebagai:
 - memperkuat loop pengumpulan data
 - berkontribusi pada eskalasi tanpa kontak langsung
 
-> Semakin pasif pengumpulan data,
-> semakin sulit publik menyadari bahwa mereka sedang diawasi.
-
- 
- 
-
----
+> Semakin pasif pengumpulan data,  semakin sulit publik menyadari bahwa mereka sedang diawasi.
+  ---
 
 ## Catatan Penutup
 Q.ai merepresentasikan **kelas teknologi modern**:
@@ -145,13 +149,11 @@ Q.ai merepresentasikan **kelas teknologi modern**:
 Dalam era AI militer dan pengawasan massal,
 **pertanyaan terpenting bukan “apakah bisa dipakai”,  
 melainkan “siapa yang berani menghentikan jika disalahgunakan.”**
-
----
+ 
 
 ---
 (nitip in editing...)
-Cross-link Q.ai → Palantir → IDF Surveillance Stack
-
+ 
 Perbandingan Q.ai vs Face ID vs military CV
 
 Halaman khusus: “Silent Sensors in Occupied Territorie
