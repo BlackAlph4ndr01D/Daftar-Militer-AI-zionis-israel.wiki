@@ -6,7 +6,9 @@
 - Dimulai setelah serangan 7 Oktober 2023 oleh Hamas.
 - Israel menyebutnya **Operation Iron Swords**.
 - IDF menyebut ini sebagai "perang pertama di mana AI menjadi pusat operasi" (First AI War).
-- Skala: Lebih dari 45.000 korban Palestina (mayoritas sipil), 1.200 korban Israel, dan kehancuran 70% infrastruktur Gaza.
+- Skala: Lebih dari 71.795 korban Palestina (mayoritas sipil),  (373 - 395 orang Fakta: Ini adalah tentara IDF, polisi perbatasan, dan agen Shin Bet. Dalam hukum perang, mereka adalah target militer yang sah saat terjadi serangan - {sumber GeminiAI} ) dan kehancuran 81% - 90% dari seluruh struktur bangunan di Jalur Gaza telah rusak atau hancur total  infrastruktur Gaza.
+
+ 
 
 ### Sistem AI Utama yang Digunakan
 1. **Lavender** → Targeting manusia (generate 37.000 target otomatis dari data sosmed/biometrik)
