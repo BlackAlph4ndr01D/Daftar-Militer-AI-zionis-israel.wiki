@@ -1,4 +1,4 @@
-Q.ai: The Stealth Tech (Ex-Israeli Intelligence Roots)
+## Q.ai: The Stealth Tech (Ex-Israeli Intelligence Roots)
 Status: Startup "Stealth" (rahasia) asal Israel yang baru dicomot Apple.
 
 Fungsi: Audio enhancement & Facial micro-movement analysis.
