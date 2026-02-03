@@ -1,0 +1,60 @@
+✅ **IDF Tech Stack: Tumpukan Teknologi Militer Israel (2026)**
+
+IDF Tech Stack adalah ekosistem teknologi terintegrasi yang sangat canggih, berpusat pada **AI**, **cloud computing**, **surveillance massal**, dan **autonomous systems**. Stack ini dibangun sejak 2010-an dan mencapai puncaknya pasca-7 Oktober 2023, dikenal sebagai "[[First AI War]]" di Gaza.
+
+### Struktur Utama IDF Tech Stack
+
+**1. Unit Intelijen & AI Utama**
+- Unit 8200 → Otak intelijen siber dan AI (pengembang Lavender, Gospel, Wolf Pack)
+- MAMRAM → Pusat komputasi dan infrastruktur cloud
+- Brigade AI "Bina" (Des 2025) → Divisi pusat AI tempur
+- Unit 9900 → Visual Intelligence (analisis gambar drone/satelit)
+
+**2. Sistem AI Targeting Utama**
+- Lavender → Targeting manusia dari data sosmed (37.000 target di Gaza)
+- Gospel (Habsora) → Targeting bangunan otomatis (100 target/hari)
+- Where’s Daddy? → Tracking target ke rumah keluarga
+- Deep Target → Targeting mendalam (deep targeting)
+- Fire Weaver 2 → Koordinasi tembakan artileri otomatis
+
+**3. Surveillance & Biometrik**
+- Wolf Pack → Database biometrik Palestina (wajah, sidik jari)
+- Corsight AI → Facial recognition di checkpoint
+- Red Wolf → Scan otomatis di pos pemeriksaan
+- Blue Wolf → App soldier untuk upload foto
+- Predictive Policing → Prediksi arrest preventif
+
+**4. Drone & Robotic Systems**
+- Heron TP (Eitan) → MALE drone dengan AI navigasi
+- Skylark → Mini drone taktis
+- Orbiter 5 → Tactical UAS
+- Harop → Loitering munition otonom
+- BlackBot / Jaguar EV → Robot anjing stealth
+- MAGNI Swarm → Micro drone swarm
+
+**5. Infrastruktur Cloud & Big Tech**
+- Project Nimbus (Google + Amazon) → Cloud utama untuk data processing
+- Microsoft Azure → Kontrak $133 juta untuk MAMRAM & Unit 8200
+- OpenAI / Microsoft → Dukungan model LLM untuk Genie AI
+
+**6. Sistem Pertahanan**
+- Iron Dome AI → Intersepsi roket dengan prediksi trajektori
+- Arrow 3/4 → Anti-rudal balistik dengan AI
+- C-Dome → Naval Iron Dome
+
+### Hubungan dengan Palestina
+Stack ini digunakan secara intensif di Gaza dan Tepi Barat untuk:
+- Automate targeting massal (Lavender + Gospel)
+- Surveillance biometrik tanpa consent (Wolf Pack + Corsight)
+- Predictive arrest di checkpoint Tepi Barat
+- Drone reconnaissance dan strike di Gaza
+- Black hole detection (area tanpa sinyal = prioritas agresi)
+
+### Dampak di Palestina
+- Tingkatkan korban sipil secara sistematis (90% korban Gaza dari serangan AI-assisted)
+- Dukung ethnic cleansing melalui penghancuran rumah dan migrasi paksa
+- Automate apartheid digital di Tepi Barat dengan predictive policing
+- "Laboratorium hidup" untuk test AI militer sebelum diekspor
+
+Kritik utama: Stack ini automate genosida dengan bias data rasial, langgar IHL, dan complicit big tech (Google, Amazon, Microsoft).
+ 
