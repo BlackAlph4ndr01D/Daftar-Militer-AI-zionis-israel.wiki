@@ -1,6 +1,6 @@
 Google Project Astra: Ini bukan cuma kacamata biasa. Dia punya "mata" yang selalu aktif melihat apa yang kamu lihat. Dia bisa ingat di mana kamu naruh kunci, atau siapa orang yang barusan lewat di depanmu. Di sinilah letak isu surveillance-nya: AI ini memproses konteks visual secara real-time.
 
-[[Apple]] & [[Q.ai]] : Ini lebih "gelap" lagi. Kalau kacamata ini dipakai, AI-nya bisa tahu apa yang kamu bicarakan cuma dari gerakan bibir, tanpa kamu mengeluarkan suara. Bayangkan di tempat umum, orang bisa "menguping" pembicaraan bisu kamu.
+ [Apple](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Apple:-The-Silent-Interface-(Q.ai-Integration)) & [[Q.ai]] : Ini lebih "gelap" lagi. Kalau kacamata ini dipakai, AI-nya bisa tahu apa yang kamu bicarakan cuma dari gerakan bibir, tanpa kamu mengeluarkan suara. Bayangkan di tempat umum, orang bisa "menguping" pembicaraan bisu kamu.
 ---
 Google: Project Astra (The Universal Eye)
 Status: Prototype Aktif (Tes Terbatas 2025, Rilis Luas 2026).
