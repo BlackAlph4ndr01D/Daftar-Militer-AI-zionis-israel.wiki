@@ -37,7 +37,14 @@ Corsight AI digunakan secara aktif oleh **IDF** (terutama Unit 8200 dan Divisi I
 - Melanggar hak privasi dan non-diskriminasi
 - Digunakan untuk memperkuat kontrol pendudukan dan pencaplokan pemukiman
 
- 
+# 🧩 Perbandingan Teknologi: Corsight Fortify vs Apple Face ID (PrimeSense)
+
+| Aspek                  | **Corsight Fortify**                                                                 | **Apple Face ID (PrimeSense)**                                                   |
+|-------------------------|---------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
+| **Tujuan Utama**        | Pengawasan massal, keamanan publik, forensik, deteksi ancaman                        | Autentikasi personal di perangkat iPhone/iPad                                    |
+| **Teknologi Inti**      | Facial Intelligence: analisis wajah di kondisi ekstrem (gelap, sudut tajam, wajah tertutup sebagian) | Sensor kedalaman 
+
+
 - Teknologi spesifik [[Corsight Fortify]]
  
    
