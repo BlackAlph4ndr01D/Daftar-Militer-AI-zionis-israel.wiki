@@ -1,32 +1,32 @@
 ✅ **IDF Tech Stack: Tumpukan Teknologi Militer Israel (2026)**
 
-IDF Tech Stack adalah ekosistem teknologi terintegrasi yang sangat canggih, berpusat pada **AI**, **cloud computing**, **surveillance massal**, dan **autonomous systems**. Stack ini dibangun sejak 2010-an dan mencapai puncaknya pasca-7 Oktober 2023, dikenal sebagai "[[First AI War]]" di Gaza.
+IDF Tech Stack adalah ekosistem teknologi terintegrasi yang sangat canggih, berpusat pada **AI**, **[[cloud computing]]**, **[surveillance massal](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Surveillance-AI)**, dan **[[autonomous systems]]**. Stack ini dibangun sejak 2010-an dan mencapai puncaknya pasca-7 Oktober 2023, dikenal sebagai "[[First AI War]]" di Gaza.
 
 ### Struktur Utama IDF Tech Stack
 
 **1. Unit Intelijen & AI Utama**
-- Unit 8200 → Otak intelijen siber dan AI (pengembang Lavender, Gospel, Wolf Pack)
-- MAMRAM → Pusat komputasi dan infrastruktur cloud
-- Brigade AI "Bina" (Des 2025) → Divisi pusat AI tempur
-- Unit 9900 → Visual Intelligence (analisis gambar drone/satelit)
+- Unit [[8200]] → Otak intelijen siber dan AI (pengembang Lavender, Gospel, Wolf Pack)
+- [[MAMRAM]] → Pusat komputasi dan infrastruktur cloud
+- [Brigade AI "Bina"](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/AI-Brigade-%E2%80%90-BINA-Divison) (Des 2025) → Divisi pusat AI tempur
+- Unit [[9900]] → Visual Intelligence (analisis gambar drone/satelit)
 
 **2. Sistem AI Targeting Utama**
-- Lavender → Targeting manusia dari data sosmed (37.000 target di Gaza)
-- Gospel (Habsora) → Targeting bangunan otomatis (100 target/hari)
-- Where’s Daddy? → Tracking target ke rumah keluarga
-- Deep Target → Targeting mendalam (deep targeting)
-- Fire Weaver 2 → Koordinasi tembakan artileri otomatis
+- [[Lavender]] → Targeting manusia dari data sosmed (37.000 target di Gaza)
+- [[Gospel]] (Habsora) → Targeting bangunan otomatis (100 target/hari)
+- [[Where’s Daddy]]? → Tracking target ke rumah keluarga
+- [[Deep Target]] → Targeting mendalam (deep targeting)
+- [[Fire Weaver 2]] → Koordinasi tembakan artileri otomatis
 
 **3. Surveillance & Biometrik**
-- Wolf Pack → Database biometrik Palestina (wajah, sidik jari)
-- Corsight AI → Facial recognition di checkpoint
-- Red Wolf → Scan otomatis di pos pemeriksaan
-- Blue Wolf → App soldier untuk upload foto
-- Predictive Policing → Prediksi arrest preventif
+- [[Wolf Pack]] → Database biometrik Palestina (wajah, sidik jari)
+- [[Corsight AI]] → Facial recognition di checkpoint
+- [[Red Wolf]] → Scan otomatis di pos pemeriksaan
+- [[Blue Wolf]] → App soldier untuk upload foto
+- [[Predictive Policing]] → Prediksi arrest preventif
 
 **4. Drone & Robotic Systems**
-- Heron TP (Eitan) → MALE drone dengan AI navigasi
-- Skylark → Mini drone taktis
+- [[Heron TP]] (Eitan) → MALE drone dengan AI navigasi
+-  [Skylark](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Skylark-5) → Mini drone taktis
 - Orbiter 5 → Tactical UAS
 - Harop → Loitering munition otonom
 - BlackBot / Jaguar EV → Robot anjing stealth
