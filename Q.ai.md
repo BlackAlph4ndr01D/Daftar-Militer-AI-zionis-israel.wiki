@@ -148,3 +148,11 @@ melainkan “siapa yang berani menghentikan jika disalahgunakan.”**
 
 ---
 
+---
+(nitip in editing...)
+Cross-link Q.ai → Palantir → IDF Surveillance Stack
+
+Perbandingan Q.ai vs Face ID vs military CV
+
+Halaman khusus: “Silent Sensors in Occupied Territorie
+  [[IMINT]]
