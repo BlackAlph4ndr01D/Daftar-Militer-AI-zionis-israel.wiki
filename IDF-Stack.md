@@ -44,17 +44,17 @@ IDF Tech Stack adalah ekosistem teknologi terintegrasi yang sangat canggih, berp
 
 ### Hubungan dengan Palestina
 Stack ini digunakan secara intensif di Gaza dan Tepi Barat untuk:
-- Automate targeting massal (Lavender + Gospel)
-- Surveillance biometrik tanpa consent (Wolf Pack + Corsight)
-- Predictive arrest di checkpoint Tepi Barat
-- Drone reconnaissance dan strike di Gaza
-- Black hole detection (area tanpa sinyal = prioritas agresi)
+- [[Automate targeting massal]] (Lavender + Gospel)
+- [[Surveillance biometrik]] tanpa consent (Wolf Pack + Corsight)
+- [[Predictive arrest]] di checkpoint Tepi Barat
+- [[Drone reconnaissance dan strike]] di Gaza
+- [[Black hole detection]] (area tanpa sinyal = prioritas agresi)
 
 ### Dampak di Palestina
 - Tingkatkan korban sipil secara sistematis (90% korban Gaza dari serangan AI-assisted)
 - Dukung ethnic cleansing melalui penghancuran rumah dan migrasi paksa
 - Automate apartheid digital di Tepi Barat dengan predictive policing
-- "Laboratorium hidup" untuk test AI militer sebelum diekspor
+- "[Laboratorium hidup](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/GAZA-sebagai-Lab%E2%80%90Militer-AI-zionist)" untuk test AI militer sebelum diekspor
 
 Kritik utama: Stack ini automate genosida dengan bias data rasial, langgar IHL, dan complicit big tech (Google, Amazon, Microsoft).
  
