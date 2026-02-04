@@ -29,7 +29,7 @@ IDF Tech Stack adalah ekosistem teknologi terintegrasi yang sangat canggih, berp
 -  [Skylark](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Skylark-5) → Mini drone taktis
 - [[Orbiter 5]] → Tactical UAS
 - [[Harop]] → Loitering munition otonom
-- [[BlackBot]] / [[Jaguar EV]] → Robot anjing stealth
+-  [[Black Bot]]  / [[Jaguar EV]] → Robot anjing stealth
 - [[MAGNI Swarm]] → Micro drone swarm
 
 **5. Infrastruktur Cloud & Big Tech**
