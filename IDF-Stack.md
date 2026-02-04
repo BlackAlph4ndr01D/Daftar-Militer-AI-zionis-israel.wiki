@@ -27,20 +27,20 @@ IDF Tech Stack adalah ekosistem teknologi terintegrasi yang sangat canggih, berp
 **4. Drone & Robotic Systems**
 - [[Heron TP]] (Eitan) → MALE drone dengan AI navigasi
 -  [Skylark](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Skylark-5) → Mini drone taktis
-- Orbiter 5 → Tactical UAS
-- Harop → Loitering munition otonom
-- BlackBot / Jaguar EV → Robot anjing stealth
-- MAGNI Swarm → Micro drone swarm
+- [[Orbiter 5]] → Tactical UAS
+- [[Harop]] → Loitering munition otonom
+- [[BlackBot]] / [[Jaguar EV]] → Robot anjing stealth
+- [[MAGNI Swarm]] → Micro drone swarm
 
 **5. Infrastruktur Cloud & Big Tech**
-- Project Nimbus (Google + Amazon) → Cloud utama untuk data processing
-- Microsoft Azure → Kontrak $133 juta untuk MAMRAM & Unit 8200
-- OpenAI / Microsoft → Dukungan model LLM untuk Genie AI
+- [[Project Nimbus]] (Google + Amazon) → Cloud utama untuk data processing
+- [Microsoft Azure](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Microsoft-(Azure-&-Penahanan-Data)) → Kontrak $133 juta untuk MAMRAM & Unit 8200
+- [[OpenAI]] / [[Microsoft]] → Dukungan model LLM untuk Genie AI
 
 **6. Sistem Pertahanan**
-- Iron Dome AI → Intersepsi roket dengan prediksi trajektori
-- Arrow 3/4 → Anti-rudal balistik dengan AI
-- C-Dome → Naval Iron Dome
+- [[Iron Dome AI]] → Intersepsi roket dengan prediksi trajektori
+- Arrow [3](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Arrow-3)/[4](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Arrow-4) → Anti-rudal balistik dengan AI
+- [[C-Dome]] → Naval Iron Dome
 
 ### Hubungan dengan Palestina
 Stack ini digunakan secara intensif di Gaza dan Tepi Barat untuk:
