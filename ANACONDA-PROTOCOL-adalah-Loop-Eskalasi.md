@@ -2,6 +2,15 @@
 
 ---
 
+---
+
+Penyusun **memberi nama pada sesuatu yang sengaja dibuat tanpa nama**.
+
+ > memberi nama = langkah pertama menuju pertanggungjawaban.
+
+ 
+---
+
 ## Ringkasan Inti
 **Anaconda Protocol** adalah istilah analitis untuk menggambarkan **loop eskalasi tertutup** di mana:
 - AI taktis,
@@ -190,7 +199,11 @@ Bukan sebagai:
 - panduan operasional
 
 - klaim teknis tertutup
-
+---
+- **“Anaconda Protocol as Legal Evidence Framework”**
+- **“Why Institutions Create ASI Before Machines Do”**
+- **“Timestamp_T0: When Humanity Became Metadata”**
+ 
 
 ---
 # [[Anaconda Protocol]]
