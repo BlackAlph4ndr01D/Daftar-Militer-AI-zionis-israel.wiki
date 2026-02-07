@@ -1,7 +1,6 @@
-## Loop Eskalasi Institusional dari Tactical AI menuju Uncontrolled ASI
+## ANACONDA PROTOCOL, Loop Eskalasi Institusional dari Tactical AI menuju Uncontrolled ASI
 
----
-
+ 
 ---
 
 Penyusun **memberi nama pada sesuatu yang sengaja dibuat tanpa nama**.
