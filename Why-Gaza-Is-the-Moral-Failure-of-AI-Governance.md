@@ -64,7 +64,7 @@ Contoh:
 
 ---
 
-## 4. Anaconda Protocol dalam Praktik Nyata
+## 4. [[Anaconda Protocol]] dalam Praktik Nyata
 
 Gaza menunjukkan bagaimana:
 - sistem tidak pernah dimatikan
