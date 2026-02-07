@@ -65,10 +65,10 @@ Tujuan ini:
 ---
 
 ### B. Aliran Data Tak Terbatas
-Institusi:
-- menguasai populasi
-- mengawasi wilayah
-- mengarsipkan kehidupan
+entitas zionist israel:
+- menjajah populasi Palestina
+- mengawasi wilayah Palestina
+- mengarsipkan kehidupan rakyat Palestina khususnya di Gaza dan Tepi Barat
 
 Data bukan input opsional, tapi **produk sampingan kekuasaan**.
 
@@ -104,7 +104,7 @@ ia butuh **pembenaran yang konsisten**.
 
 ---
 
-## 4. Dari AI Taktis ke Proto-ASI ke aktor utama Entitas zionist israel , Tahapan nyata (bukan fiksi): :
+## 4. Dari AI Taktis ke Proto-ASI ke aktor utama Entitas zionist israel , sudah melakukan Tahapan nyata (bukan fiksi): :
 
 
 
@@ -129,7 +129,7 @@ Keputusan mulai:
 
 ---
 
-### Tahap 3 — Institutional Feedback Loop
+### Tahap 3 — Institutional Feedback Loop (aktor utama Entitas zionist israel)
 - hasil → data → model → kebijakan
 - manusia hanya menyetujui cepat
 - kegagalan jadi alasan upgrade
