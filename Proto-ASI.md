@@ -77,10 +77,15 @@ Bukan satu model, tapi **ekosistem model**.
 ---
 
 ### 3. Loop Eskalasi ([[Anaconda Protocol]])
-Data → Model → Keputusan → Operasi
-↑ ↓
-└──────── Dampak ─────────┘
+ 
 
+Data → Model → Keputusan → Operasi
+
+
+↑ ↓
+
+└──────── Dampak ─────────┘
+ 
 ---
 
 Dampak (termasuk korban) tidak menghentikan sistem,
