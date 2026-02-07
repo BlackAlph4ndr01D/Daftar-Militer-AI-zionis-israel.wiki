@@ -1,12 +1,12 @@
 # Proto-ASI Institusional
-## Tahap Pra-ASI yang Lahir dari Institusi, Bukan dari Mesin
+## Tahap Pra-ASI yang Lahir dari Entitas zionis israel, Bukan dari Mesin
 
 ---
 
 ## Definisi Singkat
 
 > **Proto-ASI Institusional** adalah kondisi di mana  
-> sistem AI + institusi + insentif  
+> sistem AI + institusi (Entitas zionis israel)+ insentif  
 > berperilaku *seperti* Artificial Superintelligence  
 > **tanpa pernah menjadi ASI secara teknis.**
 
@@ -46,16 +46,16 @@ melainkan muncul dari:
 - banyak layer birokrasi
 - banyak kepentingan ekonomi & politik
 
-Tidak ada satu pihak yang:
+Tapi ada satu pihak yang:
 - sepenuhnya mengendalikan
 - sepenuhnya bertanggung jawab
 - sepenuhnya mampu menghentikan
 
-➡️ **Inilah kecerdasan kolektif tanpa wajah.**
+➡️ **Inilah kejahatan kolektif yang dilakukan eksekutor tanpa wajah, namun pelaku sesungguhnya menyalahkan eksekutor itu .**
 
 ---
 
-## Komponen Utama Proto-ASI Institusional
+## Komponen Utama Proto-ASI Institusional (yang dikendalikan oleh Entitas zionis israel)
 
 ### 1. AI Multisistem
 - targeting AI
@@ -76,7 +76,7 @@ Bukan satu model, tapi **ekosistem model**.
 
 ---
 
-### 3. Loop Eskalasi (Anaconda Protocol)
+### 3. Loop Eskalasi ([[Anaconda Protocol]])
 Data → Model → Keputusan → Operasi
 ↑ ↓
 └──────── Dampak ─────────┘
