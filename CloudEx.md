@@ -162,4 +162,4 @@ CloudEx = **ekosistem cloud militer**.
 ---
 
 
-[[THE CLOUDEX CONNECTION]]
+[[ CLOUDEX CONNECTION]]
