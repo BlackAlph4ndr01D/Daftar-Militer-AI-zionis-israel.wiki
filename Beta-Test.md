@@ -79,3 +79,4 @@ melainkan **eksperimen etika**.
 > tapi soal siapa yang menanggung risikonya.**
 
  
+[[Beta Test di Palestina]]
