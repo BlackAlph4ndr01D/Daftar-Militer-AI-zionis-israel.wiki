@@ -39,4 +39,4 @@ Bahwa DFM mengubah **data pasif** (apa yang kita tinggalkan di internet) menjadi
 
 ---
 
-**Lanjut ke "[[Geolocating]]" (cara mengubah foto jadi titik koordinat) dan   "[[Stylometry]]" (mengenali orang dari gaya ketiknya)?** 🐍💻🛡️🌑
+**Lanjut ke " [Geolocating](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Geolocation-Tracking)" (cara mengubah foto jadi titik koordinat) dan   "[[Stylometry]]" (mengenali orang dari gaya ketiknya)?** 🐍💻🛡️🌑
