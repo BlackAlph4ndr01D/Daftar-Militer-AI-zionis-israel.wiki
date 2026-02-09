@@ -61,7 +61,7 @@ Dalam sistem panoptik:
 
 ---
 
-### 2.3 Integrasi [[Kill-Chain]]
+### 2.3 [[Integrasi Kill Chain]]
 Arsitektur militer berbasis AI sering memiliki jalur:
  
 Dalam implementasi tanpa rem kuat:
