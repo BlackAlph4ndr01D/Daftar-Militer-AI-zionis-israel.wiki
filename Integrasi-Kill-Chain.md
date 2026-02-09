@@ -40,4 +40,4 @@ Semua tahap (Find, Fix, Track, Target, Engage, Assess) terjadi dalam satu loop t
 
 Tujuannya adalah mengalahkan kecepatan reaksi lawan (outpacing the enemy).
 
-# [[Efek Panopticon]]
+# [[Efek Panoptikon]]
