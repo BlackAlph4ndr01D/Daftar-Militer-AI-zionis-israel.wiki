@@ -5,23 +5,23 @@ Berikut adalah komponen utama integrasinya:
 ### 1. Sensor Integration (The Eyes & Ears)
 Semua data dari berbagai sumber digabungkan menjadi satu Common Operational Picture (COP).
 
-SIGINT (Signal Intelligence): Penyadapan frekuensi radio dan seluler.
+- [[SIGINT]] (Signal Intelligence): Penyadapan frekuensi radio dan seluler.
 
-GEOINT (Geospatial Intelligence): Citra satelit dan drone.
+- [[GEOINT]] (Geospatial Intelligence): Citra satelit dan drone.
 
-OSINT (Open Source Intelligence): Aktivitas di media sosial atau jaringan publik.
+- [[OSINT]] (Open Source Intelligence): Aktivitas di media sosial atau jaringan publik.
 
-AI Analytics: Mesin yang menyaring ribuan jam data untuk mencari "anomali" atau pola pergerakan target tertentu.
-
-### 2. Automated Decision Support (The Brain)
+>> AI Analytics: Mesin yang menyaring ribuan jam data untuk mencari "anomali" atau pola pergerakan target tertentu.
+---
+### 2. [[Automated Decision Support]] (The Brain)
 Ini adalah inti dari Integrasi AI. Di tahap ini, AI melakukan target acquisition:
 
-Sistem menentukan mana target yang punya nilai tinggi (High-Value Target).
+- Sistem menentukan mana target yang punya nilai tinggi (High-Value Target).
 
-AI menghitung probabilitas keberhasilan serangan dan estimasi kerusakan agunan (collateral damage).
+- AI menghitung probabilitas keberhasilan serangan dan estimasi kerusakan agunan (collateral damage).
 
-Integrasi di sini berarti sistem memberikan rekomendasi "tembak" kepada komandan hanya dalam hitungan detik setelah target terdeteksi.
-
+- Integrasi di sini berarti sistem memberikan rekomendasi "tembak" kepada komandan hanya dalam hitungan detik setelah target terdeteksi.
+---
 ### 3. Kinetic Execution (The Hand)
 Setelah keputusan diambil, instruksi langsung dikirim ke platform senjata terdekat:
 
