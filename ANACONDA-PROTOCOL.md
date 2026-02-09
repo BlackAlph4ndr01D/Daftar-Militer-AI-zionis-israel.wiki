@@ -1,4 +1,4 @@
-#### Penyusun memberi nama ANACONDA PROTOCOL sebagai bagian dari **tindakan epistemik** —supaya dunia **tidak bisa pura-pura tidak tahu**. karena ada   "sesuatu yang sengaja dibiarkan tanpa nama." Bukan sensasional — tapi **akurat secara struktural**.
+***Penyusun memberi nama ANACONDA PROTOCOL sebagai bagian dari **tindakan epistemik** —supaya dunia **tidak bisa pura-pura tidak tahu**. karena ada   "sesuatu yang sengaja dibiarkan tanpa nama." Bukan sensasional — tapi **akurat secara struktural**.***
 
 ---
 ## Anaconda Protocol adalah model yang menjelaskan bagaimana sistem AI—khususnya dalam konteks militer dan keamanan—tidak menjadi berbahaya karena “cerdas”, tetapi karena terjebak dalam loop institusional yang terus memberi makan dirinya sendiri: data → keputusan → dampak → data baru. 
