@@ -5,7 +5,9 @@
 
 ## Pendahuluan
 
-Istilah **Panoptikon** awalnya menggambarkan arsitektur penjara yang memungkinkan seorang pengawas melihat semua tanpa terlihat. Dalam konteks teknologi modern, terutama **militer AI**, konsep ini berevolusi menjadi **arsitektur pengawasan total** yang memetakan perilaku, ruang sosial, dan identitas penduduk sipil dalam skala massal.
+Istilah **Panoptikon** awalnya menggambarkan arsitektur penjara yang memungkinkan seorang pengawas melihat semua tanpa terlihat. 
+
+Dalam konteks teknologi modern, terutama **militer AI**, konsep ini berevolusi menjadi **arsitektur pengawasan total** yang memetakan perilaku, ruang sosial, dan identitas penduduk sipil dalam skala massal.
 
 Di Palestina — khususnya **Gaza (serangan & genosida)** dan **Tepi Barat (pendudukan & pencaplokan wilayah)** — efek ini bukan metafora: ia **terintegrasi langsung ke dalam infrastruktur kontrol, targeting, dan legitimasi militer**.
 
