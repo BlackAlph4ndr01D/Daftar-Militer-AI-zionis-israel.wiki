@@ -2,9 +2,9 @@ Fokus ke **OSINT (Open-Source Intelligence)** dalam **Integrasi Kill Chain**. Di
 
 Dalam integrasi ini, OSINT bukan lagi sekadar "browsing internet", melainkan pengumpulan data massal yang diolah oleh algoritma untuk menentukan target.
 ---
-### **Bagaimana OSINT Masuk dalam Integrasi Kill Chain?**
+### **Bagaimana OSINT Masuk dalam [[Integrasi Kill Chain]]?**
 
-1. **Digital Footprint Mapping (Tahap Find)**
+1. **[[Digital Footprint Mapping]] (Tahap Find)**
 AI memindai seluruh platform publik (Facebook, Instagram, X, TikTok, bahkan forum diskusi) untuk memetakan hubungan sosial target.
 * **Geotagging:** Foto yang diunggah tanpa menghapus metadata lokasi.
 * **Background Analysis:** AI mengenali bentuk bangunan, jenis pohon, atau garis cakrawala di latar belakang foto untuk menentukan koordinat pasti.
