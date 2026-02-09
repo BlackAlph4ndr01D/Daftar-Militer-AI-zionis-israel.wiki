@@ -2,8 +2,12 @@
 
    
 
-**Geolocation Tracking** adalah teknologi inti dalam sistem pengawasan modern yang memungkinkan pelacakan posisi individu atau kelompok secara kontinu. Dalam konteks militer AI, teknologi ini tidak lagi berfungsi sebagai alat navigasi, melainkan sebagai **mekanisme seleksi target**, **kontrol populasi**, dan **penyusunan pola hidup ([[Pattern of Life Analysis]])**.  
-Di Palestina—khususnya Gaza dan Tepi Barat—geolocation tracking bertransformasi menjadi **alat kekuasaan struktural**, bukan sekadar instrumen teknis.
+**Geolocation Tracking** adalah teknologi inti dalam sistem pengawasan modern yang memungkinkan pelacakan posisi individu atau kelompok secara kontinu. 
+
+***Dalam konteks militer AI, teknologi ini tidak lagi berfungsi sebagai alat navigasi, melainkan sebagai **mekanisme seleksi target**, **kontrol populasi**, dan **penyusunan pola hidup ([[Pattern of Life Analysis]])**.***  
+
+
+Di Palestina—khususnya Gaza dan Tepi Barat—geolocation tracking/Geolocating bertransformasi menjadi **alat kekuasaan struktural**, bukan sekadar instrumen teknis.
 
 ---
 
