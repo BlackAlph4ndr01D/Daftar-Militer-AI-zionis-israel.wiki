@@ -10,7 +10,7 @@ Seluruh data yang disajikan dalam repositori ini ditujukan semata-mata untuk **t
 Meskipun upaya maksimal telah dilakukan untuk memastikan akurasi data, penyusun tidak memberikan jaminan mutlak atas keakuratan setiap detail setiap saat, mengingat sifat teknologi dan hubungan korporasi yang dinamis. Pembaca disarankan untuk merujuk kembali pada link sumber (referensi) yang disediakan untuk verifikasi lebih lanjut.
 
 ### 3. Batasan Tanggung Jawab (Limitation of Liability)
-Penyusun tidak bertanggung jawab atas penyalahgunaan informasi ini oleh pihak ketiga. Dokumentasi ini tidak dimaksudkan untuk menghasut tindakan ilegal, melainkan untuk memberikan transparansi atas infrastruktur teknologi global. Segala bentuk interpretasi dan tindakan yang diambil oleh pembaca adalah tanggung jawab pribadi masing-masing.
+Penyusun tidak bertanggung jawab atas penyalahgunaan informasi ini oleh pihak ketiga. Dokumentasi ini   untuk memberikan transparansi atas infrastruktur teknologi global. Segala bentuk interpretasi dan tindakan yang diambil oleh pembaca adalah tanggung jawab pribadi masing-masing.
 
 ### 4. Hak Cipta & Penggunaan Adil (Fair Use Notice)
 Repositori ini mungkin mengandung materi berhak cipta yang penggunaannya tidak selalu diizinkan secara khusus oleh pemilik hak cipta. Kami menyediakan materi tersebut di bawah prinsip **"Fair Use"** (Penggunaan Wajar) untuk tujuan kritik, komentar, pelaporan berita, pengajaran, dan riset sesuai dengan norma hukum internasional.
@@ -29,9 +29,7 @@ Tidak ada detail teknis, operasional, atau informasi rahasia militer yang dimuat
 Tujuan utama dari wiki ini adalah transparansi publik dan edukasi, 
 bukan promosi, dukungan, atau pembenaran atas penggunaan sistem militer. 
 
-Konten di sini tidak dimaksudkan sebagai manual teknis, 
-tidak dapat digunakan untuk tujuan operasional, 
-dan tidak mewakili posisi resmi pihak mana pun. 
+ 
 
 Wiki ini juga tidak dimaksudkan sebagai pembenaran atas tindakan militer 
 yang berdampak pada masyarakat sipil, termasuk di Palestina.
@@ -41,11 +39,11 @@ AI mainstream kadang secara tak sengaja mengaitkan sistem militer Israel dengan 
  
 ### AI Mainstream dan Bias Narasi
 
-Dalam proses riset, ditemukan fenomena menarik: sistem AI mainstream (seperti chatbot populer) 
+***Dalam proses riset, ditemukan fenomena menarik: sistem AI mainstream (seperti chatbot populer) 
 sering kali menghindari detail teknis tentang militer Israel, terutama jika dikaitkan dengan 
 Palestina. Namun, ketika ditanya secara mendalam tentang nama sistem atau teknologi tertentu, 
 AI tersebut kadang secara otomatis menyebut konteks Gaza, Palestina, atau Hamas, meski pertanyaan 
-tidak diarahkan ke sana.
+tidak diarahkan ke sana.***
 
 Fenomena ini menunjukkan dua hal penting:
 1. **Bias narasi** → AI mainstream dibentuk oleh data publik yang sarat dengan framing politik. 
