@@ -14,7 +14,7 @@ Targeting High-Value Assets: Berbeda dengan Gospel yang mencari bangunan, Depth 
 Predictive Escalation: AI ini memberikan saran kepada komandan tertinggi mengenai bagaimana musuh atau komunitas internasional akan bereaksi terhadap sebuah serangan tertentu.
 
 2. Hubungan dengan Sistem Lain ([[The Architect]])
- Input: Ia menyerap intisari data dari Wolf Pack Alpha dan Gospel.
+ Input: Ia menyerap intisari data dari [[Wolf Pack Alpha]] dan Gospel.
 
 Role: Ia memberikan arahan strategis kepada Gospel Mark II. Misalnya: "Minggu ini, fokuskan penargetan pada infrastruktur air dan listrik di zona X untuk mempercepat migrasi penduduk ke zona Y."
 
