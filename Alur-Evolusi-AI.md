@@ -21,6 +21,7 @@ C --> C2[🔴 Privasi Hilang Total]
 C --> C3[🔴 Suara Palestina Dibungkam Global]
 C --> C4[🔴 Sejarah Digital Palestina Terhapus]
 
+```
 ---
 
 # 📊 Ringkasan Evolusi AI & Dampak ke Palestina
