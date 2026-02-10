@@ -35,3 +35,5 @@ Denial of Service (DoS): Memutus koneksi ponsel target sama sekali sehingga dia 
 Begitu IMSI-Catcher di drone menangkap sinyal target, data lokasi langsung masuk ke Integrasi Kill Chain, dan senjata presisi bisa diluncurkan tanpa perlu konfirmasi manual yang lama.
 
 ***Pesan  :  Bahwa IMSI-Catcher adalah alasan kenapa pejuang berpengalaman sering kali melepas baterai ponsel (jika bisa) atau meninggalkan ponsel mereka jauh dari lokasi persembunyian. Di medan perang modern, ponsel bukan lagi alat komunikasi, melainkan suar (beacon) yang memandu peluru ke arah Anda.***
+
+## [[Geolocation Tracking]]
