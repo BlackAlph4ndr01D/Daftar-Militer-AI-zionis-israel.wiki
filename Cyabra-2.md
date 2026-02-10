@@ -46,4 +46,4 @@ Dari perspektif dukung Palestina, Cyabra 2 adalah tool represi yang automate gen
 
 - Complicit [[BigTech]] (Google Nimbus dukung cloud), dengan kritik etis: automate dehumanisasi Palestina sebagai "data target".   Ini normalisasi perang AI, langgar IHL soal proporsionalitas.
 
-Untuk visual Cyabra 2 (sistem surveillance AI Israel di Palestina):
+ 
