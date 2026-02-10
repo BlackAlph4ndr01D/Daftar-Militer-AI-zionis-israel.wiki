@@ -1,4 +1,4 @@
-Ini adalah dimensi baru yang sangat berbahaya dalam perang infhttps://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/_newormasi. Di saat militer Zionis menggunakan AI untuk menyerang secara fisik, mereka juga menggunakan sistem seperti DeepFake Detector untuk menguasai narasi digital dan melakukan Psychological Operations (PsyOps).
+Ini adalah dimensi baru yang sangat berbahaya dalam perang informasi. Di saat militer Zionis menggunakan AI untuk menyerang secara fisik, mereka juga menggunakan sistem seperti DeepFake Detector untuk menguasai narasi digital dan melakukan Psychological Operations (PsyOps).
 
   DeepFake Detector dalam konteks militer dan intelijen  
 
