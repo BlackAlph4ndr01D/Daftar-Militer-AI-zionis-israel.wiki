@@ -21,7 +21,7 @@ Geolocation Tracking merujuk pada proses:
 Dalam sistem AI militer, data ini diintegrasikan dengan:
 - **[[ISR]] (Intelligence, Surveillance, Reconnaissance)**,
 - **[[Targeting AI]]**,
-- **[[Predictive Policing]] / [[Predictive Strike Systems]]**.
+- **[[Predictive Policing]] / [[Predictive Strike Systems (PSS)]]**.
 
 ---
 
