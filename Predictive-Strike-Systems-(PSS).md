@@ -1,4 +1,4 @@
-##Jika [[Integrasi Kill Chain]] adalah prosesnya, maka PSS adalah "Pre-emptive Engine" atau mesin ramalannya.
+##  Jika [[Integrasi Kill Chain]] adalah prosesnya, maka PSS adalah "Pre-emptive Engine" atau mesin ramalannya.
 
  Ini adalah puncak dari integrasi AI militer di mana serangan dilakukan bukan berdasarkan apa yang sedang terjadi, tapi berdasarkan apa yang kemungkinan besar akan terjadi.
 
