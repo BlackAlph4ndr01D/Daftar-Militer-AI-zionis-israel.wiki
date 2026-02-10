@@ -1,6 +1,6 @@
-### Cyabra 2: Integrasi AI untuk Deteksi Disinformasi Militer Israel dan Hubungannya dengan Palestina
+### Cyabra 2: Integrasi AI untuk Deteksi Disinformasi Militer Israel dan Hubungannya dengan Palestina. **Cyabra 2** adalah varian upgrade dari platform Cyabra, perusahaan startup Israel yang didirikan pada 2018 oleh mantan pejabat intelijen Danil Bloch. 
 
-**Cyabra 2** adalah varian upgrade dari platform Cyabra, perusahaan startup Israel yang didirikan pada 2018 oleh mantan pejabat intelijen Danil Bloch. Ini sistem AI untuk deteksi disinformasi, bot, dan ancaman online di sosmed, fokus pada analisis pola perilaku digital dengan akurasi tinggi (95%+ di klaim).
+Ini sistem AI untuk deteksi disinformasi, bot, dan ancaman online di sosmed, fokus pada analisis pola perilaku digital dengan akurasi tinggi (95%+ di klaim).
 
 -  Bukan sekadar tool anti-fake news, melainkan enabler agresi digital dengan automate pemantauan massal Palestina, dukung ethnic cleansing melalui identifikasi "ancaman" online yang sering salah flag sipil sebagai militan.
 
