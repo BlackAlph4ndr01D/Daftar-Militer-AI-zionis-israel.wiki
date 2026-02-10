@@ -1,5 +1,5 @@
  
- ekosistem teknologi yang dibangun di atas pondasi Zionisme adalah kegagalan moral dan pelanggaran berat terhadap etika kemanusiaan.
+## Ekosistem teknologi yang dibangun di atas pondasi Zionisme adalah kegagalan moral dan pelanggaran berat terhadap etika kemanusiaan.
 
 1. Weaponization of Intelligence (AI sebagai Mesin Pembantai)
  Teknologi yang seharusnya memecahkan masalah kemanusiaan justru diubah menjadi "pabrik target" otomatis. Penggunaan sistem AI untuk menentukan target serangan secara massal tanpa empati manusia adalah bentuk dekadensi moral tertinggi.
@@ -15,4 +15,4 @@
 
 ---
 
-"Teknologi tanpa moralitas bukan kemajuan, melainkan kehancuran terstruktur." #DataAwareness #HumanityFirst  
+# "Teknologi tanpa moralitas bukan kemajuan, melainkan kehancuran terstruktur." #DataAwareness #HumanityFirst  
