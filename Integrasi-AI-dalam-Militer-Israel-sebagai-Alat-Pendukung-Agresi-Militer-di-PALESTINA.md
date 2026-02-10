@@ -40,7 +40,7 @@ Di 2025, perang siber Iran-Israel tunjukkan spillover global, dengan AI Israel t
 
 #### 5. Masa Depan Integrasi AI di Militer Israel
 
-Di 2025, tren naik: [[AI Brigade]] target "satu tank jadi 100" dengan AI amplifikasi, dan sistem ISTAR (Intelligence, Surveillance, Target Acquisition, Reconnaissance) berbasis AI untuk akuisisi target cepat. Palantir dan big tech AS terus dukung, tapi ada resistensi global seperti embargo tech ke Israel.  Jika gak ada regulasi internasional, integrasi ini bisa jadi model untuk perang AI global, tapi dengan risiko etis tinggi seperti bias dan korban sipil massal.
+Di 2025, tren naik:  [AI Brigade](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/AI-Brigade-%E2%80%90-BINA-Divison)  target "satu tank jadi 100" dengan AI amplifikasi, dan sistem ISTAR (Intelligence, Surveillance, Target Acquisition, Reconnaissance) berbasis AI untuk akuisisi target cepat. Palantir dan big tech AS terus dukung, tapi ada resistensi global seperti embargo tech ke Israel.  Jika gak ada regulasi internasional, integrasi ini bisa jadi model untuk perang AI global, tapi dengan risiko etis tinggi seperti bias dan korban sipil massal.
 
 Kesimpulan objektif: Integrasi militer AI beri keunggulan strategis Israel, tapi faktanya adalah biaya manusiawi—meningkatkan korban sipil dan pelanggaran hukum. Analisis ini berdasarkan sumber factual, dan tetap dimonitoring lebih lanjut untuk update 2026.
 
