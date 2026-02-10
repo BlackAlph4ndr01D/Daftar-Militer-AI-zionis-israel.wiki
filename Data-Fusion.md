@@ -1,6 +1,6 @@
-### Jika **Algorithmic Targeting** adalah vonisnya, maka **Data Fusion** adalah proses persidangannya di balik layar.
+1. ### Jika **Algorithmic Targeting** adalah vonisnya, maka **Data Fusion** adalah proses persidangannya di balik layar.
 
-Dalam **Integrasi Kill Chain**, **Data Fusion** adalah proses mengintegrasikan data yang sangat banyak dan berbeda jenis (heterogen) untuk menghasilkan informasi yang jauh lebih akurat dan mematikan daripada jika data tersebut berdiri sendiri.
+Dalam **[[Integrasi Kill Chain]]**, **Data Fusion** adalah proses mengintegrasikan data yang sangat banyak dan berbeda jenis (heterogen) untuk menghasilkan informasi yang jauh lebih akurat dan mematikan daripada jika data tersebut berdiri sendiri.
 
 Berikut adalah bagaimana **Data Fusion** bekerja dalam sistem militer AI:
 
@@ -38,6 +38,6 @@ Data Fusion adalah musuh yang paling sulit dilawan karena ia bersifat **multi-di
 ---
 
 **Pesan  :**
-  **Data Fusion** sebagai **"Perekat"** seluruh sistem. Tanpa fusion, teknologi-teknologi canggih tadi hanyalah potongan puzzle yang berserakan. Dengan fusion, mereka menjadi satu mesin pembunuh yang koheren dalam **Apartheid Spasial Digital**.
+  **Data Fusion** sebagai **"Perekat"** seluruh sistem. Tanpa fusion, teknologi-teknologi canggih tadi hanyalah potongan puzzle yang berserakan. Dengan fusion, mereka menjadi satu mesin pembunuh yang koheren dalam **[[Apartheid Spasial Digital]]**.
 
  🐍🛡️💻 
