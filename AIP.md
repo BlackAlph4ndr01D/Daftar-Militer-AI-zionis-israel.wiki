@@ -1,5 +1,7 @@
-[ENTITY PROFILE: AIP (Advanced Intelligence Platforms)]
-Role in Ecosystem: Intelligence Orchestrator & Target Bank Generator. Relationship: Dioperasikan di bawah payung strategis Rafael, sering kali dikembangkan melalui pendanaan dan sinergi dari RDC.
+## AIP (Advanced Intelligence Platforms) 
+Role in Ecosystem: Intelligence Orchestrator & Target Bank Generator. 
+
+Relationship: Dioperasikan di bawah payung strategis Rafael, sering kali dikembangkan melalui pendanaan dan sinergi dari RDC.
 
 1. The "Synthesizer" (Penyintesis Data)
 Jika Level 1 menyediakan tempat (Cloud) dan Level 2 menyediakan alat (Algoritma), AIP adalah platform tempat eksekusi intelijen itu terjadi.
