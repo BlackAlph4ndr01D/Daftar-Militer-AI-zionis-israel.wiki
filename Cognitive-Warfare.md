@@ -46,6 +46,6 @@ Sinopsis Hubungan: "The Double Erasure"
 Cognitive Warfare memanfaatkan bias konfirmasi dan kelelahan informasi masyarakat dunia. Pembersihan etnis di Palestina terjadi secara perlahan (incremental genocide), dan perang kognitif memastikan bahwa setiap tahapannya terlihat seperti "insiden keamanan kecil" atau "konflik dua pihak yang seimbang."
 
  
+Baca juga 👇: 
 
-
- ### [[Hasbara, Unit 8200, AIMS, Team Jorge, dan Big Tech ekosistem penindasan digital]]
+ ###  [Hasbara, Unit 8200, AIMS, Team Jorge, dan Big Tech ekosistem penindasan digital](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Hasbara,-Unit-8200,-AIMS,-Team-Jorge,-dan-Big-Tech------ekosistem-penindasan-digital)
