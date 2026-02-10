@@ -7,7 +7,7 @@ Analisis ini membahas integrasi kecerdasan buatan (AI) dalam militer Israel seba
 #### 1. Konteks Historis dan Pengembangan AI Militer Israel
 zionist Israel telah mengintegrasikan AI sejak 2010-an melalui Unit [[8200]] (unit intelijen cyber elit IDF), awalnya untuk analisis data. 
 
-Pada 2023-2025, integrasi ini   sebagai respons terhadap serangan 7 Oktober 2023 dan genosida di Gaza yang berkepanjangan. Kementerian Pertahanan Israel (MOD) membentuk "[[Administrasi AI]]" pada Januari 2025 untuk sentralisasi kemampuan, termasuk [[AI Brigade]] "Bina" pada Desember 2025. 
+Pada 2023-2025, integrasi ini   sebagai respons terhadap serangan 7 Oktober 2023 dan genosida di Gaza yang berkepanjangan. Kementerian Pertahanan Israel (MOD) membentuk "[[Administrasi AI]]" pada Januari 2025 untuk sentralisasi kemampuan, termasuk  [AI Brigade](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/AI-Brigade-%E2%80%90-BINA-Divison) "Bina" pada Desember 2025. 
 
 Ini "jembatan hidup" antara kebutuhan militer dan inovasi teknologi, dengan kolaborasi swasta seperti [[Microsoft]], [[Google]], dan [[Amazon]] melalui Project Nimbus (kontrak cloud AI senilai miliaran dolar). Pengembangan ini didorong kegagalan intelijen konvensional.  
 
