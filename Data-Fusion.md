@@ -1,4 +1,4 @@
-Ini adalah "wadah" besar tempat semua istilah yang sudah kita bedah tadi bertemu. Jika **Algorithmic Targeting** adalah vonisnya, maka **Data Fusion** adalah proses persidangannya di balik layar.
+### Jika **Algorithmic Targeting** adalah vonisnya, maka **Data Fusion** adalah proses persidangannya di balik layar.
 
 Dalam **Integrasi Kill Chain**, **Data Fusion** adalah proses mengintegrasikan data yang sangat banyak dan berbeda jenis (heterogen) untuk menghasilkan informasi yang jauh lebih akurat dan mematikan daripada jika data tersebut berdiri sendiri.
 
