@@ -43,4 +43,4 @@ C --> C4[🔴 Sejarah Digital Palestina Terhapus]
 🦁   commentary:  
 “Dengan flowchart + tabel ini,  visualisasi alur evolusi AI, plus ringkasan komparatif yang langsung menunjukkan level risiko. Kombinasi keduanya   kuat secara analitis dan mudah dipahami.”
 
-  [[Artificial General Intelligence (AGI)]] >> [[Home]]
+  [[AGI (Artificial General Intelligence)]] >> [[Home]]
