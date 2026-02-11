@@ -14,7 +14,14 @@ Bahasa Ibrani (Israel): AI Meta terbukti jauh lebih "permisif". Investigasi mene
 
 Berdasarkan laporan Business for Social Responsibility (BSR) yang dipesan Meta sendiri:
 
-MetrikBahasa Arab (Dialek Palestina/Levant)Bahasa IbraniFalse Positive RateSangat Tinggi. Konten damai atau jurnalistik sering salah dianggap sebagai konten kekerasan.Rendah. Konten yang benar-benar mengandung kebencian justru sering dianggap "aman".Kapasitas AIMemiliki ribuan kata kunci "berbahaya" di database Andromeda.Minim daftar kata kunci untuk kelompok ekstremis sayap kanan.Konteks BudayaAI gagal membedakan antara kutipan religius dengan ajakan kekerasan.AI gagal mengenali retorika dehumanisasi yang halus.
+- MetrikBahasa Arab (Dialek Palestina/Levant)
+- Bahasa Ibrani False Positive Rate Sangat Tinggi. 
+- Konten damai atau jurnalistik sering salah dianggap sebagai konten kekerasan.Rendah. 
+- Konten yang benar-benar mengandung kebencian justru sering dianggap "aman".
+- Kapasitas AI Memiliki ribuan kata kunci "berbahaya" di database [[Andromeda]].
+- Minim daftar kata kunci untuk kelompok ekstremis sayap kanan.
+- Konteks Budaya AI gagal membedakan antara kutipan religius dengan ajakan kekerasan.
+- AI gagal mengenali retorika dehumanisasi yang halus.
 
 3. "The Keyword Trap" (Jebakan Kata Kunci)
 
