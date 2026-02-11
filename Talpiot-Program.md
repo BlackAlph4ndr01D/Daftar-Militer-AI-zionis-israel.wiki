@@ -32,6 +32,8 @@ Dari sudut pandang pro-Palestina, Talpiot dikritik sebagai saluran untuk AI yang
 
 ### Lulusan Terkenal Talpiot Program dan Kontribusi Spesifik di Gaza
 
+### Lulusan Terkenal Talpiot Program dan Kontribusi Spesifik di Gaza
+
 #### Versi Bahasa Indonesia
 
 | Nama Lulusan        | Posisi / Karier Utama                                | Kontribusi Spesifik di Gaza                                                                 | Analisa Etis / Kritik                                                                 |
@@ -39,6 +41,14 @@ Dari sudut pandang pro-Palestina, Talpiot dikritik sebagai saluran untuk AI yang
 | **Eli Mintz**        | Pendiri Compugen (bioteknologi)                      | Sensor Power Number untuk targeting real-time; dipakai IDF sejak 2010-an                     | Presisi tanpa akuntabilitas → false positive tinggi, korban sipil meningkat            |
 | **Uri Alon**         | Profesor Systems Biology, Weizmann Institute         | Algoritma *pattern of life* (Lavender) untuk targeting otomatis sejak 2023                   | Efisiensi tinggi → genosida algoritmis, bias data rasial                               |
 | **Yoav Freund**      | Profesor UC San Diego, pemenang Gödel Prize          | Algoritma prediksi ancaman untuk drone otonom Heron TP, dipakai sejak 2023                   | Normalisasi perang AI, melanggar IHL soal proporsionalitas                             |
-| **Elon Linden
+| **Elon Lindenstrauss** | Profesor Matematika, Hebrew University, Fields Medal | Algoritma deep learning untuk sistem Gospel, targeting bangunan otomatis sejak 2023          | Presisi tinggi → mendukung ethnic cleansing, hancurkan rumah sipil                     |
+| **Oren Setter**      | Ahli Belfer Center Harvard                           | Sistem intelijen Power Number, dipakai sejak 2023 dalam Operasi Iron Swords                  | Complicit dalam genosida, tingkatkan ketergantungan AI militer                         |
+
+**Kritik:** Lulusan Talpiot mendukung AI “battle-tested” di Palestina sebagai laboratorium, memanfaatkan genosida untuk ekspor teknologi, melanggar hak asasi manusia.
+
+---
+
+
+
 
 # [[DIVISI AI ZIONIST ISRAEL]]
