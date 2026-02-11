@@ -1,4 +1,4 @@
-## "Green Channel adalah penghapus sejarah digital." Jika BlueField bekerja di kegelapan (kabel), Green Channel bekerja di ruang rapat yang terang benderang antara korporasi besar (Meta) dan militer. 
+### "Green Channel adalah penghapus sejarah digital." Jika BlueField bekerja di kegelapan (kabel), Green Channel bekerja di ruang rapat yang terang benderang antara korporasi besar (Meta) dan militer. 
 ---
 1. Jalur Prioritas "Tanpa Antre"
 Biasanya, kalau orang laporin konten, itu masuk ke sistem moderasi biasa yang butuh waktu lama. Green Channel adalah jalur khusus (API atau portal khusus) yang diberikan Meta kepada Israeli Cyber Unit.
@@ -23,7 +23,7 @@ Di bawah alasan "Emergency Disclosure Requests", Meta bisa memberikan alamat IP 
 ## "The Funnel of Death" (Corong Kematian).  masuk   sebagai seorang profil media sosial, dan keluar  sebagai target serangan udara.
 
 
-1.   Identity & Psychology (FACEBOOK)
+1.   Identity & Psychology ([[FACEBOOK]])
 - Fungsi: Di sinilah "profil akun pengguna facebook" ditentukan. Facebook memetakan ideologi, jaringan keluarga, dan profil psikologis lu.
 
 - Status: The Identity Provider. Di sini target dipilih bukan karena apa yang dia lakukan, tapi karena "siapa" dia di jaringan sosialnya.
