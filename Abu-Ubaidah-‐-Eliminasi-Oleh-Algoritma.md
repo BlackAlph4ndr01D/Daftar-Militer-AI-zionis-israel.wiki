@@ -53,6 +53,6 @@ Kesimpulan Akhir
 
 Secara tajam dan lugas, syahidnya Abu Ubaidah adalah bukti bahwa Palestina sedang menghadapi "Mesin Pembunuh Paling Canggih dalam Sejarah Manusia". Militer zionist telah mengubah tanah Palestina menjadi laboratorium hidup bagi AI pembunuh.
 
-Namun, secara spiritual dan sosiologis, AI tetaplah benda mati. Ia bisa memetakan koordinat, tapi ia tidak bisa memetakan takdir. Ia bisa menghancurkan tubuh, tapi ia tidak bisa menghancurkan ideologi kebebasan. Di hadapan ALLOH, kesyahidan adalah kemenangan sejati yang melampaui segala perhitungan algoritma duniawi.
+### Namun, secara spiritual dan sosiologis, AI tetaplah benda mati. Ia bisa memetakan koordinat, tapi ia tidak bisa memetakan takdir. Ia bisa menghancurkan tubuh, tapi ia tidak bisa menghancurkan ideologi kebebasan. Di hadapan ALLOH, kesyahidan adalah kemenangan sejati yang melampaui segala perhitungan algoritma duniawi.
 
 >> [[home]]  >> [[Drone Systems]] >> [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list) 
