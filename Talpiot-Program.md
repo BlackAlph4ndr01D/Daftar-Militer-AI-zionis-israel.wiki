@@ -28,4 +28,17 @@ Dari sudut pandang pro-Palestina, Talpiot dikritik sebagai saluran untuk AI yang
 
  Inovasi para lulusannya mengotomatiskan penindasan di Tepi Barat (misalnya, penangkapan prediktif) dan serangan di Gaza, memperburuk korban sipil (lebih dari 72.000 sejak 2023) dan pengungsian paksa. HRW dan Amnesty International menyebut teknologi semacam itu sebagai pendukung apartheid, dengan perusahaan alumni Talpiot yang meraup keuntungan dari ekspor yang "teruji dalam pertempuran" sambil mengabaikan akar penyebab pendudukan.
  
+---
+
+### Lulusan Terkenal Talpiot Program dan Kontribusi Spesifik di Gaza
+
+#### Versi Bahasa Indonesia
+
+| Nama Lulusan        | Posisi / Karier Utama                                | Kontribusi Spesifik di Gaza                                                                 | Analisa Etis / Kritik                                                                 |
+|----------------------|------------------------------------------------------|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
+| **Eli Mintz**        | Pendiri Compugen (bioteknologi)                      | Sensor Power Number untuk targeting real-time; dipakai IDF sejak 2010-an                     | Presisi tanpa akuntabilitas → false positive tinggi, korban sipil meningkat            |
+| **Uri Alon**         | Profesor Systems Biology, Weizmann Institute         | Algoritma *pattern of life* (Lavender) untuk targeting otomatis sejak 2023                   | Efisiensi tinggi → genosida algoritmis, bias data rasial                               |
+| **Yoav Freund**      | Profesor UC San Diego, pemenang Gödel Prize          | Algoritma prediksi ancaman untuk drone otonom Heron TP, dipakai sejak 2023                   | Normalisasi perang AI, melanggar IHL soal proporsionalitas                             |
+| **Elon Linden
+
 # [[DIVISI AI ZIONIST ISRAEL]]
