@@ -20,4 +20,4 @@
 **AI Militer Israel bukan alat presisi, melainkan alat amplifikasi kekerasan.** Ia mempercepat pembunuhan, melegitimasi kesalahan algoritma sebagai "kerusakan tambahan", dan mempermanenkan penjajahan melalui pengawasan digital yang total.
 
 ---
-# [[HOME]] 🤖🌑 [[ANACONDA PROTOCOL]]  🐍🛡️🔥
+# [[HOME]] >> [[ANACONDA PROTOCOL]]  🐍🛡️🔥
