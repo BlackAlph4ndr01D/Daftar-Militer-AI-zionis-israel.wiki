@@ -1,4 +1,4 @@
-Dalam ekosistem AI militer Israel, istilah "Hunter" biasanya merujuk pada salah satu dari dua hal utama: sistem unit drone bunuh diri (Loitering Munition) atau algoritma dalam sistem pencari target otomatis
+### Dalam ekosistem AI militer Israel, istilah "Hunter" biasanya merujuk pada salah satu dari dua hal utama: sistem unit drone bunuh diri (Loitering Munition) atau algoritma dalam sistem pencari target otomatis
 
 Konsep Hunter-Killer dalam militer Israel telah berevolusi dari sekadar taktik manual menjadi sistem yang sepenuhnya digerakkan oleh Targeting AI. Di wilayah Palestina, sistem ini menciptakan lingkaran serangan yang sangat cepat dan mematikan.
 
@@ -24,7 +24,7 @@ Berikut adalah detail mendalam mengenai bagaimana integrasi AI mengubah fungsi "
 
 Fase ini dilakukan oleh AI yang memproses data dari berbagai sensor tanpa henti.
 
-Platform: Biasanya menggunakan drone MALE (Medium-Altitude Long-Endurance) seperti Hermes 900 (Kochav) atau drone intai siluman.
+Platform: Biasanya menggunakan drone MALE (Medium-Altitude Long-Endurance) seperti [[Hermes 900]] (Kochav) atau drone intai siluman.
 
 Targeting AI: Drone ini dilengkapi dengan perangkat lunak AI yang mampu melakukan Object Detection secara mandiri.
 
