@@ -1,4 +1,4 @@
-****Ketimpangan moderasi antara bahasa Arab dan Ibrani dalam sistem AI Meta (yang ditenagai infrastruktur NVIDIA) adalah salah satu bukti paling nyata dari bias algoritmik. Laporan internal Meta dan investigasi independen mengungkap adanya standar ganda yang tajam.
+### Ketimpangan moderasi antara bahasa Arab dan Ibrani dalam sistem AI Meta (yang ditenagai infrastruktur NVIDIA) adalah salah satu bukti paling nyata dari bias algoritmik. Laporan internal Meta dan investigasi independen mengungkap adanya standar ganda yang tajam.
 
 Berikut adalah perbandingan objektif bagaimana sistem Andromeda dan AI Meta memperlakukan kedua bahasa tersebut:
 
