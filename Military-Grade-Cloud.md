@@ -1,5 +1,5 @@
 ##  Military-Grade Cloud (Awan Militer Murni)
-Ini adalah infrastruktur yang sejak awal dibangun khusus untuk kebutuhan tempur.
+### Ini adalah infrastruktur yang sejak awal dibangun khusus untuk kebutuhan tempur.
 
 Keamanan: Menggunakan standar enkripsi tingkat tertinggi (seperti [[FIPS 140-2]] atau lebih tinggi) dan seringkali bersifat [[Air-Gapped]] (terputus dari internet publik).
 
