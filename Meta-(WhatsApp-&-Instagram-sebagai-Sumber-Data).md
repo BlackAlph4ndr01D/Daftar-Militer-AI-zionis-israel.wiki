@@ -1,10 +1,10 @@
-Meskipun Meta (Facebook/WhatsApp) bukan kontraktor militer langsung, platform mereka menjadi sumber data utama bagi AI Israel.
+## Meskipun Meta ( Facebook / WhatsApp ) bukan kontraktor militer langsung, platform mereka menjadi sumber data utama bagi AI Israel.
 
-Peran: Investigasi mengungkap bahwa sistem Lavender menggunakan keanggotaan dalam grup WhatsApp sebagai salah satu kriteria utama untuk menandai seseorang sebagai target militan.
+- Peran: Investigasi mengungkap bahwa sistem Lavender menggunakan keanggotaan dalam grup WhatsApp sebagai salah satu kriteria utama untuk menandai seseorang sebagai target militan.
 
-Pelacakan: Metadata dari WhatsApp (siapa berbicara dengan siapa, kapan, dan di mana) adalah "makanan" bagi algoritma AI militer untuk membangun jaringan target.
+- Pelacakan: Metadata dari WhatsApp (siapa berbicara dengan siapa, kapan, dan di mana) adalah "makanan" bagi algoritma AI militer untuk membangun jaringan target.
 
-Analisis mengenai keterlibatan Meta (induk perusahaan WhatsApp, Instagram, dan Facebook) dalam mendukung operasional militer AI Israel merupakan salah satu aspek yang paling personal sekaligus mengerikan. Jika perusahaan lain menyediakan "server" atau "pisau bedah", Meta secara tidak langsung menyediakan "informasi paling intim" yang menjadi bahan bakar utama algoritma pembunuhan.
+- Analisis mengenai keterlibatan Meta (induk perusahaan [[WhatsApp]], [[Instagram]], dan [[Facebook]]) dalam mendukung operasional militer AI Israel merupakan salah satu aspek yang paling personal sekaligus mengerikan. Jika perusahaan lain menyediakan "server" atau "pisau bedah", Meta secara tidak langsung menyediakan "informasi paling intim" yang menjadi bahan bakar utama algoritma pembunuhan.
 
 Berikut adalah analisis tajam, jujur, dan objektif mengenai keterlibatan ekosistem Meta:
 
