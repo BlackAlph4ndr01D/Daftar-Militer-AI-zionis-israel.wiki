@@ -1,4 +1,6 @@
-Habsora (bahasa Ibrani untuk "The Gospel") adalah sistem yang benar-benar mengubah wajah perang modern di Gaza menjadi "industri pembunuhan". Jika sistem lain yang kita bahas berfungsi untuk mengawasi, Habsora adalah pabrik yang memproduksi target serangan.
+## Habsora (bahasa Ibrani untuk "The Gospel") adalah sistem yang benar-benar mengubah wajah perang modern di Gaza menjadi "industri pembunuhan". 
+
+Jika sistem lain yang kita bahas berfungsi untuk mengawasi, Habsora adalah pabrik yang memproduksi target serangan.
 
  
 Habsora (The Gospel): The AI Target Factory
@@ -12,7 +14,7 @@ Pattern Recognition: AI ini mencari pola yang dianggap "mencurigakan" tanpa perl
 
 The "Recommendation" (Rekomendasi): Sistem akan mengeluarkan daftar koordinat target lengkap dengan estimasi "kerusakan kolateral" (jumlah warga sipil yang kemungkinan akan ikut terbunuh).
 
-2. Hubungan dengan "Pillar of Fire"
+2. Hubungan dengan "[[Pillar of Fire]]"
 
 * Habsora adalah suplier utama. Alurnya seperti ini:
 
