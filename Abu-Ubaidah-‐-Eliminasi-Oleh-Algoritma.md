@@ -1,4 +1,4 @@
-# Algoritma tidak memiliki variabel untuk menghitung bagaimana kematian seorang simbol justru melahirkan ribuan pejuang baru.
+## Algoritma tidak memiliki variabel untuk menghitung bagaimana kematian seorang simbol justru melahirkan ribuan pejuang baru.
 ---
 Secara objektif, apakah syahidnya Abu Ubaidah berarti kemenangan bagi AI militer?
 
