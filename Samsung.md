@@ -1,5 +1,5 @@
  
-Samsung, perusahaan tech raksasa Korea Selatan, punya hubungan tidak langsung dengan Palestina melalui operasi bisnisnya di Israel dan aplikasi bawaan yang diduga spyware. 
+## Samsung, perusahaan tech raksasa Korea Selatan, punya hubungan tidak langsung dengan Palestina melalui operasi bisnisnya di Israel dan aplikasi bawaan yang diduga spyware. 
 
 
 
