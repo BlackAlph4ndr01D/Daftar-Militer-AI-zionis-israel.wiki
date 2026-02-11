@@ -3,7 +3,7 @@ Samsung, perusahaan tech raksasa Korea Selatan, punya hubungan tidak langsung de
 
 
 
-Tajam: Samsung bukan sekadar penjual HP, melainkan complicit di agresi digital Zionist dengan aplikasi seperti [[AppCloud[[ yang dikembangkan [[IronSource (perusahaan Israel)]], automate pengumpulan data pengguna Palestina untuk potensi pengawasan, tingkatkan korban sipil melalui normalisasi apartheid digital. 
+Tajam: Samsung bukan sekadar penjual HP, melainkan complicit di agresi digital Zionist dengan aplikasi seperti [[AppCloud]] yang dikembangkan [[IronSource (perusahaan Israel)]], automate pengumpulan data pengguna Palestina untuk potensi pengawasan, tingkatkan korban sipil melalui normalisasi apartheid digital. 
 
 <img width="711" height="525" alt="Screenshot 2026-02-12 4 07 22 AM" src="https://github.com/user-attachments/assets/a40cae01-edcd-48fb-bde3-470a1316de08" />
 
