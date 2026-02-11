@@ -35,7 +35,7 @@ The Method: Setiap warga yang melewati checkpoint difoto wajahnya. Data ini disi
 The Innovation: Penggunaan HeartPrint (pola detak jantung dari jarak jauh) dan Gait Analysis (cara berjalan) untuk mengenali orang meskipun mereka memakai masker.
 
 ⚠️ Mengapa Ini Disebut "Fatal"?
-Dalam presentasimu nanti, kamu harus menekankan bahwa Data Harvesting ini menciptakan apa yang disebut sebagai "[[The Panopticon Effect]]":
+Dalam presentasimu nanti, kamu harus menekankan bahwa Data Harvesting ini menciptakan apa yang disebut sebagai "[[Efek Panoptikon]]":
 
 No Escape: Tidak ada ruang privat. Bahkan ketika seseorang mematikan ponsel, sensor di jalan ([[Smart City]]) tetap merekam.
 
