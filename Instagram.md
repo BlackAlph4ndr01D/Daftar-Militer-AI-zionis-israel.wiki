@@ -1,7 +1,6 @@
   **Instagram** >> **"The Emotional & Visual Intelligence Source"**. Jika [[WhatsApp]] adalah soal koordinasi, Instagram adalah soal **Open Source Intelligence ([[OSINT]])** dan **Social Mapping**.
 
-Berikut profiling **Instagram** untuk bagian **Level 3 (Social-Censorship Layer)** di repo lu:
-
+ 
 ---
 
 ### **[ PROFILING: INSTAGRAM AS A SURVEILLANCE HUB ]**
