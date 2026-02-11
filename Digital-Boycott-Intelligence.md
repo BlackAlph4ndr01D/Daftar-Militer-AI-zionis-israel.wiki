@@ -1,3 +1,18 @@
+<html><head></head><body>
+   🛑 Boycott Konvensional vs 📡 Digital Boycott Intelligence
+
+| Aspek              | Boycott Konvensional                  | Digital Boycott Intelligence                          |
+|--------------------|---------------------------------------|-------------------------------------------------------|
+| **Fokus**          | Produk tertentu (brand, barang)       | Arsitektur sistem (cloud, VC, algoritma, infrastruktur) |
+| **Sifat Aksi**     | Reaktif & viral                       | Proaktif & arsipis (berbasis data, dokumentasi)       |
+| **Basis Emosi**    | Emosional                             | Struktural & evidensial                               |
+| **Durasi**         | Jangka pendek                         | Jangka panjang, berkelanjutan                         |
+| **Kerentanan**     | Mudah dikooptasi oleh PR atau rebranding | Sulit dinegasikan karena berbasis bukti sistemik      |
+
+
+</body></html>
+
+
  </p><hr><h2>Digital Boycott Intelligence</h2><h3>Definisi Inti</h3><p><strong>Digital Boycott Intelligence (DBI)</strong> adalah pendekatan <strong>berbasis data dan arsip</strong> untuk <strong>mengidentifikasi, memetakan, dan mendokumentasikan keterlibatan teknologi, korporasi, dan infrastruktur digital</strong> dalam kejahatan sistemik—bukan sekadar memboikot produk secara emosional, tetapi <strong>memutus aliran legitimasi, data, dan normalisasi</strong>.</p><blockquote><p><strong>Bukan “jangan beli”,<br>tapi “jangan ikut memberi makan sistem.”</strong></p></blockquote><hr><h2>Apa yang Membedakan DBI dari Boycott Biasa?</h2>
 
 # 🛑 Boycott Konvensional vs 📡 Digital Boycott Intelligence
