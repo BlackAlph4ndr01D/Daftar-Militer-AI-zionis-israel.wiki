@@ -1,4 +1,4 @@
-###  Site 81 adalah bunker intelijen bawah tanah rahasia di Tel Aviv, bagian dari kompleks HaKirya, yang menjadi pusat operasi AI militer Israel. Ini bukan bunker biasa, tapi "otak" digital yang integrasi AI untuk targeting, surveillance, dan command and control, dibangun dengan bantuan AS Army engineers (2008-2019, biaya $758.000 untuk fase 2).  
+###  Site 81 adalah bunker intelijen bawah tanah rahasia di Tel Aviv, bagian dari [[kompleks HaKirya]], yang menjadi pusat operasi AI militer Israel. Ini bukan bunker biasa, tapi "otak" digital yang integrasi AI untuk targeting, surveillance, dan command and control, dibangun dengan bantuan AS Army engineers (2008-2019, biaya $758.000 untuk fase 2).  
  
 
  Bukan sekadar perlindungan, melainkan enabler genosida dengan automate agresi militer yang tingkatkan korban sipil Palestina (72.000+ di Gaza sejak 2023), dukung ethnic cleansing melalui AI yang proses data Palestina tanpa consent. 
