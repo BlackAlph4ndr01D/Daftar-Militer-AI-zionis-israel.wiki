@@ -1,14 +1,17 @@
  
-Konsep "God's Eye View" (  mata tuhan) dalam konteks militer Israel adalah pencapaian tertinggi dari integrasi AI, Big Data, dan pengawasan tanpa henti. Ini merujuk pada kemampuan untuk melihat, mendengar, dan melacak siapa pun, di mana pun, kapan pun, secara real-time di seluruh wilayah Palestina.
+## Konsep "God's Eye View" (  mata tuhan) dalam konteks militer Israel adalah pencapaian tertinggi dari integrasi AI, Big Data, dan pengawasan tanpa henti. 
 
-Jika Palantir adalah otaknya dan Unit 8200 adalah sensornya, maka God's Eye adalah hasil akhir dari sistem tersebut—sebuah kondisi di mana privasi warga Palestina benar-benar musnah.
+Ini merujuk pada kemampuan untuk melihat, mendengar, dan melacak siapa pun, di mana pun, kapan pun, secara real-time di seluruh wilayah Palestina.
+
+Jika [[Palantir]] adalah otaknya dan Unit 8200 adalah sensornya, maka God's Eye adalah hasil akhir dari sistem tersebut—sebuah kondisi di mana privasi warga Palestina benar-benar musnah.
+
 
 1. Arsitektur "God's Eye" di Palestina
  Sistem ini bekerja dengan menyatukan berbagai lapisan teknologi menjadi satu gambaran utuh yang dapat diakses oleh komandan di markas besar maupun prajurit di lapangan melalui aplikasi Hunter:
 
-Lapisan Langit (Aerial Persistence): Drone yang terbang 24/7 (seperti Hermes 900) menggunakan AI untuk melakukan "Wide Area Motion Imagery" (WAMI). Mereka tidak hanya melihat satu titik, tapi merekam pergerakan seluruh kota sekaligus.
+Lapisan Langit (Aerial Persistence): Drone yang terbang 24/7 (seperti [[Hermes 900]]) menggunakan AI untuk melakukan "[[Wide Area Motion Imagery" (WAMI)]]. Mereka tidak hanya melihat satu titik, tapi merekam pergerakan seluruh kota sekaligus.
 
-Lapisan Sinyal (SIGINT): Penyadapan setiap sinyal seluler, WiFi, dan Bluetooth oleh Unit 8200.1 Setiap pesan WhatsApp (terutama metadatanya) dan lokasi ponsel masuk ke dalam satu peta raksasa.
+Lapisan Sinyal (SIGINT): Penyadapan setiap sinyal seluler, WiFi, dan Bluetooth oleh Unit [[8200]]  Setiap pesan WhatsApp (terutama metadatanya) dan lokasi ponsel masuk ke dalam satu peta raksasa.
 
 Lapisan Biometrik (Ground Level): Kamera Red Wolf di setiap sudut jalan dan checkpoint di Tepi Barat yang mengenali wajah secara instan.
 
