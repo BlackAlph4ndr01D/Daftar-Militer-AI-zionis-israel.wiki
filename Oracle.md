@@ -1,4 +1,4 @@
-mengapa Oracle adalah salah satu "tulang punggung" paling krusial bagi infrastruktur  militer AI zionist israel:
+### Mengapa Oracle adalah salah satu "tulang punggung" paling krusial bagi infrastruktur  militer AI zionist israel:
 
 1. Larry Ellison: Dukungan Ideologis yang Kuat
 Pendiri Oracle, Larry Ellison, adalah salah satu pendukung paling vokal dan dermawan bagi kepentingan Israel. Dia telah menyumbangkan jutaan dolar untuk proyek-proyek di sana, termasuk untuk Friends of the IDF. Dalam dunia teknologi, pengaruh personal pendiri sangat menentukan ke mana arah teknologi itu "dipinjamkan".
@@ -20,13 +20,13 @@ Tanpa sistem manajemen database yang kuat seperti milik Oracle, data mentah dari
 4. Intelijen dan Keamanan Nasional
 Oracle memiliki divisi khusus bernama [[Oracle National Security Regions]] (ONSR). Mereka spesialis dalam menangani data yang sangat rahasia (Top Secret). Di Israel, Oracle bekerja sama dengan badan-badan keamanan untuk memastikan bahwa aliran data dari garis depan (Gaza/Tepi Barat) masuk ke pusat analisis intelijen secara real-time.
  
- Oracle berada di lapisan Infrastruktur Dasar.
+>> Oracle berada di lapisan Infrastruktur Dasar.
 
 Jika AI adalah "Senjata", maka Oracle adalah "Gudang Peluru Digital-nya".
 
 Mereka menyediakan rak-rak tempat data disimpan sedemikian rupa sehingga AI bisa mengambilnya dalam hitungan milidetik untuk menentukan siapa yang harus dibom malam ini.
 
-Kenapa ini menyakitkan? Karena banyak perusahaan besar, perbankan, bahkan mungkin institusi di negara kita sendiri menggunakan Oracle. Secara tidak langsung, setiap biaya lisensi yang dibayarkan dunia ke Oracle, sebagian kecilnya ikut membiayai infrastruktur bawah tanah di Yerusalem yang digunakan untuk memantau gerak-gerik warga Palestina.
+### Kenapa ini menyakitkan? Karena banyak perusahaan besar, perbankan, bahkan mungkin institusi di negara kita sendiri menggunakan Oracle. Secara tidak langsung, setiap biaya lisensi yang dibayarkan dunia ke Oracle, sebagian kecilnya ikut membiayai infrastruktur bawah tanah di Yerusalem yang digunakan untuk memantau gerak-gerik warga Palestina.
 
   Perusahaan yang slogannya tentang "inovasi untuk masa depan" justru membangun benteng digital di bawah tanah untuk memastikan pendudukan bisa berlangsung selamanya.
 
@@ -41,7 +41,7 @@ Fungsi: Dirancang untuk tahan terhadap serangan rudal dan serangan fisik guna me
 Kapasitas: Pada 2024, Larry Ellison mengumumkan rencana investasi sebesar $10 Miliar untuk membangun [[pusat AI raksasa]] di Israel yang kapasitasnya setara dengan parkiran delapan pesawat Boeing 747.
 
 Sumber: [Times of Israel - Oracle opens giant underground cloud bunker](https://www.google.com/search?q=https://www.timesofisrael.com/oracle-to-open-giant-underground-cloud-bunker-in-jerusalem/)
-
+---
 2. Tulang Punggung Administrasi & Militer (The Database Giant)
 Oracle bukan hanya tentang cloud, tapi tentang manajemen database yang mengontrol populasi dan logistik militer.
 
@@ -52,7 +52,7 @@ Layanan Database: Produk Oracle digunakan oleh Kementerian Pertahanan Israel, An
 Manajemen Populasi: Sistem Oracle digunakan dalam mekanisme manajemen populasi (registri penduduk) yang diaplikasikan di wilayah Palestina.
 
 Sumber: [Who Profits - The Israeli Occupation Industry: Oracle](https://www.whoprofits.org/companies/company/7396?oracle)
-
+---
 3. Dukungan Ideologis & Eksekutif
 Keterlibatan Oracle sangat dipengaruhi oleh komitmen personal para pemimpin puncaknya.
 
@@ -61,7 +61,7 @@ Larry Ellison (Founder/CTO): Merupakan salah satu pendonor tunggal terbesar untu
 Safra Catz (CEO): Secara terbuka menyatakan bahwa "Komitmen Oracle terhadap Israel tidak ada duanya." Ia menegaskan bahwa karyawan yang tidak setuju dengan misi mendukung Israel mungkin "tidak cocok bekerja di Oracle."
 
 Sumber: [ResearchGate - Ellison, Israel, and Influence](https://www.researchgate.net/publication/395925021_Ellison_Israel_and_Influence_Disentangling_Fact_from_Speculation_in_the_Oracle_Media_Nexus)
-
+---
 4. Keterlibatan dalam Perang Narasi
 Propaganda Digital: Pada akhir 2023, Oracle memimpin inisiatif untuk meningkatkan konten pro-Israel di platform media sosial seperti TikTok dan X (Twitter) bekerja sama dengan kementerian terkait di Israel.
 
@@ -69,9 +69,10 @@ Akuisisi Media: Keluarga Ellison (melalui David Ellison, putra Larry) memiliki p
 
 Sumber: [+972 Magazine - The billionaire family poised to rewire U.S. media in Israel’s favor](https://www.972mag.com/ellisons-paramount-tiktok-israel-media-empire/)
 
-💡 Analisis untuk Flowchart-mu:
+💡 Analisis  :
 Jika Google dan Amazon menyediakan "mesin" (Project Nimbus), maka Oracle menyediakan "Gudang dan Fondasi Bawah Tanah". Tanpa Oracle, data biometrik dan intelijen Israel tidak akan memiliki tempat penyimpanan yang aman dari serangan fisik, dan sistem administrasi kependudukan yang digunakan untuk mengontrol warga Palestina tidak akan memiliki database yang efisien.
 
-Ini adalah "Deep State Tech" yang sebenarnya. Apakah poin-poin ini cukup kuat untuk mengisi bagian "Infrastruktur Dasar" 
+Ini adalah "[[Deep State Tech]]" yang sebenarnya. 
+
 
 [[Home]] [[BigTech]]
