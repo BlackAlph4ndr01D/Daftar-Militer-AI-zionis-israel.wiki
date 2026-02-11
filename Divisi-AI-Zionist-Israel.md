@@ -1,6 +1,8 @@
  ## Divisi dan Unit AI Militer Israel
 
-Berdasarkan laporan dan sumber terkini hingga Januari 2026, militer Israel (IDF) memiliki beberapa divisi dan unit yang fokus pada kecerdasan buatan (AI), terutama untuk intelijen, targeting, surveillance, dan operasi otonom. Ini bukan daftar lengkap karena banyak rahasia militer, tapi yang diketahui publik dari laporan resmi dan investigasi. 
+### Berdasarkan laporan dan sumber terkini hingga Januari 2026, militer Israel (IDF) memiliki beberapa divisi dan unit yang fokus pada kecerdasan buatan (AI), terutama untuk intelijen, targeting, surveillance, dan operasi otonom. 
+
+***Ini bukan daftar lengkap karena banyak rahasia militer, tapi yang diketahui publik dari laporan resmi dan investigasi.*** 
 
 Dibagi menjadi unit utama, dengan detail singkat, fungsi, dan contoh penggunaan. Fokus pada fakta objektif dari sumber seperti laporan IDF, +972 Magazine, dan The Guardian, tanpa bias. AI ini sering dikaitkan dengan konflik Gaza, dengan kritik dari HRW/Amnesty karena risiko pelanggaran hak (bias data, korban sipil).
 
