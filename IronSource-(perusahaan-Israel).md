@@ -1,8 +1,10 @@
+
+> **ironSource adalah perusahaan mobile monetization asal Israel yang menyediakan SDK pengumpul data perilaku skala besar—sebuah teknologi dual-use yang berpotensi menjadi sensor pasif dalam ekosistem pengawasan dan intelijen modern.**
  
-### IronSource adalah perusahaan Israel yang didirikan pada 2010, spesialis ad-tech dan app monetization dengan integrasi AI untuk analisis data pengguna, akuisisi Unity pada 2022. Ini bukan perusahaan militer langsung, tapi technya adaptasi untuk operasi intelijen. 
+ didirikan pada 2010, spesialis ad-tech dan app monetization dengan integrasi AI untuk analisis data pengguna, akuisisi [[Unity]] pada 2022. Ini bukan perusahaan militer langsung, tapi technya adaptasi untuk operasi intelijen. 
 
 >> Bukan sekadar bisnis, melainkan enabler agresi digital Zionist dengan AI yang automate pengumpulan data pengguna Palestina melalui AppCloud (spyware bawaan Samsung), tingkatkan korban sipil melalui normalisasi surveillance yang dukung genosida. 
-
+---
 - Keuntungan monetization nyata (dipakai 100+ app game top), tapi risiko etis tinggi dengan tuduhan pelanggaran privasi. 
 
 - Hubungan dengan Palestina adalah IronSource dukung "laboratorium digital" Israel di Gaza/Tepi Barat, di mana AI analisis perilaku pengguna integrasi ke Wolf Pack untuk targeting, sebabkan migrasi paksa dan korban sipil massal (72.000+ di Gaza, 90% infrastruktur hancur). 
@@ -36,4 +38,130 @@
 #### Kritik dari Perspektif Dukungan Palestina
 Dari perspektif dukung Palestina, IronSource AI adalah tool represi yang automate genosida, tingkatkan korban sipil dengan data hisap, dan dukung pencaplokan dengan buat hidup tak tertahankan. HRW sebut "destructive ad-tech", Amnesty panggil "apartheid spyware" yang langgar hak. Tajam: Complicit Samsung/IronSource (Israel), dengan kritik etis: automate dehumanisasi Palestina sebagai "data target". Mendalam: Ini normalisasi perang AI, langgar IHL soal privasi.
 
-## [[SAMSUNG]]
+---
+
+ 
+  
+### **ironSource** adalah **perusahaan teknologi asal Israel** yang bergerak di **mobile monetization, user acquisition, dan data analytics**, terutama melalui **SDK yang tertanam di aplikasi Android/iOS**.
+
+Pada 2022, **ironSource diakuisisi oleh Unity Technologies** (engine game global).
+
+> Secara permukaan: iklan & game.
+> Secara struktur: **mesin pengumpul data perilaku skala besar**.
+
+---
+
+## Apa yang Dilakukan ironSource Secara Teknis?
+
+### 1️⃣ SDK di Dalam Aplikasi
+
+ironSource menyediakan **Software Development Kit (SDK)** yang:
+
+* tertanam di ribuan aplikasi
+* aktif di **jutaan–miliar perangkat**
+* berjalan di latar belakang
+
+SDK ini dapat mengumpulkan:
+
+* device ID
+* IP address
+* lokasi kasar
+* kebiasaan penggunaan
+* interaksi layar
+* performa perangkat
+
+---
+
+### 2️⃣ User Profiling & Optimization
+
+Data digunakan untuk:
+
+* profiling pengguna
+* A/B testing perilaku
+* prediksi retensi
+* monetisasi berbasis kebiasaan
+
+> Ini **behavioral intelligence**, bukan sekadar iklan.
+
+---
+
+## Kenapa ironSource Sensitif dalam Konteks Militer & Pengawasan?
+
+### 🔴 Dual-Use Technology
+
+Teknologi ironSource:
+
+* **tidak dibuat untuk militer**
+* tapi **sangat cocok** untuk:
+
+  * SOCMINT
+  * pattern-of-life analysis
+  * population-level behavioral modeling
+
+Dengan sedikit adaptasi:
+
+> SDK iklan → sensor populasi
+
+---
+
+### 🔴 Asal Ekosistem
+
+* ironSource lahir dari **ekosistem startup Israel**
+* ekosistem ini dikenal dengan:
+
+  * overlap personel dengan unit intelijen (8200, dll)
+  * transfer metodologi data → keamanan
+
+Ini **bukan tuduhan langsung**, tapi **pola struktural** yang diakui luas.
+
+---
+
+## Hubungan dengan Palestina (Struktural, bukan tuduhan spesifik)
+
+Dalam wilayah terokupasi:
+
+* smartphone = alat vital
+* aplikasi = kebutuhan sehari-hari
+* SDK = lapisan tak terlihat
+
+Artinya:
+
+* **data sipil bisa menjadi input sistem intelijen**
+* tanpa persetujuan bermakna
+* tanpa transparansi penggunaan lanjutan
+
+> Ini menjadikan ekosistem aplikasi sebagai **sensor pasif**.
+
+---
+
+## Hubungan dengan Anaconda Protocol
+
+ironSource berperan di **Layer C (Ecosystem)**:
+
+* memperluas **data harvesting**
+* menormalkan ekstraksi perilaku
+* memperkuat **institutional loop**:
+  data → optimasi → legitimasi → ekspansi
+
+Bukan karena niat,
+tapi karena **fungsi sistemiknya**.
+
+---
+
+## Kenapa Ini Jarang Dibahas?
+
+Karena:
+
+* tidak terlihat
+* tidak bersenjata
+* tidak eksplisit militer
+
+Padahal:
+
+> sistem paling berbahaya adalah yang **terlihat netral**.
+
+ 
+---
+
+# [[Samsung]] >> [[AppCloud]] 
+ 
