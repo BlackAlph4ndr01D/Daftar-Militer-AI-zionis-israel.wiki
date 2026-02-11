@@ -32,9 +32,7 @@ Dari sudut pandang pro-Palestina, Talpiot dikritik sebagai saluran untuk AI yang
 
 ### Lulusan Terkenal Talpiot Program dan Kontribusi Spesifik di Gaza
 
-### Lulusan Terkenal Talpiot Program dan Kontribusi Spesifik di Gaza
-
-#### Versi Bahasa Indonesia
+ 
 
 | Nama Lulusan        | Posisi / Karier Utama                                | Kontribusi Spesifik di Gaza                                                                 | Analisa Etis / Kritik                                                                 |
 |----------------------|------------------------------------------------------|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
