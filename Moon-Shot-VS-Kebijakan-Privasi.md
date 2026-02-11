@@ -1,4 +1,6 @@
-Analisis mengenai proyek Moon Shot mengungkap dampak sistemik yang jauh melampaui batas wilayah Palestina. Penggunaan data jutaan warga Palestina sebagai "bahan bakar" mentah untuk melatih AI militer tanpa batasan etika telah menciptakan preseden berbahaya bagi kebijakan privasi global dan standar hak asasi manusia di era digital.
+## Analisis mengenai proyek Moon Shot mengungkap dampak sistemik yang jauh melampaui batas wilayah Palestina. 
+
+***Penggunaan data jutaan warga Palestina sebagai "bahan bakar" mentah untuk melatih AI militer tanpa batasan etika telah menciptakan preseden berbahaya bagi kebijakan privasi global dan standar hak asasi manusia di era digital.***
 
 Berikut adalah analisis tajam mengenai bagaimana "data hasil pendudukan" ini memengaruhi dunia:
 
@@ -48,6 +50,10 @@ Ringkasan Dampak Global Moon Shot
 
 Kesimpulan Objektif
 
-Proyek Moon Shot adalah peringatan bagi dunia bahwa privasi warga Palestina adalah garis depan dari privasi setiap orang. Jika teknologi AI diizinkan untuk berkembang tanpa batas etika dalam konteks pendudukan, maka teknologi yang sama akan segera digunakan untuk mengontrol populasi di mana pun di dunia. Silicon Valley bukan hanya menyediakan infrastruktur untuk menindas Palestina, mereka sedang membangun infrastruktur pengawasan global yang tidak bisa ditarik kembali. 
+Proyek Moon Shot adalah peringatan bagi dunia bahwa privasi warga Palestina adalah garis depan dari privasi setiap orang. 
 
-[[Home]]
+Jika teknologi AI diizinkan untuk berkembang tanpa batas etika dalam konteks pendudukan, maka teknologi yang sama akan segera digunakan untuk mengontrol populasi di mana pun di dunia.
+
+ [[Silicon Valley]] bukan hanya menyediakan infrastruktur untuk menindas Palestina, mereka sedang membangun infrastruktur pengawasan global yang tidak bisa ditarik kembali. 
+
+## [[Home]]
