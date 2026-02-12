@@ -1,4 +1,8 @@
- ## Unity (Unity Technologies), **Unity** adalah **platform dan engine 3D real-time** yang digunakan secara luas untuk:
+### Unity bukan cuma alat, tapi Infrastruktur. Alumni [[Talpiot]] atau Unit [[8200]] IDF banyak yang jadi arsitek di perusahaan teknologi kayak gini. 
+
+>> Kalau kita bahas keterlibatan mereka, kita nggak cuma bahas software, tapi kita bahas personel dan strategi pertahanan negara. Itu zona merah buat kebijakan keamanan AI manapun. 
+
+## Unity (Unity Technologies), **Unity** adalah **platform dan engine 3D real-time** yang digunakan secara luas untuk:
   
  
 #### Unity punya hubungan kuat dengan ekosistem tech Israel. Hubungan dengan IOF ( melalui IronSource dan lulusannya yang dari background militer Israel. Ini bukan sekadar bisnis, tapi dukung "lab digital" Israel di Palestina dengan tech simulasi untuk AI militer -->> [[Pendiri Unity]]
