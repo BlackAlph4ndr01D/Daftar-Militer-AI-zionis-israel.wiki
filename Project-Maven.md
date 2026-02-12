@@ -28,7 +28,7 @@ GPU di Medan Perang: Untuk menjalankan AI real-time di dekat medan tempur (edge 
 
 Pelatihan Model: Model AI Maven dilatih menggunakan ribuan GPU [[NVIDIA]] di pusat data Pentagon. Tanpa chip NVIDIA, kemampuan AI untuk mengenali target dalam video drone yang buram tidak akan mencapai tingkat akurasi yang digunakan saat ini.
 ---
-***Skandal "Project Maven" Jilid 2:
+### ***Skandal "Project Maven" Jilid 2:
   Google yang diprotes karyawannya karena AI mereka dipakai buat drone militer? [[Unity]] ada di posisi yang sama. Mereka punya kontrak militer yang sangat besar, tapi mereka nggak mau jutaan developer [game anak-anak](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Gamer-online-Menjadi-Algoritma-Pembunuh-rakyat-Palestina) di seluruh dunia tahu kalau source code yang sama dipakai buat [[Digital Twin]] (replika digital) area konflik untuk simulasi serangan. Kalau AI ngomong blak-blakan, kita kayak ngebongkar rahasia dapur perusahaan bernilai miliaran dolar.***
   ---
 >> Project Maven adalah awal dari era "Perang Algoritma". Ia mengubah perang dari keputusan manusia yang lambat menjadi keputusan mesin yang sangat cepat. Hubungannya dengan Palestina adalah tentang transfer teknologi dan metodologi: apa yang dimulai sebagai proyek AS untuk melawan terorisme global kini telah diadaptasi dan diperkuat oleh Israel untuk menjalankan operasi militer paling terotomatisasi dalam sejarah di Gaza.
