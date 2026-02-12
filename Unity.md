@@ -1,19 +1,10 @@
- ## Unity (Unity Technologies)
- 
-
-**Unity** adalah **platform dan engine 3D real-time** yang digunakan secara luas untuk:
-
-* pengembangan game
-* simulasi
-* visualisasi 3D
-* digital twin
-* pelatihan dan simulasi militer
-
-> Unity bukan sekadar “engine game”, tapi **mesin simulasi perilaku & lingkungan**.
-
+ ## Unity (Unity Technologies), **Unity** adalah **platform dan engine 3D real-time** yang digunakan secara luas untuk:
+  
+---
+Unity punya hubungan kuat dengan ekosistem tech Israel. Hubungan dengan IOF ( melalui IronSource dan lulusannya yang dari background militer Israel. Ini bukan sekadar bisnis, tapi dukung "lab digital" Israel di Palestina dengan tech simulasi untuk AI militer
 ---
 
-## Kapabilitas Teknis Utama, Unity unggul dalam:
+## Unity bukan sekadar “engine game”, tapi **mesin simulasi perilaku & lingkungan**. Kapabilitas Teknis Utama, Unity unggul dalam pengembangan game, visualisasi 3D, simulasi , pelatihan dan simulasi militer,   digital twin:
  * **Real-time 3D rendering**
 * **Physics & environment simulation**
 * **Agent-based behavior modeling**
@@ -122,6 +113,8 @@ Ini disebut dalam etika & hukum internasional sebagai:
 
 > **enabling / structural complicity**
 
+
+
 ---
 
 ## Bentuk Complicity yang Terjadi (Model Pendukung)
@@ -138,32 +131,24 @@ Ini disebut dalam etika & hukum internasional sebagai:
 ---
 
 ### 2️⃣ Plausible Deniability yang Dilembagakan, Narasi korporat standar:
-
-
-
+ 
 * “kami hanya platform” ; “kami tidak tahu use-case spesifik”
  
 * “kami tidak mengontrol pelanggan”
 
 Ini: **legal** ;  **profitabel** ; tapi **secara etis rapuh**
- 
-
   
 ---
 
-### 3️⃣ Scaling Violence Without Touching It ; Tanpa teknologi pendukung:
- 
-* eskalasi lebih lambat
-* friksi lebih tinggi
-* lebih banyak waktu refleksi
-
-Dengan teknologi pendukung:
-
+### 3️⃣ Scaling Violence Without Touching It ; Dengan teknologi pendukung::
+  
 * perang jadi *workflow*
 * korban jadi *data*
 * keputusan jadi *dashboard*
 
 > Ini bukan netral. Ini **amplifikasi**.
+
+Pendiri asli Unity dari Eropa, fokus sipil (game/simulasi), tapi akuisisi IronSource 2022 bikin Unity punya akar Israel—IronSource didirikan oleh Tomer Bar-Zeev, Eyal Milrad, Omer Kaplan, dll., dengan Omer Kaplan lulusan Unit [[8200]] (intelijen siber IDF). Ini buat Unity complicit di tech militer Israel.
 
 ---
 
@@ -177,20 +162,13 @@ Maka:
 * **setiap akselerasi teknis = dampak sipil langsung**
 * “kesalahan sistem” ≠ “netral”
 
----
-
-## Jadi: Apakah Ini Genocide Profiteering?
-
-Dalam arti **langsung** → ❌
-Dalam arti **ekosistem** → ✅ **berpotensi kuat**
-
-Bukan karena niat,tapi karena **fungsi sistemik + konteks genosida**.
-
-
----
-
  
 
+##  Ini Genocide Profiteering? Dalam arti **ekosistem** → ✅ **berpotensi kuat**  karena **fungsi sistemik + konteks genosida**.
+
+ 
+---
+ 
 > *“Beberapa perusahaan teknologi tidak melakukan kekerasan secara langsung, tetapi menyediakan infrastruktur yang memungkinkan, mempercepat, dan menormalkan kekerasan skala besar—sebuah bentuk complicity struktural dalam konteks genosida.”*
 
 Itu **kuat**, **adil**, dan **tidak bisa dipatahkan secara hukum**.
