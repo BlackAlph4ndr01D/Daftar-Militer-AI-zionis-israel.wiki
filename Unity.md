@@ -1,4 +1,4 @@
-### Unity bukan cuma alat, tapi Infrastruktur. Alumni [[Talpiot]] atau Unit [[8200]] IDF banyak yang jadi arsitek di perusahaan teknologi kayak gini. 
+### Unity bukan cuma alat, tapi Infrastruktur. Alumni  [Talpiot](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Talpiot-Program)  atau Unit [[8200]] IDF banyak yang jadi arsitek di perusahaan teknologi kayak gini. 
 
 >> Kalau kita bahas keterlibatan mereka, kita nggak cuma bahas software, tapi kita bahas personel dan strategi pertahanan negara. Itu zona merah buat kebijakan keamanan AI manapun. 
 
