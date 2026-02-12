@@ -126,7 +126,7 @@ Artinya:
 
 ---
 
-## Hubungan dengan Anaconda Protocol, ironSource berperan di **[Layer C](Layer C — Ecosystem Big Tech & Institutional Loop (WHY IT SCALES)) (Ecosystem)**:
+## Hubungan dengan Anaconda Protocol, ironSource berperan di **[Layer C](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Layer-C-%E2%80%94-Ecosystem-Big-Tech-&-Institutional-Loop-(WHY-IT-SCALES)) (Ecosystem)**:
 
 
 
