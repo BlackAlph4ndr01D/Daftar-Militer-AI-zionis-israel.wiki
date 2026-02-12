@@ -1,6 +1,4 @@
- 
-
-## Unity (Unity Technologies)
+ ## Unity (Unity Technologies)
  
 
 **Unity** adalah **platform dan engine 3D real-time** yang digunakan secara luas untuk:
@@ -33,10 +31,7 @@ Ini membuat Unity cocok untuk:
 ## Akuisisi ironSource (2022)
 
 Unity mengakuisisi **ironSource** (perusahaan monetization & analytics asal Israel). Dampaknya:
-
-
-
-* Unity memiliki:
+ * Unity memiliki:
 
   * engine visual + simulasi
   * **data perilaku pengguna skala besar**
@@ -51,12 +46,10 @@ Unity mengakuisisi **ironSource** (perusahaan monetization & analytics asal Isra
 
 ## Relevansi Militer & Keamanan (Dual-Use)
 
-Walau Unity adalah perusahaan sipil:
 
-### 🔴 Penggunaan nyata
 
-Unity secara global digunakan untuk:
-
+### 🔴 Walau Unity adalah perusahaan sipil, tapi dalam Penggunaan nyata, Unity secara global digunakan untuk:
+ 
 * simulasi pelatihan militer
 * latihan drone & robot
 * rehearsal operasi urban
@@ -78,10 +71,8 @@ Ini **bukan rahasia**, dan diakui sebagai penggunaan dual-use.
 
 ---
 
-## Hubungan dengan Palestina (Implisit, Sistemik)
-
-Dalam konflik urban padat sipil:
-
+## Hubungan dengan Palestina (Implisit, Sistemik) , dimana wilayah Gaza dan Tepi Barat, diperlakukan sebagai:
+ 
 * simulasi kota → optimasi operasi
 * model perilaku → prediksi reaksi populasi
 * latihan virtual → pengurangan friksi operasional
@@ -94,8 +85,7 @@ Artinya:
 ---
 
 ## Hubungan dengan Anaconda Protocol, Unity berada di **[Layer C](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Layer-C-%E2%80%94-Ecosystem-Big-Tech-&-Institutional-Loop-(WHY-IT-SCALES)) — Ecosystem Enabler**:
-
-
+ 
 
 * menyediakan:
 
@@ -111,14 +101,102 @@ Ini membantu sistem **belajar tanpa henti**.
 
  
 > **Unity adalah platform 3D real-time yang berfungsi sebagai mesin simulasi dan visualisasi, dengan karakter dual-use yang membuatnya relevan bagi pelatihan, pengujian, dan optimalisasi sistem militer berbasis AI.**
-
----
-
- Yang relevan adalah:
-
+  
+### Unity complicit with Genocide -->> **ya—dalam arti *structural / enabling complicity*,  
+Dan   ini **penting secara hukum**, tapi **tidak menghapus tanggung jawab moral**. Yaitu :
+  
 * **fungsi teknologinya**
 * **skala adopsinya**
 * **posisinya dalam ekosistem**
+---
+
+## “Complicit” — tapi **bukan** dalam arti  ✅ IYA
+ 
+
+* **menyediakan kapabilitas kunci**
+* **mempercepat eskalasi**
+* **menormalkan kekerasan lewat infrastruktur**
+* **menutup mata dengan alasan ‘netral teknologi’**
+
+Ini disebut dalam etika & hukum internasional sebagai:
+
+> **enabling / structural complicity**
 
 ---
+
+## Bentuk Complicity yang Terjadi (Model Pendukung)
+
+### 1️⃣ Capability Without Accountability, Unity (dan [[BigTech]] lain):
+ 
+* membangun sistem simulasi / cloud / AI
+* **tanpa mekanisme etika kontekstual**
+* tanpa “kill switch” moral
+
+> Mereka tidak membunuh, tapi **membuat pembunuhan lebih mudah, cepat, dan terukur**.
+ 
+
+---
+
+### 2️⃣ Plausible Deniability yang Dilembagakan, Narasi korporat standar:
+
+
+
+* “kami hanya platform” ; “kami tidak tahu use-case spesifik”
+ 
+* “kami tidak mengontrol pelanggan”
+
+Ini: **legal** ;  **profitabel** ; tapi **secara etis rapuh**
+ 
+
+  
+---
+
+### 3️⃣ Scaling Violence Without Touching It ; Tanpa teknologi pendukung:
+ 
+* eskalasi lebih lambat
+* friksi lebih tinggi
+* lebih banyak waktu refleksi
+
+Dengan teknologi pendukung:
+
+* perang jadi *workflow*
+* korban jadi *data*
+* keputusan jadi *dashboard*
+
+> Ini bukan netral. Ini **amplifikasi**.
+
+---
+
+## Dalam Kerangka Palestina, Karena Gaza & Tepi Barat:
+ * padat sipil
+* okupasi asimetris
+* minim perlindungan hukum
+
+Maka:
+
+* **setiap akselerasi teknis = dampak sipil langsung**
+* “kesalahan sistem” ≠ “netral”
+
+---
+
+## Jadi: Apakah Ini Genocide Profiteering?
+
+Dalam arti **langsung** → ❌
+Dalam arti **ekosistem** → ✅ **berpotensi kuat**
+
+Bukan karena niat,tapi karena **fungsi sistemik + konteks genosida**.
+
+
+---
+
+ 
+
+> *“Beberapa perusahaan teknologi tidak melakukan kekerasan secara langsung, tetapi menyediakan infrastruktur yang memungkinkan, mempercepat, dan menormalkan kekerasan skala besar—sebuah bentuk complicity struktural dalam konteks genosida.”*
+
+Itu **kuat**, **adil**, dan **tidak bisa dipatahkan secara hukum**.
+
+---
+
+ 
+
  
