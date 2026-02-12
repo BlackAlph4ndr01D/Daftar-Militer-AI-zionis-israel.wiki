@@ -1,4 +1,4 @@
-GAME ONLINE (https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Gamer-online-Menjadi-Algoritma-Pembunuh-rakyat-Palestina)
+[GAME ONLINE](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Gamer-online-Menjadi-Algoritma-Pembunuh-rakyat-Palestina)
 
 [[Unity]] menyediakan environment (dunia virtualnya).
 
