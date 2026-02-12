@@ -1,9 +1,11 @@
 
-> **ironSource adalah perusahaan mobile monetization asal Israel yang menyediakan SDK pengumpul data perilaku skala besar—sebuah teknologi dual-use yang berpotensi menjadi sensor pasif dalam ekosistem pengawasan dan intelijen modern.**
+> **ironSource adalah perusahaan teknologi asal Israel didirikan pada 2010,   bergerak di mobile monetization  yang menyediakan SDK pengumpul data perilaku skala besar—sebuah teknologi dual-use yang berpotensi menjadi sensor pasif dalam ekosistem pengawasan dan intelijen modern. (terutama melalui **SDK yang tertanam di aplikasi Android/iOS**.)**
  
- didirikan pada 2010, spesialis ad-tech dan app monetization dengan integrasi AI untuk analisis data pengguna, akuisisi [[Unity]] pada 2022. Ini bukan perusahaan militer langsung, tapi technya adaptasi untuk operasi intelijen. 
+ - Bukan sekadar bisnis, melainkan enabler agresi digital Zionist dengan AI yang automate pengumpulan data pengguna Palestina melalui [[AppCloud]] (spyware bawaan Samsung), spesialis ad-tech dan app monetization dengan integrasi AI untuk analisis data pengguna, akuisisi [[Unity]] pada 2022. Ini bukan perusahaan militer langsung, tapi technya adaptasi untuk operasi intelijen >> user acquisition, dan data analytics.
+  
 
->> Bukan sekadar bisnis, melainkan enabler agresi digital Zionist dengan AI yang automate pengumpulan data pengguna Palestina melalui AppCloud (spyware bawaan Samsung), tingkatkan korban sipil melalui normalisasi surveillance yang dukung genosida. 
+  
+ 
 ---
 - Keuntungan monetization nyata (dipakai 100+ app game top), tapi risiko etis tinggi dengan tuduhan pelanggaran privasi. 
 
@@ -19,44 +21,29 @@
 - **Integrasi AI**: Core deep learning untuk prediksi perilaku (aktivitas online Palestina), machine learning analisis sentiment untuk target ad/ancaman. 
 - Ini mirip AI militer seperti [[Corsight AI]] untuk facial recognition, tapi mendalam dukung pengumpulan data yang potensial untuk surveillance Palestina.
 
-#### Sejarah Pengembangan
-- **Awal (2010-2022)**: IronSource didirikan sebagai ad-tech Israel, akuisisi Unity 2022 untuk ekspansi game/app.
-- **Eskalasi 2023-2025**: Pasca-7 Oktober 2023, kolaborasi [[Samsung]] untuk [[AppCloud]] naik kontroversi, dengan laporan SMEX (2025) sebut spyware. Di 2025, Samsung tutup Samsung Next di Israel, tapi AppCloud tetap aktif.
-- **Implikasi Jangka Panjang**: Di 2025, IronSource jadi standar untuk eksport, dengan Palestina sebagai "lab uji" untuk analisis data.
 
-#### Penggunaan dalam Konflik dan Hubungan dengan Palestina
-- **Penggunaan**: IronSource AI integrasi ke AppCloud untuk pengumpulan data, tapi hubung dengan IDF melalui mantan pendiri dari Unit 8200, dukung operasi digital seperti Wolf Pack.
-- **Hubungan dengan Palestina**:  IronSource dukung ethnic cleansing dengan automate "bersihkan" data Palestina—analisis pola sosial untuk flag "ancaman", sebabkan arrest massal sipil, tingkatkan migrasi paksa dan korban sipil massal (72.000+). 
-- Efektif untuk ad-tech, tapi mendalam sebabkan trauma kolektif rakyat Palestina dengan invasi digital, dukung pencaplokan pemukiman Israel. 
-- IronSource klaim sipil, tapi laporan NewsClick sebut complicit di genosida dengan mengumpulkan data Palestinian untuk AI seperti [[Lavender]].
-
-#### Elemen AI dan Risiko
-- **Elemen AI**: Deep learning untuk prediksi perilaku, machine learning analisis sentiment. Tajam: Ini automate pengumpulan data tanpa empati, mendalam dengan bias terhadap pengguna WANA.
-- **Risiko**: Bias algoritma sebabkan false positive (rakyat sipil Palestina sebagai ancaman), overreliance tingkatkan error fatal. 
--  Risiko global—eksport IronSource normalisasi surveillance AI.
-
-#### Kritik dari Perspektif Dukungan Palestina
-Dari perspektif dukung Palestina, IronSource AI adalah tool represi yang automate genosida, tingkatkan korban sipil dengan data hisap, dan dukung pencaplokan dengan buat hidup tak tertahankan. HRW sebut "destructive ad-tech", Amnesty panggil "apartheid spyware" yang langgar hak. Tajam: Complicit Samsung/IronSource (Israel), dengan kritik etis: automate dehumanisasi Palestina sebagai "data target". Mendalam: Ini normalisasi perang AI, langgar IHL soal privasi.
-
----
-
- 
-  
-### **ironSource** adalah **perusahaan teknologi asal Israel** yang bergerak di **mobile monetization, user acquisition, dan data analytics**, terutama melalui **SDK yang tertanam di aplikasi Android/iOS**.
 
 Pada 2022, **ironSource diakuisisi oleh Unity Technologies** (engine game global).
 
 > Secara permukaan: iklan & game.
 > Secara struktur: **mesin pengumpul data perilaku skala besar**.
-
 ---
 
+#### Sejarah Pengembangan
+- **Awal (2010-2022)**: IronSource didirikan sebagai ad-tech Israel, akuisisi Unity 2022 untuk ekspansi game/app.
+- **Eskalasi 2023-2025**: Pasca-7 Oktober 2023, kolaborasi [[Samsung]] untuk [[AppCloud]] naik kontroversi, dengan laporan SMEX (2025) sebut spyware. Di 2025, Samsung tutup Samsung Next di Israel, tapi AppCloud tetap aktif.
+- **Implikasi Jangka Panjang**: Di 2025, IronSource jadi standar untuk eksport, dengan Palestina sebagai "lab uji" untuk analisis data.
+
+#### Penggunaan dalam agresi militer dan Hubungan dengan Palestina
+- **Penggunaan**: IronSource AI integrasi ke AppCloud untuk pengumpulan data, tapi hubung dengan IDF melalui mantan pendiri dari Unit 8200, sebagai alat operasi surveillance digital seperti [[Wolf Pack]].
+-   Sebagai untuk ad-tech, tapi  IronSource mendukung ethnic cleansing rakyat Palestina dan pencaplokan wilayah Tepi Barat 
+ 
+- IronSource klaim sipil, tapi laporan NewsClick sebut complicit di genosida dengan mengumpulkan data Palestinian untuk AI seperti [[Lavender]].
+---
 ## Apa yang Dilakukan ironSource Secara Teknis?
 
-### 1️⃣ SDK di Dalam Aplikasi
-
-ironSource menyediakan **Software Development Kit (SDK)** yang:
-
+### 1️⃣ SDK di Dalam Aplikasi, ironSource menyediakan **Software Development Kit (SDK)** yang:
+ 
 * tertanam di ribuan aplikasi
 * aktif di **jutaan–miliar perangkat**
 * berjalan di latar belakang
@@ -72,11 +59,8 @@ SDK ini dapat mengumpulkan:
 
 ---
 
-### 2️⃣ User Profiling & Optimization
-
-Data digunakan untuk:
-
-* profiling pengguna
+### 2️⃣ User Profiling & Optimization, Data digunakan untuk:
+ * profiling pengguna
 * A/B testing perilaku
 * prediksi retensi
 * monetisasi berbasis kebiasaan
@@ -114,12 +98,20 @@ Dengan sedikit adaptasi:
 
 Ini **bukan tuduhan langsung**, tapi **pola struktural** yang diakui luas.
 
+ ---
+#### Elemen AI dan Risiko
+- **Elemen AI**: Deep learning untuk prediksi perilaku, machine learning analisis sentiment. Tajam: Ini automate pengumpulan data tanpa empati, mendalam dengan bias terhadap pengguna WANA.
+- **Risiko**: Bias algoritma sebabkan false positive (rakyat sipil Palestina sebagai ancaman), overreliance tingkatkan error fatal. 
+-  Risiko global—eksport IronSource normalisasi surveillance AI.
+
+#### Kritik dari Perspektif Dukungan Palestina
+Dari perspektif dukung Palestina, IronSource AI adalah tool represi yang automate genosida, tingkatkan korban sipil dengan data hisap, dan dukung pencaplokan dengan buat hidup tak tertahankan. HRW sebut "destructive ad-tech", Amnesty panggil "apartheid spyware" yang langgar hak. Tajam: Complicit Samsung/IronSource (Israel), dengan kritik etis: automate dehumanisasi Palestina sebagai "data target". Mendalam: Ini normalisasi perang AI, langgar IHL soal privasi.
+
 ---
+ 
 
-## Hubungan dengan Palestina (Struktural, bukan tuduhan spesifik)
-
-Dalam wilayah terokupasi:
-
+## Hubungan dengan Palestina (Struktural, bukan tuduhan spesifik), Dalam wilayah terokupasi:
+ 
 * smartphone = alat vital
 * aplikasi = kebutuhan sehari-hari
 * SDK = lapisan tak terlihat
@@ -134,9 +126,9 @@ Artinya:
 
 ---
 
-## Hubungan dengan Anaconda Protocol
+## Hubungan dengan Anaconda Protocol, ironSource berperan di **[Layer C](Layer C — Ecosystem Big Tech & Institutional Loop (WHY IT SCALES)) (Ecosystem)**:
 
-ironSource berperan di **Layer C (Ecosystem)**:
+
 
 * memperluas **data harvesting**
 * menormalkan ekstraksi perilaku
