@@ -1,10 +1,10 @@
  ## Unity (Unity Technologies), **Unity** adalah **platform dan engine 3D real-time** yang digunakan secara luas untuk:
   
----
-Unity punya hubungan kuat dengan ekosistem tech Israel. Hubungan dengan IOF ( melalui IronSource dan lulusannya yang dari background militer Israel. Ini bukan sekadar bisnis, tapi dukung "lab digital" Israel di Palestina dengan tech simulasi untuk AI militer
+ 
+#### Unity punya hubungan kuat dengan ekosistem tech Israel. Hubungan dengan IOF ( melalui IronSource dan lulusannya yang dari background militer Israel. Ini bukan sekadar bisnis, tapi dukung "lab digital" Israel di Palestina dengan tech simulasi untuk AI militer -->> [[Pendiri Unity]]
 ---
 
-## Unity bukan sekadar “engine game”, tapi **mesin simulasi perilaku & lingkungan**. Kapabilitas Teknis Utama, Unity unggul dalam pengembangan game, visualisasi 3D, simulasi , pelatihan dan simulasi militer,   digital twin:
+  Unity bukan sekadar “engine game”, tapi **mesin simulasi perilaku & lingkungan**. Kapabilitas Teknis Utama, Unity unggul dalam pengembangan game, visualisasi 3D, simulasi , pelatihan dan simulasi militer,   digital twin:
  * **Real-time 3D rendering**
 * **Physics & environment simulation**
 * **Agent-based behavior modeling**
