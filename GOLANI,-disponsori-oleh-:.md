@@ -71,4 +71,4 @@ Impact: Ini yang bikin mereka makin brutal. Mereka nggak cuma merasa menjalankan
 [ ANALISIS   ]
 "Golani adalah 'Data Harvesters'. Golani adalah alat buat nyabut nyawa sekaligus nyuri identitas. Mereka butuh uang dari sponsor, butuh data dari kita, dan butuh narasi agama buat njustifikasi kegilaan mereka. Begitu lu buka semua lapisan ini, mitos 'heroik' mereka langsung berubah jadi 'organisasi kriminal berseragam'."
 
-[[GOLANI]] >> [[GOLANI, BONEKA HIGHTECH]]
+[[GOLANI]] >>  [GOLANI, BONEKA HIGHTECH](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/GOLANI-,-the--High%E2%80%90Tech-Puppets)
