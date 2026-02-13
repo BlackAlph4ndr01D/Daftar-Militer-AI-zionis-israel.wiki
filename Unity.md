@@ -1,10 +1,10 @@
 ### Unity bukan cuma alat, tapi Infrastruktur. Alumni  [Talpiot](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Talpiot-Program)  atau Unit [[8200]] IDF banyak yang jadi arsitek di perusahaan teknologi kayak gini. 
 
 >> Kalau kita bahas keterlibatan mereka, kita nggak cuma bahas software, tapi kita bahas personel dan strategi pertahanan negara. Itu zona merah buat kebijakan keamanan AI manapun. 
+---
 
-## Unity (Unity Technologies), **Unity** adalah **platform dan engine 3D real-time** yang digunakan secara luas untuk:
   
-## "Ekonomi mereka berputar di atas siklus ini: Uji coba di Palestina -> Ambil Datanya lewat AI/Unity -> Kemas jadi Produk -> Jual ke Dunia."
+### "Ekonomi mereka berputar di atas siklus ini: Uji coba di Palestina -> Ambil Datanya lewat AI/Unity -> Kemas jadi Produk -> Jual ke Dunia."
  
 #### Unity punya hubungan kuat dengan ekosistem tech Israel. Hubungan dengan IOF ( melalui IronSource dan lulusannya yang dari background militer Israel. Ini bukan sekadar bisnis, tapi dukung "lab digital" Israel di Palestina dengan tech simulasi untuk AI militer -->> [[Pendiri Unity]]
 ---
@@ -55,12 +55,14 @@ Ini **bukan rahasia**, dan diakui sebagai penggunaan dual-use.
 
 ---
 
-## Dalam Konteks Israel (Struktural)
+## Dalam Konteks Israel (Struktural), 
 
 * Unity:
 
   * memiliki jejak talenta & teknologi dari Israel (via ironSource)
   * beroperasi di ekosistem global yang terhubung dengan pertahanan & simulasi
+
+
 
  Bahwa Unity,   **teknologinya sangat kompatibel** dengan kebutuhan militer modern.
 
@@ -82,9 +84,8 @@ Artinya:
 
 ## Hubungan dengan Anaconda Protocol, Unity berada di **[Layer C](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Layer-C-%E2%80%94-Ecosystem-Big-Tech-&-Institutional-Loop-(WHY-IT-SCALES)) — Ecosystem Enabler**:
  
-
-* menyediakan:
-
+## Unity (Unity Technologies),   adalah **platform dan engine 3D real-time** yang digunakan secara luas untuk  menyediakan::
+ 
   * lingkungan simulasi
   * sandbox pengujian
   * visualisasi keputusan AI
@@ -101,28 +102,15 @@ Ini membantu sistem **belajar tanpa henti**.
 ### Unity complicit with Genocide -->> **ya—dalam arti *structural / enabling complicity*,  
 Dan   ini **penting secara hukum**, tapi **tidak menghapus tanggung jawab moral**. Yaitu :
   
-* **fungsi teknologinya**
-* **skala adopsinya**
-* **posisinya dalam ekosistem**
----
+*  fungsi teknologinya, skala adopsinya,  posisinya dalam ekosistem
+  ---
 
-## “Complicit” — tapi **bukan** dalam arti  ✅ IYA
+## “Complicit” — dengan : menyediakan kapabilitas kunci, mempercepat eskalasi, menormalkan kekerasan lewat infrastruktur, menutup mata dengan alasan ‘netral teknologi
+  
+>>  Ini disebut dalam etika & hukum internasional sebagai: > **enabling / structural complicity**
+ ---
+
  
-
-* **menyediakan kapabilitas kunci**
-* **mempercepat eskalasi**
-* **menormalkan kekerasan lewat infrastruktur**
-* **menutup mata dengan alasan ‘netral teknologi’**
-
-Ini disebut dalam etika & hukum internasional sebagai:
-
-> **enabling / structural complicity**
-
-
-
----
-
-## Bentuk Complicity yang Terjadi (Model Pendukung)
 
 ### 1️⃣ Capability Without Accountability, Unity (dan [[BigTech]] lain):
  
@@ -130,7 +118,7 @@ Ini disebut dalam etika & hukum internasional sebagai:
 * **tanpa mekanisme etika kontekstual**
 * tanpa “kill switch” moral
 
-> Mereka tidak membunuh, tapi **membuat pembunuhan lebih mudah, cepat, dan terukur**.
+> Mereka   **membuat pembunuhan lebih mudah, cepat, dan terukur**.
  
 
 ---
