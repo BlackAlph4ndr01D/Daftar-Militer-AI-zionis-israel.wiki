@@ -1,7 +1,14 @@
 **Gospel adalah sistem AI penentuan target yang digunakan Israel dalam perang Gaza. Ia secara otomatis menganalisis data pengawasan untuk merekomendasikan bangunan, peralatan, atau individu sebagai target serangan. Sistem ini dikaitkan langsung dengan tingginya korban sipil Palestina karena mempercepat proses bombardir tanpa transparansi penuh.**  
 
 ---
+### THE FAILURE OF "THE GOSPEL" (AI Incompetence)
+- [[Golani]] adalah "kelinci percobaan" utama untuk sistem AI The Gospel (Habsora).
 
+- The Glitch: Sistem ini memberikan target secepat kilat (100 target per hari). Masalahnya, personel Golani di lapangan tidak melakukan verifikasi manual. Mereka hanya jadi "tombol eksekusi" bagi algoritma yang seringkali salah mengidentifikasi objek (misal: panel surya dianggap peluncur roket).
+
+- Massive Collateral: Tingginya angka kematian warga sipil oleh Golani adalah bukti bahwa teknologi AI mereka adalah cacat logika. Mereka menukar akurasi dengan kecepatan, dan Golani adalah unit yang paling rajin menekan tombol "Yes".
+
+---
 ## ✦ Identitas Sistem
 - **Nama resmi:** *HaBsora* (Ibrani: “Injil” / “Gospel”)  
 - **Kategori:** AI Targeting / Automated Target Recommendation  
