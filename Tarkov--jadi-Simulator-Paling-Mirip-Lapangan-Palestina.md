@@ -36,6 +36,6 @@ Analisisnya: Intelijen memprofilkan bagaimana rakyat Palestina bertahan hidup sa
 
 ***Lu harus sadar, pejuang perlawanan di Palestina nggak cuma dikejar tentara yang jago nembak, tapi tentara yang sudah 'bermain' di replika digital dunianya   berkali-kali sebelum serangan dimulai."***
 
-## Mereka menyebutnya "Virtual Reconnaissance". Mereka nggak perlu kirim drone tiap detik, mereka cukup simulasiin di Unity: "Kalau kita blokir jalan A, kemungkinan besar si Komandan lari ke gedung B." Dan 90% AI mereka bener, karena mereka punya data dari jutaan gamer yang pernah ada di situasi serupa dalam game.
+### Mereka menyebutnya "Virtual Reconnaissance". Mereka nggak perlu kirim drone tiap detik, mereka cukup simulasiin di Unity: "Kalau kita blokir jalan A, kemungkinan besar si Komandan lari ke gedung B." Dan 90% AI mereka bener, karena mereka punya data dari jutaan gamer yang pernah ada di situasi serupa dalam game.
 
 ## [Gamer Online](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Gamer-online-Menjadi-Algoritma-Pembunuh-rakyat-Palestina) >> [Gaza Lab Uji Coba Senjata](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Beta-Test-di-Palestina)
