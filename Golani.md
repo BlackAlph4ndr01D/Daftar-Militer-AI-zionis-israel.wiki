@@ -1,12 +1,18 @@
    **Brigade Golani (Brigade 1)**.
 
 ---
-REKAM JEJAK "KEGAGALAN" (THE REALITY CHECK)
+### REKAM JEJAK "KEGAGALAN" (THE REALITY CHECK)
 - Tragedi Shujaiya (2014 & 2023): Shujaiya itu "kuburan" buat Golani. Di 2014 mereka babak belur, dan di Desember 2023, mereka kehilangan hampir seluruh pucuk pimpinan batalyon di sana dalam satu penyergapan.
 
 - Mundur untuk "Istirahat": Januari 2024, mereka ditarik keluar dari Gaza. Alasannya "penyegaran", tapi dunia tahu itu karena Moral Collapse (mental jatuh). Pasukan elit kok minta pulang duluan?
 
 - Friendly Fire Champion: Karena saking paranonianya, mereka sering nembak temen sendiri atau sandera mereka sendiri (kasus 3 sandera yang bawa bendera putih itu ulah unit yang terafiliasi dengan operasi mereka).
+
+>> Kenapa Golani ditarik di Januari 2024? Bukan cuma karena fisik, tapi karena Mass Psychosis.
+
+- Banyak personel yang mulai berhalusinasi dan menolak perintah masuk kembali ke terowongan.
+
+- Ada lonjakan kasus Post-Traumatic Stress Disorder (PTSD) yang sangat tinggi di Batalyon 13. Mereka ditarik karena jika dibiarkan lebih lama, brigade ini bisa mengalami pembangkangan massal (mutiny).
  
 ---
 #### **1. BIODATA UNIT**
