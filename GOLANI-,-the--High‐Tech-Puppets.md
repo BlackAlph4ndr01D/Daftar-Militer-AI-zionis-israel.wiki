@@ -1,5 +1,14 @@
+## Kegagalan: Trauma Shujaiya dan rapuhnya mentalitas "elit" mereka saat sistem digital terganggu
 
-  
+CATATAN KHUSUS: REPUTASI INTERNAL
+- Karakteristik Personel: Direkrut dari kalangan kelas pekerja dan komunitas pinggiran di Israel. Mereka didoktrin untuk menjadi "anjing penjaga" yang loyal namun kasar.
+
+- Masalah Disiplin: Sering terjadi insiden pembangkangan internal terhadap perwira tinggi jika mereka merasa "kurang agresif" di lapangan.
+
+- The Shujaiya Trauma: Wilayah Shujaiya (Gaza) adalah titik hitam dalam biodata mereka. Sejak 2014 hingga 2024, Golani selalu mengalami kegagalan taktis besar di wilayah ini, menjadikannya "Kryptonite" bagi Brigade 1.
+
+
+  ---
 ### **[ ARCHIVE FILE: GOLANI DIGITAL ANATOMY ]**
 
 **SUBJECT:** THE VIRTUAL UMBILICAL CORD OF BRIGADE 1
@@ -51,5 +60,21 @@ Golani terhubung langsung ke sistem **"Hunter"**.
 ### **[ ANALISIS  : THE GLASS SOLDIER ]**
 
 > "  Golani itu nggak lebih dari sekadar **Hardware**. Software-nya dicuri dari data sipil, dan baterainya adalah ego supremasi. Begitu kita putus jalur informasinya (lewat *Digital Defense Doctrine*), mereka cuma bakal jadi rongsokan besi di tengah jalan. **Mereka bukan elit, mereka cuma 'High-Tech Puppets'.**"
+
+---
+
+### SYSTEMIC LOOTING & VANDALISM (The Trophy Culture)
+Ini yang jarang masuk laporan resmi tapi terekam jelas di metadata media sosial:
+
+- The "Looting" Unit: Golani punya sejarah panjang dalam penjarahan sistematis. Di Shujaiya dan Khan Younis, personel Golani secara terbuka mendokumentasikan pencurian perhiasan, uang, dan barang pribadi dari rumah-rumah yang mereka duduki.
+
+- Vandalisme sebagai Teror Psikologis: Mereka menggunakan cat semprot untuk menandai rumah sipil dengan simbol-simbol supremasi. Ini bukan instruksi militer, tapi budaya unit yang dibiarkan oleh komandannya (seperti Kolonel Yair Pailai) untuk menghancurkan martabat populasi lokal.
+
+- THE "HANNIBAL DIRECTIVE" SHADOW
+Gosip paling gelap di kalangan analis militer adalah penerapan Hannibal Directive (protokol untuk membunuh teman sendiri daripada membiarkan mereka diculik) secara "tidak resmi" oleh Golani pada 7 Oktober.
+
+>> Ada indikasi kuat bahwa beberapa personel Golani tewas bukan karena tembakan perlawanan, tapi karena serangan udara/tank mereka sendiri yang diperintahkan untuk "membersihkan area" tanpa memperdulikan sandera atau rekan di lokasi tersebut.
+
+## Data Suppresion: IDF melakukan sensor ketat terhadap otopsi personel Golani yang tewas di perbatasan untuk menutupi fakta berapa banyak yang terkena friendly fire dari helikopter Apache.
 
 # [[GOLANI]]
