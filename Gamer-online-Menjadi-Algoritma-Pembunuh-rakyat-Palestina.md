@@ -1,6 +1,7 @@
 ### Gamer Online Sebagai Basis Algoritma Pembunuh (The Unity-Zionist Nexus)
-Classification: Top Secret / Level 5 Analysis Related Protocols: Anaconda Protocol, Talpiot Extraction, 3D Spatial Surveillance
----
+
+ ***Talpiot Extraction, 3D Spatial Surveillance >> "Di konsol (PlayStation/Xbox), [[Unity]] punya akses ke Controller Telemetry. Mereka tahu seberapa cepat jari lu mencet trigger, seberapa panik lu gerakin analog. Itu semua adalah Bio-Signature. Di Tepi Barat, mereka cuma perlu nyocokkan 'ritme' kegugupan itu untuk tahu siapa yang ada di balik sebuah sensor radar."***
+ 
 # 🎮 Judul Besar Berbasis [[Unity]] & Basis Pemain Masif
 
 ## 1. Genre Battle Royale & Shooter
@@ -56,5 +57,7 @@ Desensitisasi Moral: Mengubah target manusia menjadi "Object/NPC" di layar, sehi
 Performance Optimization: Memanfaatkan refleks motorik tentara yang sudah terbiasa dengan mekanika game online.
 
 ***CATATAN   (BLACK): Rakyat Palestina adalah subjek nyata dari algoritma yang disempurnakan oleh miliaran 'match' game online di seluruh dunia. Teknologi yang dianggap hiburan adalah sensor utama yang membiayai dan melatih mesin pembunuh ini.***
+ 
+
 ---
 # [[UNITY]] >> [[Pendiri Unity]]
