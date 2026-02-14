@@ -1,9 +1,10 @@
 ### Bunker Intelijen di Tel Aviv: Site 81 dan [[HaKirya]]
 
 - Bunker intelijen di Tel Aviv merujuk pada fasilitas rahasia militer Israel yang terletak di bawah tanah di kompleks HaKirya (The Kirya), area pusat militer dan pemerintahan di pusat Tel Aviv. 
->> Yang paling terkenal adalah **Site 81**, bunker komando dan intelijen bawah tanah yang dibangun bersama AS-Israel, tersembunyi di bawah kompleks apartemen mewah Da Vinci Towers. 
-- Ini bukan bunker biasa, tapi pusat operasi intelijen canggih yang integrasi AI untuk pengawasan dan agresi militer. Tajam: Bukan sekadar perlindungan, melainkan enabler genosida digital dengan automate surveillance Palestina melalui AI seperti Wolf Pack, tingkatkan korban sipil di Gaza (72.000+ sejak 2023) dan dukung ethnic cleansing di Tepi Barat. 
-- Keuntungan keamanan bagi Israel, tapi risiko serangan seperti misil Iran Juni 2025. Mendalam: Hubungan dengan Palestina adalah bunker ini jadi "otak" operasi seperti Iron Swords, di mana AI proses data Palestina untuk targeting, sebabkan hancurin 90% infrastruktur Gaza dan migrasi paksa 1,9 juta orang. 
+>> Yang paling terkenal adalah [[Site 81]], bunker komando dan intelijen bawah tanah yang dibangun bersama AS-Israel, tersembunyi di bawah kompleks apartemen mewah Da Vinci Towers. 
+- Ini bukan bunker biasa, tapi pusat operasi intelijen canggih yang integrasi AI untuk pengawasan dan agresi militer. 
+- Bukan sekadar perlindungan, melainkan enabler genosida digital dengan automate surveillance Palestina melalui AI seperti [[Wolf Pack]], tingkatkan korban sipil di Gaza (72.000+ sejak 2023) dan dukung ethnic cleansing di Tepi Barat. 
+- Keuntungan keamanan bagi Israel, tapi risiko serangan seperti misil Iran Juni 2025.   Hubungan dengan Palestina adalah bunker ini jadi "otak" operasi seperti [Iron Swords](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Operation-Iron-Swords), di mana AI proses data Palestina untuk targeting, sebabkan hancurin 90% infrastruktur Gaza dan migrasi paksa 1,9 juta orang. 
 - IDF klaim bunker defensif, tapi laporan Grayzone sebut complicit AS di agresi, dengan bunker ini lindungin operasi AI yang langgar IHL. Berikut detail berdasarkan fakta dari laporan Grayzone (2025), NYT (2021), dan Wikipedia (2026).
 
 #### Detail Teknis Utama Site 81 dan HaKirya
@@ -32,4 +33,4 @@ Dari perspektif dukung Palestina, Site 81 adalah arsitek represi yang automate g
 
  Ini normalisasi perang AI, langgar IHL soal proporsionalitas.
 
-[[Talpiot Program]]
+# [[Talpiot Program]] >> [[Site 81]] >> [[Unit 81]]
