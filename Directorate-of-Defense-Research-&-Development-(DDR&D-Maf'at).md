@@ -1,6 +1,6 @@
 ### DDR&D (Directorate of Defense Research & Development) atau Maf'at (singkatan Ibrani untuk Makhleket Penelitian dan Pengembangan Pertahanan) adalah badan pusat riset dan pengembangan (R&D) militer Israel di bawah Kementerian Pertahanan (MOD). 
 
-Didirikan pada 1971, Maf'at bertanggung jawab atas inovasi tech militer seperti AI, senjata presisi, dan cyber defense. Maf'at punya anggaran $2 miliar+ per tahun (2025), kolaborasi dengan perusahaan seperti [[Rafael]],  [IAI](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/IAI-(Israel-Aerospace-Industries)), dan [[Elbit]], serta [[bigtech]] AS (Google, Microsoft). Tajam: Bukan sekadar R&D, melainkan enabler genosida dengan kembangkan militer AI. 
+Didirikan pada 1971, Maf'at bertanggung jawab atas inovasi tech militer seperti AI, senjata presisi, dan cyber defense. Maf'at punya anggaran $2 miliar+ per tahun (2025), kolaborasi dengan perusahaan seperti [[Rafael]],  [IAI](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/IAI-(Israel-Aerospace-Industries)), dan [[Elbit Systems]], serta [[bigtech]] AS (Google, Microsoft). Tajam: Bukan sekadar R&D, melainkan enabler genosida dengan kembangkan militer AI. 
 
 
 ### 📑 01. EXECUTIVE SUMMARY
@@ -57,7 +57,7 @@ Key Emerging Tech:
 
 - Background: Dia adalah "Bapak [[Iron Dome]]". Dia yang nekat meloloskan proyek Iron Dome dulu meskipun sempat ditentang petinggi militer.
 
-- Visi 2026: Gold baru saja menetapkan kebijakan radikal: Minimal 10% dari seluruh anggaran R&D Kementerian Pertahanan tahun 2026 harus dialokasikan langsung ke STARTUP, bukan ke raksasa pertahanan lama (seperti Elbit atau Rafael).
+- Visi 2026: Gold baru saja menetapkan kebijakan radikal: Minimal 10% dari seluruh anggaran R&D Kementerian Pertahanan tahun 2026 harus dialokasikan langsung ke STARTUP, bukan ke raksasa pertahanan lama (seperti Elbit atau [[Rafael]]).
 
 - Analisis: Gold sedang membangun "[[Pasukan Digital Swasta]]" yang lebih lincah dan sulit dilacak secara diplomatik karena statusnya perusahaan sipil.
 ---
