@@ -73,5 +73,5 @@ Status | Operasional, combat‑proven, digunakan di kapal INS Lahav (Israel) dan
 ---
 
 🦁 **Notes**  
-## “Tiga lapisan: MF‑STAR sebagai mata di laut, Iron Dome sebagai tameng kota, David’s Sling sebagai perisai jarak menengah. Palestina merasakan langsung Iron Dome, tapi MF‑STAR dan David’s Sling tetap bagian dari arsitektur yang menekan mereka.”  
+## “Tiga lapisan: MF‑STAR sebagai mata di laut, Iron Dome sebagai tameng kota, David’s Sling sebagai perisai jarak menengah. Palestina merasakan langsung [Iron Dome](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Iron-Dome-AI), tapi MF‑STAR dan [[David’s Sling]] tetap bagian dari arsitektur yang menekan mereka.”  
  
