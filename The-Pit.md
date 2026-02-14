@@ -34,5 +34,22 @@ Di bawah [[HaKirya]], terdapat kompleks bunker raksasa yang dikenal sebagai The 
 🦁 **Notes:**  
 “The Pit adalah ruang bawah tanah yang mengubah data jadi keputusan perang. Dari layar raksasa di Tel Aviv, Gaza terasa dekat, meski komandan duduk jauh dari medan.”  
  
+---
+### 🕰️ Timeline Evolusi HaKirya → The Pit → Fortress of Zion (1948–2025)
 
-[[HaKirya]] >> [bunker intelijen](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/bunker-intelijen-di-Tel-Aviv) >> [[]Fortress of Zion]
+| Tahun | Peristiwa / Transformasi | Detail |
+|-------|---------------------------|--------|
+| **1948** | Pendirian HaKirya | Kompleks markas besar IDF di Tel Aviv, berisi Camp Rabin & Matcal Tower. |
+| **1953** | Pembangunan bunker bawah tanah | Lahir **The Pit**, ruang komando strategis IDF di bawah HaKirya. |
+| **1967–1973** | Perang besar (Six-Day War, Yom Kippur) | HaKirya dan The Pit jadi pusat koordinasi militer Israel. |
+| **1980-an** | Modernisasi awal | Sistem komunikasi satelit dan digitalisasi mulai masuk ke The Pit. |
+| **1990-an** | Integrasi komputer | The Pit dipakai untuk operasi besar, dengan sistem komputerisasi awal. |
+| **2000–2010** | Era digital | Layar raksasa, feed drone/pesawat, integrasi data intelijen real-time. |
+| **2011–2015** | Integrasi Iron Dome | Data pertahanan udara dihubungkan ke pusat komando HaKirya/The Pit. |
+| **2016** | Renovasi besar | The Pit diperbarui dengan teknologi modern, kapasitas >1.000 perwira. |
+| **2021** | “Fortress of Zion” | Nama populer muncul saat konflik Gaza, menggambarkan The Pit sebagai benteng digital Israel. |
+| **2025** | Era AI | Computer Service Directorate direstrukturisasi jadi **Brigade AI**, Fortress of Zion jadi otak algoritmik IDF (Lavender, predictive arrest). |
+
+
+
+[[HaKirya]] >> [bunker intelijen](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/bunker-intelijen-di-Tel-Aviv) >> [[Fortress of Zion]]
