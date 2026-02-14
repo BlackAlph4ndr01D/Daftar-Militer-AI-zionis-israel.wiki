@@ -15,8 +15,8 @@ Kritik | Jarak dari medan perang dianggap bisa menciptakan “indifference to hu
 <hr>
 <h2>🧩 Analisa Arsitek</h2>
 <ul>
-<li><strong>HaKirya</strong> → tubuh IDF, markas besar fisik.</li>
-<li><strong>The Pit / Fortress of Zion</strong> → jantung dan otak digital, pusat kendali bawah tanah.</li>
+<li><strong>[[HaKirya]]</strong> → tubuh IDF, markas besar fisik.</li>
+<li><strong>[[The Pit]]  </strong> → jantung dan otak digital, pusat kendali bawah tanah.</li>
 <li><strong>Hubungan dengan Palestina</strong> → fasilitas ini menjadi pusat koordinasi serangan ke Gaza, termasuk penggunaan sistem AI seperti Lavender untuk pemilihan target.</li>
 </ul>
 <hr>
