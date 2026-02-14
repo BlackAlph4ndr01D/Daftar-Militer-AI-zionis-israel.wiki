@@ -1,13 +1,13 @@
 <html><head></head><body><p><strong>MF‑STAR</strong> (EL/M‑2248) adalah radar multifungsi canggih buatan <strong>IAI Elta Systems (Israel)</strong>, dirancang khusus untuk kapal perang. Nama lengkapnya adalah <em>Multi‑Function Surveillance, Track And Guidance Radar</em>.</p>
 <hr>
-<html><head></head><body><p>Hubungan <strong>MF‑STAR radar</strong> dengan Palestina sifatnya <strong>tidak langsung</strong>, tapi tetap relevan dalam konteks regional.</p>
-<hr>
+ 
+ 
 <h2>📊 Hubungan MF‑STAR dengan Palestina</h2>
 
 Aspek | Detail
 -- | --
 Penggunaan Israel | MF‑STAR dipasang di kapal perang Israel (korvet Sa’ar 5/6). Radar ini memberi kemampuan deteksi dan tracking rudal/pesawat di jarak ratusan km.
-Konteks Palestina | Dalam konflik Gaza, MF‑STAR tidak digunakan langsung untuk menghadapi roket Palestina (yang ditangani Iron Dome). Namun, radar ini memperkuat Israel Navy dalam operasi blokade laut Gaza dan pengawasan pantai.
+Konteks Palestina | Dalam agresi militer zionist israel di Gaza, MF‑STAR tidak digunakan langsung untuk menghadapi roket Palestina (yang ditangani Iron Dome). Namun, radar ini memperkuat Israel Navy dalam operasi blokade laut Gaza dan pengawasan pantai.
 Efek Strategis | Memberi Israel kesadaran situasional penuh di Laut Mediterania, sehingga memudahkan kontrol pergerakan kapal dan UAV di sekitar Gaza.
 Narasi Publik | Palestina masuk dalam diskusi karena MF‑STAR menjadi bagian dari ekosistem militer Israel yang menopang operasi di Gaza, meski bukan sistem yang langsung mencegat roket.
 
