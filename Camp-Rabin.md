@@ -5,7 +5,7 @@ Nama ini diambil dari mantan Perdana Menteri Israel, **Yitzhak Rabin**, dan seja
 ---
  **  hierarki visual Camp Rabin → Matcal Tower → The Pit → Brigade AI** agar terlihat jelas struktur komando IDF di HaKirya:
 
-```markdown
+ 
 # 🏰 Struktur Komando IDF di HaKirya (Camp Rabin)
 
 | Lapisan / Fasilitas | Lokasi / Bentuk | Fungsi Utama | Hubungan dengan Palestina |
