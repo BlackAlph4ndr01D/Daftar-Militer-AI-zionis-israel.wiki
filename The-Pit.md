@@ -52,4 +52,4 @@ Di bawah [[HaKirya]], terdapat kompleks bunker raksasa yang dikenal sebagai The 
 
 
 
-[[HaKirya]] >> [bunker intelijen](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/bunker-intelijen-di-Tel-Aviv) >> [[Fortress of Zion]]
+# [[HaKirya]] >> [bunker intelijen](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/bunker-intelijen-di-Tel-Aviv) >> [[Fortress of Zion]]
