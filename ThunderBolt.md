@@ -1,1 +1,33 @@
-### wait....
+## **ThunderBolt** merujuk pada program perang elektronik Israel yang berfokus pada **Electronic & Signal Warfare**. Sistem ini sejalan dengan tren global di mana peperangan modern semakin bergeser ke ranah elektromagnetik—mengganggu komunikasi, radar, dan sensor lawan.  
+
+---
+
+## 📊 Profil ThunderBolt / EW Israel
+| Aspek                | Detail                                                                 |
+|-----------------------|------------------------------------------------------------------------|
+| **Jenis Teknologi**   | Electronic Warfare (EW) – jamming, spoofing, signal interception       |
+| **Contoh Sistem**     | **Scorpius EW** (IAI Elta Systems) – mampu mengganggu radar, UAV, rudal, kapal dengan beam terarah   [Wikipedia](https://en.wikipedia.org/wiki/Scorpius_Electronic_Warfare_System)]  |
+| **Metode Operasi**    | Narrow-beam jamming, signal disruption, spoofing komunikasi lawan      |
+| **Kasus Nyata**       | 2024: Israel menggunakan teknik EW dengan pager yang dimodifikasi, menyebabkan ledakan simultan di Beirut yang menargetkan Hezbollah    [Voice&Data](https://www.voicendata.com/features/how-israel-used-legacy-tech-for-electronic-warfare-7348367)]  |
+| **Tujuan Strategis**  | Menguasai spektrum elektromagnetik, melemahkan sistem senjata lawan, dan membuka celah untuk serangan kinetik |
+| **Status 2026**       | Aktif, terus dikembangkan oleh IAI dan Elbit untuk integrasi dengan sistem digital IDF    [The Jerusalem Post](https://www.jpost.com/defense-and-tech/article-886132)] |
+
+---
+
+## 🧩 Analisa  
+- **Fungsi utama**: ThunderBolt adalah “mata tak terlihat” yang mengacaukan komunikasi dan radar lawan.  
+- **Efek militer**: Memberi Israel keunggulan taktis, karena lawan kehilangan koordinasi dan deteksi.  
+- **Risiko etis**: EW bisa menyasar infrastruktur sipil (komunikasi publik), sehingga menimbulkan dampak luas di luar target militer.  
+
+---
+
+🦁 **Notes:**  
+“ThunderBolt adalah senjata sunyi: bukan peluru, tapi gelombang. Ia memutus komunikasi, membutakan radar, dan membuka jalan bagi serangan. Dari luar tampak abstrak, tapi dampaknya nyata—kekacauan di medan perang.”  
+
+ ### ⚡ Komparasi Sistem Israel: EW vs Drone vs Pertahanan Udara
+
+| Sistem          | Jenis / Peran Utama                  | Target / Fungsi                | Status Operasional | Catatan Strategis |
+|-----------------|--------------------------------------|--------------------------------|--------------------|-------------------|
+| **ThunderBolt** | Electronic & Signal Warfare (EW)     | Jamming radar, spoofing komunikasi, gangguan sinyal | Aktif, dikembangkan IAI & Elbit | Senjata sunyi, memutus komunikasi lawan |
+| **UAV Swarm**   | Algoritma pembunuhan otonom (offensif) | Drone kolektif, target darat   | Digunakan di Gaza sejak 2021 | Mempercepat kill-chain, kontroversi etis tinggi |
+| **Iron Dome**   | Pertahanan udara jarak pendek (defensif) | Roket 4–70 km, mortir, UAV kecil | Aktif sejak 2011 | Melindungi kota dari roket Gaza |
