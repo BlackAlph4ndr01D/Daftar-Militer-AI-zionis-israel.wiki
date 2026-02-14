@@ -13,6 +13,16 @@ Pendapatan | ±US$26,8 miliar (2024, segmen Raytheon)
 Produk Utama | Rudal Patriot, sistem pertahanan udara NASAMS, radar AESA, sistem peperangan elektronik
 ***Kolaborasi Israel*** | Mitra Rafael dalam pengembangan [[David’s Sling]] (rudal Stunner)
 Global Presence | Beroperasi di 58 negara, melayani militer AS dan sekutu NATO
+---
+## 🧩 Analisa  
+- **Peran strategis**: Raytheon adalah “arsitek senjata” global, dari rudal Patriot hingga sistem pertahanan udara canggih.  
+- **Keterkaitan dengan Israel**: Kolaborasi David’s Sling menunjukkan keterlibatan langsung dalam ekosistem [[HOMA]] (multi-layer missile defense).  
+- **Risiko etis**: Produk Raytheon digunakan dalam konflik yang menimbulkan korban sipil, sehingga sering masuk daftar boikot aktivis.  
+
+---
+
+🦁 **Notes:**  
+“Raytheon adalah pabrik senjata global. Dari Patriot sampai David’s Sling, mereka membangun tameng sekaligus pedang. Di atas kertas: pertahanan. Di lapangan: legitimasi agresi.”  
 
  
 ### 🛰️ Raytheon (RTX Corporation) – Produk Utama & Fungsi Militer
@@ -34,14 +44,5 @@ Global Presence | Beroperasi di 58 negara, melayani militer AS dan sekutu NATO
  
  ---
 
-## 🧩 Analisa  
-- **Peran strategis**: Raytheon adalah “arsitek senjata” global, dari rudal Patriot hingga sistem pertahanan udara canggih.  
-- **Keterkaitan dengan Israel**: Kolaborasi David’s Sling menunjukkan keterlibatan langsung dalam ekosistem HOMA (multi-layer missile defense).  
-- **Risiko etis**: Produk Raytheon digunakan dalam konflik yang menimbulkan korban sipil, sehingga sering masuk daftar boikot aktivis.  
-
----
-
-🦁 **Notes:**  
-“Raytheon adalah pabrik senjata global. Dari Patriot sampai David’s Sling, mereka membangun tameng sekaligus pedang. Di atas kertas: pertahanan. Di lapangan: legitimasi agresi.”  
 
 ## [[Elbit Systems]] >> [[RAFAEL]] >> [TALPIOT](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Talpiot-Program)
