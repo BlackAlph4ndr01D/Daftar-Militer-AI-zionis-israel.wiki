@@ -10,7 +10,7 @@
 | **Fungsi Utama**      | - Melacak target <br> - Mengarahkan serangan udara <br> - Memberi data intel ke unit darat |
 | **Sumber Data**       | Satelit, drone pengintai, pesawat, intel unit darat                    |
 | **Keunggulan**        | Koordinasi otomatis, lebih murah dibanding jet tempur, sulit ditangkal |
-| **Status Operasional**| Digunakan pertama kali oleh IDF di Gaza (2021), diklaim sebagai “world first” deployment    [The Times of Israel](https://www.timesofisrael.com/in-apparent-world-first-idf-deployed-drone-swarms-in-gaza-fighting/)](https://www.timesofisrael.com/in-apparent-world-first-idf-deployed-drone-swarms-in-gaza-fighting/)   [Interesting Engineering](https://interestingengineering.com/innovation/israel-just-used-fully-ai-controlled-drone-swarms-in-a-world-first)](https://interestingengineering.com/innovation/israel-just-used-fully-ai-controlled-drone-swarms-in-a-world-first) |
+| **Status Operasional**| Digunakan pertama kali oleh IDF di Gaza (2021), diklaim sebagai “world first” deployment    [The Times of Israel](https://www.timesofisrael.com/in-apparent-world-first-idf-deployed-drone-swarms-in-gaza-fighting/)   [Interesting Engineering](https://interestingengineering.com/innovation/israel-just-used-fully-ai-controlled-drone-swarms-in-a-world-first)   |
 
 ---
 
@@ -33,4 +33,4 @@
 | **David’s Sling** | Pertahanan udara jarak menengah (defensif) | Rudal 40–300 km, rudal jelajah, UAV besar | Aktif sejak 2017 | Lapisan tengah HOMA, kolaborasi Rafael–Raytheon |
 
  
-## [[HOMA]] >> [[David Sling's]]
+## [[HOMA]] >> [[David’s Sling]]
