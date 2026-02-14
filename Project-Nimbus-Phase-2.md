@@ -1,4 +1,4 @@
-### On Progress...
+### (On Progress...)
 
 Project Nimbus Phase 2: Bukan lagi soal penyimpanan data, tapi soal AI-as-a-Weapon. 
 
