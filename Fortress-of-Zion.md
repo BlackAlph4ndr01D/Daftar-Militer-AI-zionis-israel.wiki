@@ -22,8 +22,13 @@ Kritik | Jarak dari medan perang dianggap bisa menciptakan “indifference to hu
 <hr>
 <p>🦁 <Notes:</strong>  <br>
 “Fortress of Zion adalah benteng digital Israel. Dari ruangan bawah tanah ini, algoritma dan layar raksasa mengubah data menjadi serangan, membuat Gaza terasa dekat meski komandan duduk jauh di Tel Aviv.”</p>
-<p>Mau aku buat <strong>tabel komparatif Fortress of Zion vs Pentagon War Room vs bunker Rusia (National Defense Control Center)</strong> biar terlihat perbedaan gaya komando bawah tanah antar negara?</p>
-</body></html>**Fortress of Zion** adalah nama populer untuk **pusat komando bawah tanah IDF** yang terletak di kompleks **HaKirya, Tel Aviv**. Fasilitas ini dikenal juga sebagai **“The Pit”**, dan berfungsi sebagai **supreme command post** Israel.  
+
+### HAKIRYA & MATCAL TOWER (The Visible Brain)
+- Terletak di jantung Tel Aviv, ini adalah Pentagon-nya Israel.
+
+>> [[Matcal Tower]]: Rumah bagi Staf Umum IDF. Di sinilah doktrin militer 2026 yang menggabungkan AI dengan serangan kinetik dirumuskan.
+
+>> [[Camp Rabin]]: Basis fisik yang mengelilinginya. Tempat di mana intelijen mentah dari Unit 8200 masuk dan diubah menjadi perintah operasi.
 
 ---
   
