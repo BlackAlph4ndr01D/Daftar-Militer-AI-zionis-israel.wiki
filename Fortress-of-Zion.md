@@ -1,4 +1,4 @@
-<html><head></head><body><p><strong>Fortress of Zion</strong> adalah nama populer untuk <strong>pusat komando bawah tanah IDF</strong> yang terletak di kompleks <strong>HaKirya, Tel Aviv</strong>. Fasilitas ini dikenal juga sebagai <strong>“The Pit”</strong>, dan berfungsi sebagai <strong>supreme command post</strong> Israel.</p>
+<html><head></head><body><p><strong>Fortress of Zion</strong> adalah nama populer untuk <strong>pusat komando bawah tanah IDF</strong> yang terletak di kompleks <strong>HaKirya, Tel Aviv</strong>. Fasilitas ini   berfungsi sebagai <strong>supreme command post</strong> Israel.</p>
 <hr>
 <h2>📊 Profil Fortress of Zion</h2>
 
