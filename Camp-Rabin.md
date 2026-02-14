@@ -1,4 +1,6 @@
-## **Camp Rabin** (Ibrani: *Mahaneh Rabin*) adalah **markas besar utama IDF (Israel Defense Forces)** yang terletak di kompleks **HaKirya, Tel Aviv**. Nama ini diambil dari mantan Perdana Menteri Israel, **Yitzhak Rabin**, dan sejak 1948 berfungsi sebagai pusat komando militer Israel.  
+### **Camp Rabin** (Ibrani: *Mahaneh Rabin*) adalah **markas besar utama IDF (Israel Defense Forces)** yang terletak di kompleks **HaKirya, Tel Aviv**. 
+
+Nama ini diambil dari mantan Perdana Menteri Israel, **Yitzhak Rabin**, dan sejak 1948 berfungsi sebagai pusat komando militer Israel.  
 
 ---
 
@@ -24,4 +26,4 @@
 🦁 **Notes:**  
 “Camp Rabin adalah rumah besar IDF: menara menjulang di atas, [bunker](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/bunker-intelijen-di-Tel-Aviv) berdetak di bawah. Dari sinilah denyut operasi militer Israel mengalir ke Gaza dan Tepi Barat.”  
 
-# [bunker intelijen]https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/bunker-intelijen-di-Tel-Aviv 
+# [bunker intelijen](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/bunker-intelijen-di-Tel-Aviv) 
