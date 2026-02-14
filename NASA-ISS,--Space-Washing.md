@@ -44,7 +44,7 @@ Mengapa hubungan dengan NASA/ISS ini penting bagi *Deep State Tech*?
 
 ### 🔗 05. KEY ENTITIES
 
-* **[[ISA (Israel Space Agency)]]:** Hub utama komunikasi ke NASA.
+* **  ISA (Israel Space Agency) :** Hub utama komunikasi ke NASA.
 * **SpacePharma:** Perusahaan yang sering mengirim eksperimen ke ISS (memiliki koneksi ke riset medis-militer).
 * **Ramon Foundation:** Organisasi yang mendorong misi astronaut Israel ke ISS, sering digunakan untuk *soft-diplomacy*.
 
