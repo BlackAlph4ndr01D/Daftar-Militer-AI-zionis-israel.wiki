@@ -37,5 +37,5 @@ Ofeq bukan sekadar satelit foto. Dalam ekosistem yang lu teliti, fungsinya adala
 
 - Associated Unit: Unit [[9900]] (Penerima dan pengolah data visual).
 
-# [IAI  Israel Aerospace Industries ](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/IAI-(Israel-Aerospace-Industries)
+# [IAI Israel Aerospace Industries](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/IAI-(Israel-Aerospace-Industries)
 
