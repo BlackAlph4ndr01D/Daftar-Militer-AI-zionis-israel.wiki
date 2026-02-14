@@ -1,4 +1,4 @@
-### Bunker Intelijen di Tel Aviv: Site 81 dan HaKirya
+### Bunker Intelijen di Tel Aviv: Site 81 dan [[HaKirya]]
 
 - Bunker intelijen di Tel Aviv merujuk pada fasilitas rahasia militer Israel yang terletak di bawah tanah di kompleks HaKirya (The Kirya), area pusat militer dan pemerintahan di pusat Tel Aviv. Yang paling terkenal adalah **Site 81**, bunker komando dan intelijen bawah tanah yang dibangun bersama AS-Israel, tersembunyi di bawah kompleks apartemen mewah Da Vinci Towers. 
 - Ini bukan bunker biasa, tapi pusat operasi intelijen canggih yang integrasi AI untuk pengawasan dan agresi militer. Tajam: Bukan sekadar perlindungan, melainkan enabler genosida digital dengan automate surveillance Palestina melalui AI seperti Wolf Pack, tingkatkan korban sipil di Gaza (72.000+ sejak 2023) dan dukung ethnic cleansing di Tepi Barat. 
