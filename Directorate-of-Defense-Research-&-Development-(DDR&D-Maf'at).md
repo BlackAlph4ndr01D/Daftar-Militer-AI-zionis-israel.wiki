@@ -16,7 +16,7 @@ Maf'at (Directorate of Defense Research & Development) adalah otak di balik supe
 | **[TALPIOT](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Talpiot-Program)**    | Elite R&D Talent Incubator        | Critical       |
 | **[[HOMA]]**       | Multi-layer Missile Defense       | High           |
 | **[[UAV SWARM]]**  | Autonomous Killing Algorithms     | Extreme        |
-| **[[THUNDERBOLT]]**| Electronic & Signal Warfare       | High           |
+| ** [THUNDERBOLT](ThunderBolt Electronic & Signal Warfare)**| Electronic & Signal Warfare       | High           |
 
 
 Ini adalah jalur utama yang harus lu perhatikan. Alumni program ini adalah "arsitek" di balik alat spionase global.
