@@ -39,15 +39,10 @@ Global Presence | Beroperasi di 58 negara, melayani militer AS dan sekutu NATO
 <p>🦁 <strong>Notes:</strong>  <br>
 “Raytheon adalah pabrik senjata global. Dari [[Patriot]] sampai [[David’s Sling]], mereka membangun tameng sekaligus pedang. Di atas kertas: pertahanan. Di lapangan: legitimasi agresi.”</p>
 <p>Mau aku bikinkan <strong>tabel ‘Produk Utama Raytheon vs Fungsi Militer’</strong> (misalnya: Patriot → anti-rudal, [[NASAMS]] → pertahanan udara, [[Stunner]] → intercept jarak menengah) biar lebih jelas peta kontribusinya?</p>
-</body></html>Raytheon adalah salah satu kontraktor pertahanan terbesar di dunia, kini menjadi bagian dari **[[RTX Corporation]]** (hasil merger Raytheon Company dengan United Technologies pada 2020). Mereka punya peran besar dalam sistem senjata dan pertahanan udara global, termasuk kolaborasi dengan Israel.  
+</body></html>Raytheon adalah salah satu kontraktor pertahanan terbesar di dunia, kini menjadi bagian dari  [[RTX Corporation]]  (hasil merger Raytheon Company dengan United Technologies pada 2020). Mereka punya peran besar dalam sistem senjata dan pertahanan udara global, termasuk kolaborasi dengan Israel.  
 
 ---
-
-## 📊 Profil Raytheon
-| Aspek                | Detail                                                                 |
-|-----------------------|------------------------------------------------------------------------|
-| **Didirikan**         | 1922, Cambridge, Massachusetts, AS                                    |
-| **Status**            | Unit bisnis dari RTX Corporation (NYSE: RTX)                          |
+  RTX)                          |
 | **Industri**          | Aerospace & Defense                                                   |
 | **Karyawan**          | ±52.000 (2024, bagian Raytheon Missiles & Defense)                    |
 | **Pendapatan**        | ±US$26,8 miliar (2024, segmen Raytheon)                               |
