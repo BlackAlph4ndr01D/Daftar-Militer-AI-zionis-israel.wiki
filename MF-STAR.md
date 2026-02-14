@@ -7,7 +7,7 @@
 Aspek | Detail
 -- | --
 Penggunaan Israel | MF‑STAR dipasang di kapal perang Israel (korvet Sa’ar 5/6). Radar ini memberi kemampuan deteksi dan tracking rudal/pesawat di jarak ratusan km.
-Konteks Palestina | Dalam agresi militer zionist israel di Gaza, MF‑STAR tidak digunakan langsung untuk menghadapi roket Palestina (yang ditangani Iron Dome). Namun, radar ini memperkuat Israel Navy dalam operasi blokade laut Gaza dan pengawasan pantai.
+Konteks Palestina | Dalam agresi militer zionist israel di Gaza, MF‑STAR adalah radar yang memperkuat Israel Navy dalam operasi blokade laut Gaza dan pengawasan pantai.
 Efek Strategis | Memberi Israel kesadaran situasional penuh di Laut Mediterania, sehingga memudahkan kontrol pergerakan kapal dan UAV di sekitar Gaza.
 Narasi Publik | Palestina masuk dalam diskusi karena MF‑STAR menjadi bagian dari ekosistem militer Israel yang menopang operasi di Gaza, meski bukan sistem yang langsung mencegat roket.
 
@@ -18,7 +18,7 @@ Narasi Publik | Palestina masuk dalam diskusi karena MF‑STAR menjadi bagian da
 <li><strong>MF‑STAR</strong> → “mata digital” kapal perang Israel, memperkuat blokade laut Gaza.</li>
 <li><strong>Iron Dome</strong> → langsung berhadapan dengan roket Palestina.</li>
 <li><strong>David’s Sling &amp; Arrow</strong> → melindungi dari ancaman rudal regional (Iran, Hizbullah).</li>
-<li><strong>Inti</strong>: MF‑STAR tidak menembak roket Gaza, tapi memberi Israel keunggulan pengawasan laut yang berdampak pada Palestina melalui blokade dan kontrol akses.</li>
+<li><strong>Inti</strong>: MF‑STAR   memberi Israel   pengawasan laut yang berdampak pada Palestina melalui blokade dan kontrol akses.</li>
 </ul>
 <hr>
 <p>🦁 <Notes:</strong>  <br>
@@ -57,9 +57,9 @@ Status | Operasional, combat‑proven, digunakan di kapal INS Lahav (Israel) dan
 
 | Sistem          | Jenis / Peran Utama                  | Target / Fungsi                | Status Operasional | Hubungan dengan Palestina |
 |-----------------|--------------------------------------|--------------------------------|--------------------|----------------------------|
-| **MF‑STAR**     | Radar multifungsi kapal perang (naval AESA radar) | Deteksi pesawat, rudal, UAV, kapal | Aktif di Israel Navy & Indian Navy | Tidak langsung; mendukung blokade laut Gaza dan kontrol pantai |
+| **MF‑STAR**     | Radar multifungsi kapal perang (naval AESA radar) | Deteksi pesawat, rudal, UAV, kapal | Aktif di Israel Navy & Indian Navy | Melakukan  blokade langsung di laut Gaza dan kontrol pantai |
 | **Iron Dome**   | Pertahanan udara jarak pendek (defensif) | Roket 4–70 km, mortir, UAV kecil | Aktif sejak 2011 | Langsung digunakan untuk mencegat roket dari Gaza |
-| **David’s Sling** | Pertahanan udara jarak menengah (defensif) | Rudal 40–300 km, rudal jelajah, UAV besar | Aktif sejak 2017 | Tidak digunakan untuk roket Gaza; fokus ancaman regional (Hizbullah, Iran) |
+| **David’s Sling** | Pertahanan udara jarak menengah (defensif) | Rudal 40–300 km, rudal jelajah, UAV besar | Aktif sejak 2017 |  digunakan untuk   fokus ancaman regional (Hizbullah, Iran) |
  
 
 ---
