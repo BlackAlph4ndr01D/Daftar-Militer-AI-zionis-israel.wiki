@@ -9,7 +9,7 @@
 | **Spesialisasi**     | Desain & produksi satelit komunikasi dan penginderaan jauh (remote sensing)   [Aerospace & Defence Network](http://www.asdsource.com/source_detail/4626/iai_-_space_division.htm) |
 | **Produk Utama**     | - Satelit komunikasi (AMOS series)  <br> - Satelit observasi & pengintaian (Ofek, TecSAR)  <br> - Ground control stations  <br> - Space components & launcher |
 | **Proyek Penting**   | **TecSAR Satellite** (2008) – satelit pengintaian orbit rendah dengan Synthetic Aperture Radar (SAR), dikembangkan bersama Elta Systems   [Airport Technology](https://www.airport-technology.com/projects/tecsar-satellite/) |
-| **Peran Strategis**  | Memberikan kemampuan intelijen, komunikasi, dan pengawasan berbasis ruang angkasa bagi Israel; mendukung operasi militer dan keamanan nasional. |
+| **Peran Strategis**  | Memberikan kemampuan intelijen, komunikasi, dan pengawasan berbasis ruang angkasa bagi Israel; mendukung agresi militer dan eskalasi perang antara zionist israel dengan negara lain. |
 
 ### 🚀 MBT Space Division [IAI](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/IAI-(Israel-Aerospace-Industries))
  
