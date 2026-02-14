@@ -61,3 +61,6 @@ Sumber: definisi EW   [Wikipedia](https://en.wikipedia.org/wiki/Electronic_warfa
 🦁 **Notes:**  
 >> “ThunderBolt memutus komunikasi lawan secara presisi. EMP mematikan seluruh jaringan elektronik dalam sekejap. Satu adalah senjata sunyi, satu lagi adalah senjata apokaliptik.”  
   
+---
+
+# [DDR&D-Maf'at]https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Directorate-of-Defense-Research-&-Development-(DDR&D-Maf'at)
