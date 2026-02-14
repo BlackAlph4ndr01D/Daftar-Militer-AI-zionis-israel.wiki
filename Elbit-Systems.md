@@ -1,25 +1,5 @@
 <html><head></head><body><p>Elbit Systems adalah salah satu perusahaan pertahanan terbesar berbasis di Israel, dengan fokus pada teknologi militer dan sistem surveilans. Berikut ringkasan objektifnya:</p>
 <hr>
-<h2>📊 Profil Elbit Systems</h2>
-
-Aspek | Detail
--- | --
-Didirikan | 1966, berbasis di Haifa, Israel
-Industri | Teknologi militer, kontraktor pertahanan
-Pendapatan | US$ 6.83 miliar (2024)
-Karyawan | ±18.400 (2024)
-Produk Utama | Drone (Hermes 900, Skylark), sistem elektro-optik, C4I, perang elektronik, HUD
-Proyek Terbaru | Kontrak >US$100 juta (Februari 2026) untuk digital warfare & border defense
-Inovasi | Laser interception system Iron Beam untuk pertahanan rudal balistik (uji coba 2025)
-
-
-**Elbit Systems adalah pihak yang "Mencuci Darah Menjadi Uang". Mereka mengambil teknologi dari perusahaan-perusahaan keren di Silicon Valley dan mengubahnya menjadi mesin yang merobek tubuh manusia di Gaza.**
-
-Setiap kali 'mereka' (zionist israel biadab LAKNATULLAH)  mempresentasikan produk baru di pameran senjata internasional, mereka akan bilang: "Sudah dites di Gaza (Battle-Proven)". Itu adalah kalimat paling biadab dalam industri teknologi.
-
-Elbit Systems, sebagai "Operator Utama" di lapangan. Jika Big Tech ([[NVIDIA]], [[Google]], [[Microsoft]]) adalah penyedia bahan baku dan mesin, maka Elbit Systems adalah kontraktor yang merakit senjata tersebut dan menarik pelatuknya.
----
- 
 
 ## 📊 Profil Elbit Systems
 | Aspek              | Detail                                                                 |
@@ -31,6 +11,15 @@ Elbit Systems, sebagai "Operator Utama" di lapangan. Jika Big Tech ([[NVIDIA]], 
 | **Produk Utama**    | Drone (Hermes 900, Skylark), sistem elektro-optik, C4I, perang elektronik, HUD |
 | **Proyek Terbaru**  | Kontrak >US$100 juta (Februari 2026) untuk digital warfare & border defense |
 | **Inovasi**         | Laser interception system *Iron Beam* untuk pertahanan rudal balistik (uji coba 2025) |
+
+**Elbit Systems adalah pihak yang "Mencuci Darah Menjadi Uang". Mereka mengambil teknologi dari perusahaan-perusahaan keren di Silicon Valley dan mengubahnya menjadi mesin yang merobek tubuh manusia di Gaza.**
+
+Setiap kali 'mereka' (zionist israel biadab LAKNATULLAH)  mempresentasikan produk baru di pameran senjata internasional, mereka akan bilang: "Sudah dites di Gaza (Battle-Proven)". Itu adalah kalimat paling biadab dalam industri teknologi.
+
+Elbit Systems, sebagai "Operator Utama" di lapangan. Jika Big Tech ([[NVIDIA]], [[Google]], [[Microsoft]]) adalah penyedia bahan baku dan mesin, maka Elbit Systems adalah kontraktor yang merakit senjata tersebut dan menarik pelatuknya.
+---
+ 
+
 
 Sumber: laporan keuangan 2024 dan berita kontrak terbaru dengan Kementerian Pertahanan Israel   [[Elbit Systems](https://elbitsystems.com/)](https://elbitsystems.com/)  [[Wikipedia](https://en.wikipedia.org/wiki/Elbit_Systems)](https://en.wikipedia.org/wiki/Elbit_Systems)  [[jakartadaily.id](https://www.jakartadaily.id/local/16216030677/elbit-systems-develops-laser-weapon-to-counter-ballistic-missiles-eyes-5-year-deployment)](https://www.jakartadaily.id/local/16216030677/elbit-systems-develops-laser-weapon-to-counter-ballistic-missiles-eyes-5-year-deployment)
 
@@ -50,7 +39,7 @@ Elbit adalah perusahaan pertahanan terbesar di Israel. Mereka yang mengubah algo
 Elbit Systems: Algojo Lapangan & Arsitek Genosida Digital
 Elbit Systems bukan sekadar perusahaan pembuat alat; mereka adalah entitas yang "menjahit" AI dari [[Silicon Valley]] ke dalam perangkat keras militer. Mereka bangga dengan label "Battle-Proven" (Teruji di Medan Perang), yang artinya senjata mereka laku keras karena sudah terbukti efektif membunuh di Gaza.
 
-1. [[Torch 700]]: WhatsApp Kematian
+1.  [Torch 700](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Torch-700-WhatsApp-Kematian): WhatsApp Kematian
 Ini adalah software [[C4I]]  .
 
 - Fungsi Teknis: Sebuah aplikasi yang dipegang oleh komandan di lapangan (tablet/layar) yang menampilkan titik-titik merah target yang dihasilkan oleh AI Lavender.
