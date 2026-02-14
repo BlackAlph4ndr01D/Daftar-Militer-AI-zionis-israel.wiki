@@ -1,5 +1,19 @@
 <html><head></head><body><p>Raytheon adalah salah satu kontraktor pertahanan terbesar di dunia, kini menjadi bagian dari <strong>RTX Corporation</strong> (hasil merger Raytheon Company dengan United Technologies pada 2020). Mereka punya peran besar dalam sistem senjata dan pertahanan udara global, termasuk kolaborasi dengan Israel.</p>
 <hr>
+
+<h2>📊 Profil Raytheon</h2>
+
+Aspek | Detail
+-- | --
+Didirikan | 1922, Cambridge, Massachusetts, AS
+Status | Unit bisnis dari RTX Corporation (NYSE: RTX)
+Industri | Aerospace & Defense
+Karyawan | ±52.000 (2024, bagian Raytheon Missiles & Defense)
+Pendapatan | ±US$26,8 miliar (2024, segmen Raytheon)
+Produk Utama | Rudal Patriot, sistem pertahanan udara NASAMS, radar AESA, sistem peperangan elektronik
+***Kolaborasi Israel*** | Mitra Rafael dalam pengembangan [[David’s Sling]] (rudal Stunner)
+Global Presence | Beroperasi di 58 negara, melayani militer AS dan sekutu NATO
+
  
 ### 🛰️ Raytheon (RTX Corporation) – Produk Utama & Fungsi Militer
 
@@ -13,18 +27,6 @@
 | **Standard Missile Series (SM-2, SM-3, SM-6)** | Pertahanan laut & rudal balistik, digunakan di kapal perang | AS, Jepang, Korea Selatan, Spanyol     | Bagian dari sistem Aegis US Navy |
  
 ---
-<h2>📊 Profil Raytheon</h2>
-
-Aspek | Detail
--- | --
-Didirikan | 1922, Cambridge, Massachusetts, AS
-Status | Unit bisnis dari RTX Corporation (NYSE: RTX)
-Industri | Aerospace & Defense
-Karyawan | ±52.000 (2024, bagian Raytheon Missiles & Defense)
-Pendapatan | ±US$26,8 miliar (2024, segmen Raytheon)
-Produk Utama | Rudal Patriot, sistem pertahanan udara NASAMS, radar AESA, sistem peperangan elektronik
-Kolaborasi Israel | Mitra Rafael dalam pengembangan David’s Sling (rudal Stunner)
-Global Presence | Beroperasi di 58 negara, melayani militer AS dan sekutu NATO
 
 
 <p>Sumber: profil resmi RTX dan laporan keuangan terbaru  <a href="https://en.wikipedia.org/wiki/Raytheon">Wikipedia</a>  <a href="https://www.rtx.com/raytheon/who-we-are">Raytheon Technologies</a></p>
