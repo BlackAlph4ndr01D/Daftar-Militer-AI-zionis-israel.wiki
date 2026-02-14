@@ -1,4 +1,6 @@
-### David’s Sling adalah **sistem pertahanan udara jarak menengah** milik Israel, dikembangkan oleh **Rafael Advanced Defense Systems** bersama **Raytheon Missiles & Defense**. Sistem ini menjadi lapisan tengah dalam arsitektur pertahanan rudal Israel, di antara **Iron Dome** (jarak pendek) dan **Arrow 2/3** (jarak jauh).  
+### David’s Sling adalah **sistem pertahanan udara jarak menengah** milik Israel, dikembangkan oleh **Rafael Advanced Defense Systems** bersama **Raytheon Missiles & Defense**.
+
+ Sistem ini menjadi lapisan tengah dalam arsitektur pertahanan rudal Israel, di antara **Iron Dome** (jarak pendek) dan **Arrow 2/3** (jarak jauh).  
 
 ---
 
