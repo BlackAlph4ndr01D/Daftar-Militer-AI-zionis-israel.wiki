@@ -1,4 +1,4 @@
-**MBT Space Division** adalah salah satu unit utama dari **Israel Aerospace Industries (IAI)**, berada di bawah **Systems Missiles and Space Group (SMS)**. Divisi ini berfokus pada pengembangan teknologi satelit dan sistem ruang angkasa.  
+**MBT Space Division** adalah salah satu unit utama dari **Israel Aerospace Industries (IAI)**, berada di bawah  [[Systems Missiles and Space Group (SMS)]]. Divisi ini berfokus pada pengembangan teknologi satelit dan sistem ruang angkasa.  
 
 ---
 
@@ -21,6 +21,6 @@
 ---
 
 🦁 **Notes:**  
-“MBT Space Division adalah mata Israel di langit. Dari satelit komunikasi hingga radar orbit rendah, ia menjadikan ruang angkasa sebagai perpanjangan [[Fortress of Zion]].”  
+## “MBT Space Division adalah mata Israel di langit. Dari satelit komunikasi hingga radar orbit rendah, ia menjadikan ruang angkasa sebagai perpanjangan [[Fortress of Zion]].”  
 
  
