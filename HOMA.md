@@ -21,7 +21,7 @@ Status 2026 | Aktif, digunakan dalam konflik Gaza 2024–2025 dan uji coba terba
 </ul>
 <hr>
 <p>🦁 <strong>Notes:</strong>  <br>
-“HOMA adalah benteng digital: [[Iron Dome]] di bawah, [Arrow](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Arrow-4) di atas, [[David’s Sling]] di tengah. Dari luar tampak defensif, tapi di dalam ia jadi perisai yang memungkinkan agresi berlanjut.”</p>
+“HOMA adalah benteng digital:  [Iron Dome](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Iron-Dome-AI) di bawah, [Arrow](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Arrow-4) di atas, [[David’s Sling]] di tengah. Dari luar tampak defensif, tapi di dalam ia jadi perisai yang memungkinkan agresi berlanjut.”</p>
 
 
 # [DDR&D-Maf'at] (https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Directorate-of-Defense-Research-&-Development-(DDR&D-Maf'at))
