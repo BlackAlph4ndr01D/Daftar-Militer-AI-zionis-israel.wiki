@@ -1,5 +1,19 @@
 ### **HaKirya** adalah kompleks markas besar militer Israel di Tel Aviv, yang menampung [[Camp Rabin]] dan [[Matcal Tower]] sebagai pusat komando IDF sejak 1948. 
 
+### 🕰️ Timeline HaKirya → The Pit → Fortress of Zion (1948–2025)
+
+| Tahun | Peristiwa / Transformasi | Detail |
+|-------|---------------------------|--------|
+| **1948** | Pendirian HaKirya | Kompleks markas besar IDF di Tel Aviv, berisi Camp Rabin & Matcal Tower. |
+| **1967–1973** | Konsolidasi komando | HaKirya jadi pusat koordinasi perang (Six-Day War, Yom Kippur). |
+| **1980-an** | Pembangunan fasilitas bawah tanah | Lahir **The Pit**, ruang komando strategis IDF di bawah HaKirya. |
+| **1990-an** | Digitalisasi awal | Sistem komputer & jaringan mulai diintegrasikan ke The Pit. |
+| **2000–2010** | Modernisasi komando | The Pit dipakai untuk operasi besar di Gaza & Lebanon, dengan layar digital dan komunikasi real-time. |
+| **2011–2015** | Integrasi Iron Dome | Data pertahanan udara mulai dihubungkan ke pusat komando HaKirya. |
+| **2021** | “Fortress of Zion” | Nama populer muncul saat konflik Gaza, menggambarkan The Pit sebagai benteng digital Israel. |
+| **2025** | Reorganisasi AI | Computer Service Directorate direstrukturisasi menjadi **Brigade AI**, memperkuat Fortress of Zion dengan algoritma (Lavender, predictive arrest). |
+
+
 Di bawah kompleks ini terdapat fasilitas bawah tanah yang dikenal sebagai [[The Pit]], yaitu ruang komando strategis IDF.  
 
 ---
