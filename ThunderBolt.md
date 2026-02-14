@@ -31,3 +31,33 @@
 | **ThunderBolt** | Electronic & Signal Warfare (EW)     | Jamming radar, spoofing komunikasi, gangguan sinyal | Aktif, dikembangkan IAI & Elbit | Senjata sunyi, memutus komunikasi lawan |
 | **UAV Swarm**   | Algoritma pembunuhan otonom (offensif) | Drone kolektif, target darat   | Digunakan di Gaza sejak 2021 | Mempercepat kill-chain, kontroversi etis tinggi |
 | **Iron Dome**   | Pertahanan udara jarak pendek (defensif) | Roket 4–70 km, mortir, UAV kecil | Aktif sejak 2011 | Melindungi kota dari roket Gaza |
+
+---
+Perbedaan **ThunderBolt (Electronic Warfare)** dan **EMP (Electromagnetic Pulse)** cukup mendasar, meskipun keduanya sama‑sama beroperasi di ranah elektromagnetik:
+
+---
+
+### 📊 Komparasi ThunderBolt vs EMP
+| Aspek              | ThunderBolt (EW)                                                                 | EMP Weapon                                                                 |
+|---------------------|----------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
+| **Jenis**           | Sistem perang elektronik (jamming, spoofing, signal interception)                | Senjata energi terarah (directed energy) berbentuk pulsa elektromagnetik    |
+| **Cara Kerja**      | Mengganggu atau menipu sinyal komunikasi, radar, dan sensor lawan                | Melepaskan pulsa elektromagnetik intens (nuklir atau non‑nuklir) yang merusak sirkuit elektronik |
+| **Efek Utama**      | Lawan kehilangan komunikasi, radar buta, sistem senjata terganggu                | Semua perangkat elektronik dalam radius besar bisa mati total               |
+| **Skala Dampak**    | Terfokus, bisa diarahkan ke target spesifik (misalnya radar atau UAV tertentu)   | Luas, bisa melumpuhkan jaringan listrik, komputer, dan infrastruktur sipil  |
+| **Risiko Etis**     | Bisa mengenai infrastruktur sipil (komunikasi publik)                            | Dampak massal ke masyarakat sipil: listrik padam, rumah sakit lumpuh, transportasi berhenti |
+| **Contoh Nyata**    | Israel gunakan EW seperti *Scorpius* untuk jamming radar dan UAV                 | Uji coba EMP nuklir AS (1962, Starfish Prime) menyebabkan kerusakan listrik di Hawaii |
+
+Sumber: definisi EW   [Wikipedia](https://en.wikipedia.org/wiki/Electronic_warfare) dan EMP   [warwingsdaily.com](https://warwingsdaily.com/emp-and-hpm-weapons-how-they-work-who-uses-them-and-their-military-applications/)  
+
+---
+
+## 🧩 Analisa  
+- **ThunderBolt/EW** → senjata “sunyi”, presisi, mengacaukan lawan tanpa menghancurkan fisik.  
+- **EMP** → senjata “gelombang besar”, melumpuhkan semua elektronik dalam radius luas, efek sipil sangat besar.  
+- **Inti**: EW adalah pisau bedah, EMP adalah palu godam.  
+
+---
+
+🦁 **Notes:**  
+>> “ThunderBolt memutus komunikasi lawan secara presisi. EMP mematikan seluruh jaringan elektronik dalam sekejap. Satu adalah senjata sunyi, satu lagi adalah senjata apokaliptik.”  
+  
