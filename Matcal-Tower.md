@@ -5,7 +5,7 @@
 ## 📊 Profil Matcal Tower
 | Aspek              | Detail                                                                 |
 |---------------------|------------------------------------------------------------------------|
-| **Lokasi**          | Camp Rabin, HaKirya quarter, Tel Aviv, Israel |
+| **Lokasi**          | [[Camp Rabin]], HaKirya quarter, Tel Aviv, Israel |
 | **Tahun Selesai**   | 2005 (dibangun 2003–2005) |
 | **Arsitek**         | Moore Yaski Sivan Architects |
 | **Tinggi**          | 107 meter (351 kaki), 17 lantai |
