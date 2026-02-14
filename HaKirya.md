@@ -1,4 +1,4 @@
-### *HaKirya** adalah kompleks markas besar militer Israel di Tel Aviv, yang menampung [[Camp Rabin]] dan [[Matcal Tower]] sebagai pusat komando IDF sejak 1948. 
+### **HaKirya** adalah kompleks markas besar militer Israel di Tel Aviv, yang menampung [[Camp Rabin]] dan [[Matcal Tower]] sebagai pusat komando IDF sejak 1948. 
 
 Di bawah kompleks ini terdapat fasilitas bawah tanah yang dikenal sebagai [[The Pit]], yaitu ruang komando strategis IDF.  
 
