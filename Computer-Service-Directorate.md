@@ -49,7 +49,7 @@ Kritik | Keterlibatan big tech AS (Google, Amazon) dianggap complicit dalam pela
 ---
 
 🦁 **Notes:**  
-“Dulu direktorat ini hanya penyedia cloud. Kini, setelah reorganisasi, ia jadi Brigade AI/BINA Division—otak algoritmik yang mengubah data menjadi senjata.”  
+“Dulu direktorat ini hanya penyedia cloud. Kini, setelah reorganisasi, ia jadi [Brigade AI/BINA Division](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/AI-Brigade-%E2%80%90-BINA-Divison)—otak algoritmik yang mengubah data menjadi senjata.”  
 
  
 ---
