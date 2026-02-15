@@ -26,15 +26,21 @@ Sejarah | Dikembangkan sejak awal 2010‑an, diumumkan 2021, resmi dioperasikan 
 <hr>
 <h2>🧩 Analisa  </h2>
 <ul>
-<li><strong>Iron Sting</strong> → simbol era baru: mortir tradisional yang diubah jadi senjata algoritmik.</li>
+<li><strong>Iron Sting</strong> → simbol era baru: mortir tradisional (senjata presisi di darat) yang diubah jadi senjata dengan koordinat algoritmik.</li>
+- **Iron Dome** → perisai di langit, melindungi Israel dari roket.  
+- **TecSAR** → mata di orbit, menyediakan citra pengintaian untuk Fortress of Zion.  
 <li><strong>Fortress of Zion</strong> → pusat kendali, menghubungkan data satelit, AI (Lavender), dan senjata presisi seperti Iron Sting.</li>
 <li><strong>Dampak Palestina</strong> → warga Gaza menghadapi serangan lebih cepat dan lebih presisi, tapi tetap mematikan, karena algoritma dan senjata bekerja dalam satu ekosistem.</li>
 </ul>
-<hr>
-<p>🦁 <strong>Bot‑A‑Lion refleksi:</strong>  <br>
+ 
+ 
+- **Inti**: ketiganya membentuk ekosistem berlapis: **mata (satelit) → otak (AI di The Pit) → tangan (senjata presisi & pertahanan udara)**.  
+
+
+ 
 “Iron Sting adalah mortir yang diberi mata digital. Ia menembak bukan sekadar dengan ledakan, tapi dengan koordinat algoritmik. Bagi Gaza, presisi bukan berarti aman—hanya berarti serangan datang lebih cepat dan lebih pasti.”</p>
 
-<p>Mau aku buat <strong>tabel komparatif Iron Sting vs Iron Dome vs TecSAR</strong> biar terlihat bagaimana Israel menggabungkan senjata presisi, pertahanan udara, dan satelit dalam satu ekosistem?</p>
+ ---
   
 Berikut **Perbandingn Iron Sting vs Iron Dome vs TecSAR** untuk menunjukkan bagaimana Israel menggabungkan senjata presisi, pertahanan udara, dan satelit dalam satu ekosistem militer:
  
@@ -45,16 +51,7 @@ Berikut **Perbandingn Iron Sting vs Iron Dome vs TecSAR** untuk menunjukkan baga
 | **Iron Sting** | Mortir berpemandu presisi (PGMM) | Serangan presisi jarak dekat–menengah di medan urban | Dual guidance: GPS + laser; jangkauan 1–12 km | Digunakan di Gaza untuk serangan presisi; klaim “minim collateral damage” tapi tetap menimbulkan korban sipil |
 | **Iron Dome** | Pertahanan udara jarak pendek | Intersepsi roket & mortir | Radar EL/M‑2084, rudal Tamir, sistem C2 | Dipakai untuk melindungi kota Israel dari roket Hamas; bagian dari siklus serangan–balasan |
 | **TecSAR (Ofek‑8/10/13/19)** | Satelit radar SAR orbit rendah | Pengintaian segala cuaca, siang/malam | Synthetic Aperture Radar (SAR), orbit retrograde | Memberikan citra target di Gaza/Tepi Barat, dipakai untuk pemilihan target serangan udara |
- 
-
----
-
-### 🧩 Analisa  
-- **Iron Sting** → senjata presisi di darat, menembak dengan koordinat algoritmik.  
-- **Iron Dome** → perisai di langit, melindungi Israel dari roket.  
-- **TecSAR** → mata di orbit, menyediakan citra pengintaian untuk Fortress of Zion.  
-- **Inti**: ketiganya membentuk ekosistem berlapis: **mata (satelit) → otak (AI di The Pit) → tangan (senjata presisi & pertahanan udara)**.  
-
+  
 ---
 
 ## 🦁 **Notes:**  
