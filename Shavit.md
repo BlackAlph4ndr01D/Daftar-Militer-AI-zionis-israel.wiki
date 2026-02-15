@@ -1,6 +1,4 @@
-
-
-## **Shavit** adalah roket peluncur satelit buatan Israel, dikembangkan oleh **Israel Aerospace Industries (IAI)** sejak akhir 1980‑an. Nama “Shavit” berarti *Comet* dalam bahasa Ibrani. “Shavit adalah komet buatan yang membawa mata Israel ke orbit. Dari Palmachim ke langit retrograde, ia menjadikan Gaza bagian dari lanskap orbital [[Fortress of Zion]].”    
+ ### **Shavit** adalah roket peluncur satelit buatan Israel, dikembangkan oleh **Israel Aerospace Industries (IAI)** sejak akhir 1980‑an. Nama “Shavit” berarti *Comet* dalam bahasa Ibrani. “Shavit adalah komet buatan yang membawa mata Israel ke orbit. Dari Palmachim ke langit retrograde, ia menjadikan Gaza bagian dari lanskap orbital [[Fortress of Zion]].”    
 
 ---
 
