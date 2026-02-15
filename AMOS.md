@@ -13,7 +13,7 @@
 | **Peluncuran Pertama** | **AMOS‑1**, 16 Mei 1996, dengan roket Ariane‑44L |
 | **Generasi Penting** | AMOS‑2 (2003), AMOS‑3 (2008), AMOS‑4 (2013), AMOS‑5 (2011, gagal 2015), AMOS‑6 (2016, meledak di Falcon 9), AMOS‑17 (2019, aktif) |
 | **Layanan** | TV satelit, internet broadband, komunikasi VSAT, Ka/Ku/C‑band |
-| **Cakupan** | Timur Tengah, Afrika, Eropa, India, sebagian Asia   [[Wikipedia](https://en.wikipedia.org/wiki/Amos_%28satellite%29)](https://en.wikipedia.org/wiki/Amos_%28satellite%29)  [[Spacecom](https://amos-spacecom.com/amos-satellites/)](https://amos-spacecom.com/amos-satellites/) |
+| **Cakupan** | Timur Tengah, Afrika, Eropa, India, sebagian Asia      [Spacecom](https://amos-spacecom.com/amos-satellites/)  |
 
 ---
 
