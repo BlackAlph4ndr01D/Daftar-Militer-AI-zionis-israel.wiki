@@ -59,7 +59,7 @@ GENIE adalah foundation world model pertama yang mampu menghasilkan lingkungan i
  
 GENIE: Menyediakan panggung simulasi di mana target tersebut "dihabisi" secara virtual sebelum eksekusi nyata.
  
-Project Nimbus: Menyediakan compute power (server/TPU) agar GENIE bisa merender dunia simulasi tersebut secara masif.
+Project Nimbus: Menyediakan compute power ([[server/TPU]]) agar GENIE bisa merender dunia simulasi tersebut secara masif.
 
 5. Notes
 
