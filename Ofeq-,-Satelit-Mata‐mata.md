@@ -12,7 +12,7 @@ Status: OPERATIONAL_GLOBAL | Class: SPACE-BASED INTELLIGENCE  [[IMINT]]
 ### 📡 02. CAPABILITY BREAKDOWN (Ofeq-13 & Beyond)
 Ofeq-13 (diluncurkan 2023) adalah tulang punggung operasi saat ini:
 
-- [[SAR Technology (Synthetic Aperture Radar)]]: Berbeda dengan satelit kamera biasa, SAR bisa menembus awan, debu, asap perang, dan kegelapan total.
+-  [SAR Technology (Synthetic Aperture Radar)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Synthetic-Aperture-Radar-(SAR)): Berbeda dengan satelit kamera biasa, SAR bisa menembus awan, debu, asap perang, dan kegelapan total.
 
 - Sub-Metric Resolution: Mampu mengidentifikasi objek sekecil 0,5 meter dari ruang angkasa.
 
