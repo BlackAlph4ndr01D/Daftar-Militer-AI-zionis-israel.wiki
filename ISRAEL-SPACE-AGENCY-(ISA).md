@@ -27,13 +27,38 @@
 ---
 
 ## 🧩 Analisa :
-- ISA adalah **wajah sipil** dari program ruang angkasa Israel, berbeda dengan program militer (Ofek/[[TecSAR]]).  
-- Namun, infrastruktur sipil ([[AMOS]], data observasi) sering kali bersinggungan dengan kebutuhan militer.  
-- Intinya: ISA menempatkan Israel sebagai pemain ruang angkasa global, dengan orbit sipil dan militer saling bertautan.  
+ 
+- **ISA** → wajah sipil, koordinasi riset dan ekonomi.  
+- **Ofek** → mata visual, memberi citra realistis untuk validasi manusia.  
+- **TecSAR** → mata tembus awan, menjadikan Gaza selalu terlihat siang/malam.  
+- **AMOS** → telinga & mulut digital, menghubungkan orbit dengan komunikasi sipil/militer.  
+- **Inti**: ekosistem ini menunjukkan **orbit Israel bukan hanya militer, tapi juga sipil**, namun keduanya saling bertautan dan berdampak pada Palestina.  
 
 ---
 
 🦁 **Notes:**  
 “ISA adalah wajah resmi Israel di ruang angkasa: berbicara tentang riset, ekonomi, dan kolaborasi. Tapi di balik orbit sipil, ada bayangan militer yang tetap terhubung.”  
+ 
+## “ISA berbicara tentang riset dan ekonomi, [Ofek](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Ofeq-,-Satelit-Mata%E2%80%90mata) melihat, [[TecSAR]] menembus, [[AMOS]] mendengar. Gaza hidup di bawah langit yang penuh mata sipil dan militer, semua terhubung dalam satu ekosistem orbital.”  
 
  
+## 🛰️ Ekosistem Ruang Angkasa Israel: ISA vs Ofek vs TecSAR vs AMOS
+
+| Aspek                | Israel Space Agency (ISA) | Ofek (Optical Imagery) | TecSAR (Radar SAR) | AMOS (Communication GEO) |
+|-----------------------|---------------------------|------------------------|--------------------|---------------------------|
+| **Jenis**             | Badan pemerintah sipil    | Satelit pengintaian optik LEO | Satelit radar SAR LEO | Satelit komunikasi GEO |
+| **Didirikan / Diluncurkan** | 1983 (ISA)             | 1988 (Ofek‑1)          | 2008 (TecSAR‑1)    | 1996 (AMOS‑1)             |
+| **Fokus Utama**       | Riset ilmiah, teknologi sipil, komunikasi, ekonomi | Foto visual resolusi tinggi | Radar tembus awan, malam, asap | TV, internet, komunikasi broadband |
+| **Operator**          | Ministry of Science & Technology | Israel Aerospace Industries (IAI) | Israel Aerospace Industries (IAI) | Spacecom (Israel) |
+| **Orbit**             | Tidak relevan (badan koordinasi) | LEO retrograde (±600 km) | LEO retrograde (±500 km) | GEO (±36.000 km) |
+| **Kelebihan**         | Koordinasi riset sipil, kolaborasi internasional | Citra realistis, mudah dipahami manusia | Bisa beroperasi segala cuaca, siang/malam | Cakupan luas, komunikasi sipil & militer |
+| **Keterbatasan**      | Anggaran relatif kecil, bukan badan militer | Terhalang awan/asap, butuh cahaya | Butuh pemrosesan sinyal kompleks | Tidak menghasilkan citra pengintaian |
+| **Hubungan Palestina**| Infrastruktur sipil bisa bersinggungan dengan militer (data komunikasi, observasi) | Identifikasi bangunan, kendaraan, individu di Gaza/Tepi Barat | Deteksi terowongan, bangunan, aktivitas militer di Gaza | Infrastruktur komunikasi, bisa dipakai IDF untuk operasi & kontrol jaringan |
+ 
+
+ 
+
+
+
+---
+
