@@ -1,7 +1,7 @@
  
  ## **[LOG RANTAI PASOKAN TEKNOLOGI OTONOM MILITER (FULL 1-70)]**
 
-### ⚙️ Rantai Pasokan Teknologi Otonom Militer (Fase I–VII) >> No (1–70)
+### ⚙️ Rantai Pasokan Teknologi Otonom Militer  Fase I–VII  >> No (1–70)
 
  
 | No | Fase | Layer / Sistem | Fungsi Utama | Contoh Implementasi | Hubungan ke Palestina |
