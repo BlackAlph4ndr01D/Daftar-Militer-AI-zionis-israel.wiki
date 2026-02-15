@@ -1,11 +1,9 @@
  
+ ## **[LOG RANTAI PASOKAN TEKNOLOGI OTONOM MILITER (FULL 1-70)]**
 
-### **[LOG RANTAI PASOKAN TEKNOLOGI OTONOM MILITER (FULL 1-70)]**
+### ⚙️ Rantai Pasokan Teknologi Otonom Militer (Fase I–VII) >> No (1–70)
 
-# ⚙️ Rantai Pasokan Teknologi Otonom Militer (Fase I–VII)
-
-# ⚙️ Rantai Pasokan Teknologi Otonom Militer (1–70)
-
+ 
 | No | Fase | Layer / Sistem | Fungsi Utama | Contoh Implementasi | Hubungan ke Palestina |
 |----|------|----------------|--------------|---------------------|------------------------|
 | 1  | I. Infrastruktur Dasar | Undersea Fiber Optic Cables | Transmisi data antar benua | Kabel Mediterania | Jalur data global → Gaza |
@@ -18,8 +16,7 @@
 | 8  | I | Encryption & Security Layer | Proteksi data | Protokol militer | Lindungi intelijen orbital |
 | 9  | I | High-Speed Network Switches | Lalu lintas data low-latency | Cisco/Juniper | Infrastruktur komando |
 | 10 | I | Cooling Systems | Pendingin server | Liquid cooling | Beban kerja AI ekstrem |
-
-| 11 | II. Akuisisi Data | Optical Satellite Imagery | Foto visual orbit | Ofek‑9, Ofek‑16 | Citra Gaza/Tepi Barat |
+ | 11 | II. Akuisisi Data | Optical Satellite Imagery | Foto visual orbit | Ofek‑9, Ofek‑16 | Citra Gaza/Tepi Barat |
 | 12 | II | SAR Radar | Pengintaian segala cuaca | TecSAR‑1/13/19 | Penembus awan & malam |
 | 13 | II | SIGINT | Penyadapan sinyal | Unit 8200 | Komunikasi warga Palestina |
 | 14 | II | OSINT Crawlers | Data medsos otomatis | Bot AI | Analisis posting warga |
@@ -29,8 +26,7 @@
 | 18 | II | Acoustic Sensors | Sensor suara | Gunfire detectors | Deteksi tembakan |
 | 19 | II | Thermal Imaging | Sensor panas | Drone IDF | Cari orang di reruntuhan |
 | 20 | II | Drone Recon Feed | Video langsung | Hermes 450/900 | Surveillance real‑time |
-
-| 21 | III. Intelijen & Targeting | Big Data Ingestion | Gabung data mentah | Cloud DB | Basis Lavender |
+ | 21 | III. Intelijen & Targeting | Big Data Ingestion | Gabung data mentah | Cloud DB | Basis Lavender |
 | 22 | III | Pattern Recognition AI | Cari anomali | ML models | Rutinitas warga |
 | 23 | III | Social Graph Analysis | Pemetaan relasi | Graph DB | Hubungan keluarga |
 | 24 | III | NLP | Transkripsi percakapan | Speech‑to‑text | Telepon Palestina |
@@ -40,8 +36,7 @@
 | 28 | III | Where’s Daddy? Tracking | Deteksi lokasi target | AI tracker | Posisi dalam rumah |
 | 29 | III | Anomaly Detection | Deteksi perubahan | ML anomaly | Rutinitas warga |
 | 30 | III | Automated Dossier Generator | Profil otomatis | AI generator | File target |
-
-| 31 | IV. Geospasial | GIS Mapping | Pemetaan presisi | GIS software | Koordinat Gaza |
+ | 31 | IV. Geospasial | GIS Mapping | Pemetaan presisi | GIS software | Koordinat Gaza |
 | 32 | IV | 3D Terrain Modeling | Kontur tanah | Digital Elevation | Jalur serangan |
 | 33 | IV | Underground Mapping | Deteksi terowongan | Sensor seismik | Terowongan Hamas |
 | 34 | IV | Civilian Density Mapping | Analisis populasi | AI heatmap | Risiko korban sipil |
@@ -51,8 +46,7 @@
 | 38 | IV | Road & Infrastructure Graph | Jalur pelarian | Graph DB | Mobilitas target |
 | 39 | IV | Property Ownership Database | Data pemilik bangunan | Civil registry | Legitimasi target |
 | 40 | IV | Digital Archive Sync | Sinkronisasi data lama | Archive AI | Update realitas lapangan |
-
-| 41 | V. Simulasi & Optimasi | Predictive Movement Modeling | Menebak arah lari | RL agents | Jalur pelarian |
+ | 41 | V. Simulasi & Optimasi | Predictive Movement Modeling | Menebak arah lari | RL agents | Jalur pelarian |
 | 42 | V | Collateral Damage Estimator | Hitung korban sipil | AI estimator | Gaza urban |
 | 43 | V | Ammunition Optimizer | Pilih bom efisien | Optimizer | JDAM/Hellfire |
 | 44 | V | Pathfinding Algorithms | Jalur drone | AI pathfinding | Hindari radar |
@@ -67,8 +61,7 @@
 | 53 | V | Generative Interactive Environments | Lingkungan dinamis | Pre‑Genie | Validasi |
 | 54 | V | GENIE (DeepMind) | Simulasi interaktif | GENIE engine | Validasi target |
 | 55 | V | Synthetic Warfare Training | Latihan AI | Virtual arena | Uji algoritma |
-
-| 56 | VI. Komando & Eksekusi | Battlefield Management Systems | Kontrol komando | Tablet militer | Kendali drone |
+ | 56 | VI. Komando & Eksekusi | Battlefield Management Systems | Kontrol komando | Tablet militer | Kendali drone |
 | 57 | VI | Fire Control System | Pengarah tembakan | FCS komputer | Mortir Iron Sting |
 | 58 | VI | Autonomous Navigation System | Navigasi drone | GPS/Inersia | Drone otonom |
 | 59 | VI | Drone Swarm Coordination | Koordinasi drone | Swarm AI | Serangan massal |
@@ -78,8 +71,7 @@
 | 63 | VI | Precision Guided Munitions | Bom pintar | JDAM, Hellfire | Target presisi |
 | 64 | VI | Target Acquisition Pods | Sensor jet | Litening pod | Kunci target |
 | 65 | VI | Human-In-The-Loop Interface | Konfirmasi manusia | Operator IDF | Validasi akhir |
-
-| 66 | VII. Pasca Serangan | Battle Damage Assessment AI | Analisis pasca ledakan | Foto udara | Hitung kerusakan |
+ | 66 | VII. Pasca Serangan | Battle Damage Assessment AI | Analisis pasca ledakan | Foto udara | Hitung kerusakan |
 | 67 | VII | Automated Casualty Report | Laporan kematian | AI counter | Data korban |
 | 68 | VII | PsyOps AI | Narasi media sosial | Bot propaganda | Hasbara |
 | 69 | VII | Sentiment Analysis | Reaksi dunia | NLP sentiment | Legitimasi serangan |
