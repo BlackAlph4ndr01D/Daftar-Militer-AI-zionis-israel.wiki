@@ -26,4 +26,4 @@
 
 source:
 
-  [[Gaza Media Agency](https://gazamedia.net/israel-mulai-gunakan-chatbot-ai-militer-genie-dalam-genosida-gaza/)](https://gazamedia.net/israel-mulai-gunakan-chatbot-ai-militer-genie-dalam-genosida-gaza/)  [[ynetnews.com](https://www.ynetnews.com/business/article/bk3ii2ickg)](https://www.ynetnews.com/business/article/bk3ii2ickg)  [[Tribunmanado.co.id](https://manado.tribunnews.com/2025/04/16/seperti-chatgpt-inilah-genie-kecerdasan-buatan-idf)] 
+   [Gaza Media Agency](https://gazamedia.net/israel-mulai-gunakan-chatbot-ai-militer-genie-dalam-genosida-gaza/)](https://gazamedia.net/israel-mulai-gunakan-chatbot-ai-militer-genie-dalam-genosida-gaza/)   [ynetnews.com](https://www.ynetnews.com/business/article/bk3ii2ickg)](https://www.ynetnews.com/business/article/bk3ii2ickg)   [Tribunmanado.co.id](https://manado.tribunnews.com/2025/04/16/seperti-chatgpt-inilah-genie-kecerdasan-buatan-idf)] 
