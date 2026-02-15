@@ -39,7 +39,7 @@
 🦁 **Notes:**  
 “ISA adalah wajah resmi Israel di ruang angkasa: berbicara tentang riset, ekonomi, dan kolaborasi. Tapi di balik orbit sipil, ada bayangan militer yang tetap terhubung.”  
  
-## “ISA berbicara tentang riset dan ekonomi, [Ofek](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Ofeq-,-Satelit-Mata%E2%80%90mata) melihat, [[TecSAR]] menembus, [[AMOS]] mendengar. Gaza hidup di bawah langit yang penuh mata sipil dan militer, semua terhubung dalam satu ekosistem orbital.”  
+
 
  
 ## 🛰️ Ekosistem Ruang Angkasa Israel: ISA vs Ofek vs TecSAR vs AMOS
@@ -54,11 +54,6 @@
 | **Kelebihan**         | Koordinasi riset sipil, kolaborasi internasional | Citra realistis, mudah dipahami manusia | Bisa beroperasi segala cuaca, siang/malam | Cakupan luas, komunikasi sipil & militer |
 | **Keterbatasan**      | Anggaran relatif kecil, bukan badan militer | Terhalang awan/asap, butuh cahaya | Butuh pemrosesan sinyal kompleks | Tidak menghasilkan citra pengintaian |
 | **Hubungan Palestina**| Infrastruktur sipil bisa bersinggungan dengan militer (data komunikasi, observasi) | Identifikasi bangunan, kendaraan, individu di Gaza/Tepi Barat | Deteksi terowongan, bangunan, aktivitas militer di Gaza | Infrastruktur komunikasi, bisa dipakai IDF untuk operasi & kontrol jaringan |
- 
-
- 
-
-
-
+  
 ---
-
+## “ISA berbicara tentang riset dan ekonomi, [Ofek](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Ofeq-,-Satelit-Mata%E2%80%90mata) melihat, [[TecSAR]] menembus, [[AMOS]] mendengar. Gaza hidup di bawah langit yang penuh mata sipil dan militer, semua terhubung dalam satu ekosistem orbital.”  
