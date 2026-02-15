@@ -24,7 +24,7 @@
 “Dari Mars ke Gaza, jalurnya bukan fisik tapi digital: orbit, cloud, algoritma, bunker. Teknologi yang bisa menjelajah planet lain, justru dipakai untuk mengintai dan menyerang sebuah kota di bumi.”  
 
  ---
-### 🧩 Analisa Arsitek
+### 🧩 Analisa 
 - **Mars** → simbol ambisi Israel di ruang angkasa, kemampuan satelit & eksplorasi.  
 - **Gaza** → realitas di bumi, di mana teknologi ruang angkasa dipakai untuk surveillance dan serangan.  
 - **Connection** → jalur data: satelit orbit rendah ([Ofek](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Ofeq-,-Satelit-Mata%E2%80%90mata)/[[TecSAR]]) → cloud AI ([Nimbus](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Project-Nimbus)) → bunker bawah tanah ([[The Pit]]) → senjata presisi (Iron Sting).  
