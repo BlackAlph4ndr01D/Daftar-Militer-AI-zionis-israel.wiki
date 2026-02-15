@@ -54,7 +54,7 @@ Berikut **Perbandingn Iron Sting vs Iron Dome vs TecSAR** untuk menunjukkan baga
   
 ---
 
-## 🦁 **Notes:**  
-“Ekosistem ini adalah simfoni militer: satelit melihat, algoritma memilih, mortir menembak, dan dome menangkis. Bagi Palestina, ini berarti langit, tanah, dan orbit semuanya menjadi bagian dari [[Fortress of Zion]].”  
+ 🦁 **Notes:**  
+## “Ekosistem ini adalah simfoni militer: satelit melihat, algoritma memilih, mortir menembak, dan dome menangkis. Bagi Palestina, ini berarti langit, tanah, dan orbit semuanya menjadi bagian dari [[Fortress of Zion]].”  
 
  
