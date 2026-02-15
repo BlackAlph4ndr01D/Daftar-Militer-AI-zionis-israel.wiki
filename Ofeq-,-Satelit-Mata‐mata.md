@@ -37,5 +37,40 @@ Ofeq bukan sekadar satelit foto. Dalam ekosistem yang lu teliti, fungsinya adala
 
 - Associated Unit: Unit [[9900]] (Penerima dan pengolah data visual).
 
+### 🕰️ Timeline Satelit Ofek (1988–2025)
+
+| Tahun | Satelit | Detail Utama |
+|-------|---------|--------------|
+| **1988** | Ofek‑1 | Satelit pengintaian pertama Israel, diluncurkan dengan roket Shavit; menjadikan Israel negara ke‑8 dengan kemampuan peluncuran satelit sendiri. |
+| **1990** | Ofek‑2 | Uji coba, gagal mencapai orbit. |
+| **1995** | Ofek‑3 | Satelit pengintaian optik operasional pertama, resolusi menengah, orbit retrograde. |
+| **1998** | Ofek‑4 | Gagal diluncurkan. |
+| **2002** | Ofek‑5 | Satelit pengintaian generasi kedua, resolusi lebih tinggi, beroperasi lebih dari 22 tahun (2002–2024). |
+| **2004** | Ofek‑6 | Gagal diluncurkan. |
+| **2007** | Ofek‑7 | Satelit pengintaian optik, orbit rendah. |
+| **2008** | Ofek‑8 / TecSAR‑1 | Satelit radar SAR pertama Israel, diluncurkan dengan PSLV India. |
+| **2010** | Ofek‑9 | Satelit optik generasi lanjut, berbasis bus OPSAT‑2000, resolusi lebih tajam. |
+| **2014** | Ofek‑10 / TecSAR‑2 | Satelit radar SAR generasi kedua, diluncurkan dengan Shavit‑2. |
+| **2016** | Ofek‑11 | Satelit pengintaian optik dengan peningkatan resolusi. |
+| **2020** | Ofek‑16 | Satelit pengintaian optik terbaru, memperkuat kemampuan intelijen militer. |
+| **2023** | Ofek‑13 / TecSAR‑3 | Satelit radar generasi ketiga, diluncurkan dengan Shavit‑2. |
+| **2025** | Ofek‑19 / TecSAR‑4 | Satelit radar terbaru, diluncurkan 2 September 2025 dari Palmachim Airbase; memperkuat kemampuan pengawasan regional. |
+
+## 🧩 Analisa  
+- **Ofek‑1 → Ofek‑3** → tonggak awal, mata pertama Israel di orbit.  
+- **Ofek‑5 → Ofek‑9** → lompatan resolusi, memperkuat kontrol digital.  
+- **TecSAR (Ofek‑8, 10, 13, 19)** → radar SAR, memungkinkan pengintaian segala cuaca, mendukung operasi di Gaza/Tepi Barat.  
+- **Inti**: evolusi ini menunjukkan transisi Israel dari sekadar “melihat” ke **mengolah citra satelit dengan algoritma**, menjadikan orbit bagian dari [[Fortress of Zion]].  
+
+---
+
+## 🌍 Hubungan dengan Palestina
+- Data satelit Ofek dipakai untuk **surveillance Gaza dan Tepi Barat**, memantau pergerakan, bangunan, dan aktivitas sipil.  
+- Citra satelit diintegrasikan dengan **AI (Lavender)** dan **cloud (Project Nimbus)** untuk pemilihan target serangan udara dan predictive policing.  
+- Dampaknya: warga Palestina hidup di bawah **mata orbital** Israel, di mana setiap pergerakan bisa dipantau dari langit dan diproses algoritma untuk operasi militer.  
+
+### Dari Ofek‑1 hingga Ofek‑19, Israel menanam mata di langit. Orbit rendah jadi pengintai, radar jadi penembus awan, dan algoritma menjadikan citra satelit senjata. Bagi Palestina, langit bukan lagi kosong, tapi penuh mata digital yang menatap setiap gerakan.”
+
+
 # [IAI Israel Aerospace Industries](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/IAI-(Israel-Aerospace-Industries))
 
