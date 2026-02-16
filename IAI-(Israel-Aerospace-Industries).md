@@ -35,7 +35,7 @@ Drone ini ukurannya sebesar pesawat komersial kecil dan bisa terbang di ketinggi
 
 ### 3. [Rex MKII](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Rex-MK-II-Jaguar) (Unmanned Ground Vehicle)
 
-  [[tank mini]]? Ini adalah salah satu karya IAI.
+ ***tank mini***? Ini adalah salah satu karya IAI.
 
 * **Fungsi:** Robot darat otonom yang dipersenjatai.
 *  dia bisa patroli sendiri, mengikuti pasukan secara otonom, dan mengidentifikasi ancaman menggunakan kamera 360 derajat.
