@@ -67,7 +67,7 @@ Ofeq bukan sekadar satelit foto. Dalam ekosistem yang lu teliti, fungsinya adala
 ## 🌍 Hubungan dengan Palestina
 - Data satelit Ofek dipakai untuk **surveillance Gaza dan Tepi Barat**, memantau pergerakan, bangunan, dan aktivitas sipil.  
 - Citra satelit diintegrasikan dengan **AI (Lavender)** dan **cloud (Project Nimbus)** untuk pemilihan target serangan udara dan predictive policing.  
-- Dampaknya: warga Palestina hidup di bawah **mata orbital** Israel, di mana setiap pergerakan bisa dipantau dari langit dan diproses algoritma untuk operasi militer.  
+- Dampaknya: warga Palestina hidup di bawah [[mata orbital]] Israel, di mana setiap pergerakan bisa dipantau dari langit dan diproses algoritma untuk operasi militer.  
 
 ### Dari Ofek‑1 hingga Ofek‑19, Israel menanam mata di langit. Orbit rendah jadi pengintai, radar jadi penembus awan, dan algoritma menjadikan citra satelit senjata. Bagi Palestina, langit bukan lagi kosong, tapi penuh mata digital yang menatap setiap gerakan.”
 
