@@ -40,6 +40,6 @@
 | **Efek Sosial**       | Meningkatkan peluang kerja & integrasi
 ---
 🦁 **Notes:**  
-[[9900]] >> “Ro’im Rachok memberi mata baru bagi IDF: mata autistik yang jeli melihat detail. Di Gaza, mata ini berarti setiap rumah dan jalan bisa terbaca sebagai data dalam algoritma perang.”  
+## [[9900]] >> “Ro’im Rachok memberi mata baru bagi IDF: mata autistik yang jeli melihat detail. Di Gaza, mata ini berarti setiap rumah dan jalan bisa terbaca sebagai data dalam algoritma perang.”  
 
  
