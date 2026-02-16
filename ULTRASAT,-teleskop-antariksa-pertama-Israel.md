@@ -1,0 +1,1 @@
+NASA dijadwalkan meluncurkan ULTRASAT, teleskop antariksa pertama Israel, di awal tahun 2026 ini.
