@@ -13,7 +13,7 @@
 -  ELTA banyak bekerja sama dengan perusahaan global. Mereka sering "menyelundupkan" teknologi mereka ke dalam radar-radar sipil atau sistem keamanan bandara di seluruh dunia.
 
  
-- Satelit Komersial: IAI memproduksi satelit komunikasi ([[AMOS]]). Tapi, teknologi image processing yang dipakai di satelit sipil itu seringkali adalah versi "ringan" dari yang dipakai di satelit mata-mata ([[OFEK]]).
+- Satelit Komersial: IAI memproduksi satelit komunikasi ([[AMOS]]). Tapi, teknologi image processing yang dipakai di satelit sipil itu seringkali adalah versi "ringan" dari yang dipakai di satelit mata-mata ( [OFEK](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Ofeq-,-Satelit-Mata%E2%80%90mata)).
 
 - Konversi Pesawat: IAI jago mengubah pesawat penumpang bekas menjadi pesawat militer ([[AWACS]]/Tanker). Di sini mereka memasang "otak" Autonomous Edge dalam skala besar untuk memproses sinyal radio di seluruh area pertempuran.
 ---
@@ -52,8 +52,8 @@ Drone ini ukurannya sebesar pesawat komersial kecil dan bisa terbang di ketinggi
 ### IAI adalah "Integrator". Mereka mengambil **Hardware (NVIDIA/Xilinx)**, memasukkan **Software (AI Algorithms)**, dan membungkusnya dalam **Platform (Drone/Robot)**.
 
 
-**Saran langkah selanjutnya:**
+**Next:**
   dokumen tentang **"[[BlueBird Aero Systems]]"**. Itu adalah anak perusahaan IAI yang fokus ke drone taktis kecil. Biasanya drone-drone kecil inilah yang paling banyak menggunakan teknologi **Autonomous Edge** karena keterbatasan bandwidth untuk kirim data ke pusat.
  
 
- [[Home]]
+ # [[Home]]
