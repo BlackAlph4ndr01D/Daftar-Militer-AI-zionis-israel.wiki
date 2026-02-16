@@ -1,6 +1,4 @@
-
-
-## 🛩️ AWACS – Airborne Warning and Control System  
+ ## 🛩️ AWACS – Airborne Warning and Control System  
 
 **AWACS (Airborne Warning and Control System)** adalah pesawat militer dengan radar jarak jauh yang berfungsi sebagai **“mata di langit”** untuk deteksi, komando, dan kontrol. Sistem ini dikembangkan oleh **U.S. Air Force** dan digunakan oleh NATO serta banyak negara lain.  
 
@@ -29,6 +27,20 @@
 - **Tradisional radar darat** → terbatas jangkauan, mudah diblokir oleh medan.  
 - **AWACS** → radar di udara, cakupan luas, bisa mengendalikan pertempuran dari langit.  
 - **Inti**: AWACS adalah **pusat komando terbang**, menjadikan langit bukan sekadar ruang kosong, tapi ruang kendali penuh.  
+
+---
+# 🛩️ AWACS vs Satelit AEW&C Israel
+
+| Aspek                | AWACS (Airborne Warning & Control System) | Satelit AEW&C (Ofek / TecSAR / AMOS) |
+|-----------------------|-------------------------------------------|---------------------------------------|
+| **Platform**          | Pesawat Boeing E‑3 Sentry, E‑767, A‑50, dll | Satelit LEO (Ofek, TecSAR) & GEO (AMOS) |
+| **Fungsi Utama**      | Radar udara jarak jauh, battle management, command & control | Pengintaian optik (Ofek), radar SAR (TecSAR), komunikasi GEO (AMOS) |
+| **Jangkauan**         | ±370 km (pesawat rendah), lebih jauh untuk target tinggi | Global (orbit rendah & geostasioner) |
+| **Mobilitas**         | Bisa berpindah lokasi, patroli udara, fleksibel | Statis di orbit, cakupan tetap |
+| **Keunggulan**        | Real‑time command & control, integrasi langsung dengan pesawat tempur | Citra resolusi tinggi, radar tembus awan, komunikasi broadband |
+| **Keterbatasan**      | Butuh kru & logistik besar, rentan ditembak jatuh | Tidak bisa berpindah orbit cepat, delay komunikasi |
+| **Operator Israel**   | G550 CAEW (versi Israel AWACS)            | Israel Aerospace Industries (IAI) & Spacecom |
+| **Hubungan Palestina**| Kendali penuh atas langit Gaza, koordinasi serangan udara | Identifikasi target di Gaza, komunikasi IDF, integrasi dengan [[Project Nimbus]] |
 
 ---
 
