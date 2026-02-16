@@ -29,6 +29,19 @@
 - **Inti**: SAR LEO adalah **mata orbital all‑weather** yang memperkuat dominasi pengawasan militer.  
 
 ---
+# 🛰️ Satelit Optik vs Satelit SAR LEO
 
+| Aspek                | Satelit Optik (EO/IR) | Satelit SAR LEO (Synthetic Aperture Radar) |
+|-----------------------|------------------------|---------------------------------------------|
+| **Sensor**            | Kamera optik & inframerah | Radar SAR (gelombang mikro) |
+| **Kondisi Operasi**   | Terbatas oleh cuaca & cahaya (awan, malam, kabut) | All‑weather, siang/malam, menembus awan & hujan |
+| **Resolusi**          | Sangat tinggi (sub‑meter), detail visual | Tinggi, tapi berbentuk pola radar (kurang natural) |
+| **Output Data**       | Citra seperti foto, mudah dipahami manusia | Citra radar, butuh analisis algoritmik lebih lanjut |
+| **Keunggulan**        | Visual realistis, cocok untuk analisis manual | Konsistensi, bisa memantau terus tanpa terganggu cuaca |
+| **Keterbatasan**      | Tidak bisa melihat saat gelap/awan tebal | Visualisasi kurang intuitif, butuh machine learning |
+| **Contoh Sistem**     | Ofek (Israel), WorldView, Pleiades | TecSAR (Israel), Sentinel‑1 (ESA), Capella Space |
+| **Hubungan Palestina**| Digunakan Israel untuk citra visual Gaza | Digunakan Israel untuk pengawasan all‑weather Gaza |
+
+---
 🦁 **Notes:**  
 ### [Israel Aerospace Industries](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/IAI-(Israel-Aerospace-Industries))“Satelit SAR LEO adalah mata algoritmik yang tidak pernah tidur: ia melihat menembus awan, malam, dan hujan. Di Gaza, itu berarti langit selalu mengawasi, tanpa jeda.”  
