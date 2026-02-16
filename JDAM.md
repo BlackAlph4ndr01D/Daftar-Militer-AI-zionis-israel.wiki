@@ -1,6 +1,6 @@
 ## 💣 JDAM – Joint Direct Attack Munition  
 
-**JDAM (Joint Direct Attack Munition)** bukanlah bom baru, melainkan **kit panduan** yang dipasang pada bom konvensional (“[[dumb bombs]]”) untuk mengubahnya menjadi **senjata presisi**. Kit ini dikembangkan oleh McDonnell Douglas (sekarang Boeing) dan mulai digunakan sejak 1999.  
+**JDAM (Joint Direct Attack Munition)** bukanlah bom baru, melainkan **kit panduan** yang dipasang pada bom konvensional (“ [dumb bombs](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/dumb-bombs-(Bom-Bodoh))”) untuk mengubahnya menjadi **senjata presisi**. Kit ini dikembangkan oleh McDonnell Douglas (sekarang Boeing) dan mulai digunakan sejak 1999.  
 
 ---
 
@@ -27,7 +27,7 @@
 ## 🧩 Analisa  
 - **Bom bodoh** → murah, tapi tidak presisi.  
 - **JDAM** → kit murah yang mengubah bom bodoh jadi presisi, menjadikannya tulang punggung serangan udara modern.  
-- **Inti**: JDAM adalah **senjata transisi**—menghubungkan era bom bodoh dengan era algoritmik presisi.  
+- **Inti**: JDAM adalah **senjata transisi**—menghubungkan era [bom bodoh](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/dumb-bombs-(Bom-Bodoh)) dengan era algoritmik presisi.  
 
 ---
 # 💣 JDAM vs Senjata Presisi Lain
