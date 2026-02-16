@@ -46,7 +46,7 @@
 
 | Aspek                | Israel Space Agency (ISA) | Ofek (Optical Imagery) | TecSAR (Radar SAR) | AMOS (Communication GEO) |
 |-----------------------|---------------------------|------------------------|--------------------|---------------------------|
-| **Jenis**             | Badan pemerintah sipil    | Satelit pengintaian optik LEO | Satelit radar SAR LEO | Satelit komunikasi GEO |
+| **Jenis**             | Badan pemerintah sipil    | Satelit pengintaian optik LEO | [[Satelit radar SAR LEO]] | Satelit komunikasi GEO |
 | **Didirikan / Diluncurkan** | 1983 (ISA)             | 1988 (Ofek‑1)          | 2008 (TecSAR‑1)    | 1996 (AMOS‑1)             |
 | **Fokus Utama**       | Riset ilmiah, teknologi sipil, komunikasi, ekonomi | Foto visual resolusi tinggi | Radar tembus awan, malam, asap | TV, internet, komunikasi broadband |
 | **Operator**          | Ministry of Science & Technology | Israel Aerospace Industries (IAI) | Israel Aerospace Industries (IAI) | Spacecom (Israel) |
