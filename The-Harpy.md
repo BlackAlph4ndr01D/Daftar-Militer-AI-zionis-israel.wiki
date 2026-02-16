@@ -1,6 +1,4 @@
-  
-
-## 🛩️ IAI Harpy – Loitering Munition  
+ ## 🛩️ IAI Harpy – Loitering Munition  
 
 **IAI Harpy** adalah senjata *loitering munition* (drone kamikaze) yang dikembangkan oleh **Israel Aerospace Industries (IAI)** sejak akhir 1980‑an. Harpy dirancang khusus untuk menyerang sistem radar musuh, menjadikannya alat utama dalam misi **[[SEAD/DEAD (Suppression/Destruction of Enemy Air Defenses]])**.  
 
@@ -47,6 +45,6 @@
 
 ---
 🦁 **Notes:**  
-[Israel Aerospace Industries](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/IAI-(Israel-Aerospace-Industries))“Harpy adalah burung algoritmik: ia berputar di langit, menunggu radar menyala, lalu menyelam untuk menghancurkannya. Di Gaza, itu berarti setiap mata elektronik bisa jadi pemicu serangan.”  
+## [Israel Aerospace Industries](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/IAI-(Israel-Aerospace-Industries))“Harpy adalah burung algoritmik: ia berputar di langit, menunggu radar menyala, lalu menyelam untuk menghancurkannya. Di Gaza, itu berarti setiap mata elektronik bisa jadi pemicu serangan.”  
 
  
