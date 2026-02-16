@@ -1,4 +1,4 @@
-### **IAI (Israel Aerospace Industries)** adalah arsitek utamanya. Mereka yang merakit semua chip itu menjadi monster otonom yang kita lihat di lapangan. IAI bukan sekadar perusahaan pesawat; mereka adalah raksasa pertahanan milik negara yang fokus pada **integrasi sistem**. Dalam konteks **[[Autonomous Edge]]**, IAI adalah pihak yang memastikan algoritma AI bisa berjalan di perangkat sekecil drone hingga sebesar satelit.
+#### **IAI (Israel Aerospace Industries)** adalah arsitek utamanya. Mereka yang merakit semua chip itu menjadi monster otonom yang kita lihat di lapangan. IAI bukan sekadar perusahaan pesawat; mereka adalah raksasa pertahanan milik negara yang fokus pada **integrasi sistem**. Dalam konteks **[[Autonomous Edge]]**, IAI adalah pihak yang memastikan algoritma AI bisa berjalan di perangkat sekecil drone hingga sebesar satelit.
 
 
 --- 
