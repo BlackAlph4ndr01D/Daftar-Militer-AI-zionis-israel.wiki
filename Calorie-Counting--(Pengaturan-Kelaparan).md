@@ -18,7 +18,7 @@
 ### 🔗 Hubungan Konsep  
 - **Calorie Counting (Pengaturan Kelaparan)** → kontrol fisik populasi melalui logistik makanan.  
 - **Orion & satelit ISR Israel** → kontrol informasi populasi melalui pengawasan sinyal dan citra.  
-- **Inti**: tubuh warga Gaza dikendalikan lewat **angka kalori**, sementara ruang komunikasi mereka diawasi lewat **mata orbital**.  
+- **Inti**: tubuh warga Gaza dikendalikan lewat **angka kalori**, sementara ruang komunikasi mereka diawasi lewat [[mata orbital]].  
 
 ---
 # 🍽️ Calorie Counting ↔ 🛰️ Satelit ISR ↔ 🌌 StarLight
