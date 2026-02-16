@@ -57,7 +57,7 @@ Pelacakan Real-Time: AI Orion mendeteksi jumlah truk, jenis muatan, dan waktu tu
 
 Analisis Kerumunan: Saat bantuan tiba di titik distribusi, Orion memantau kepadatan warga Palestina. Data ini dikirim ke pusat komando untuk menentukan apakah area tersebut harus dibubarkan dengan kekuatan militer (seperti kasus "Tragedi Tepung").
 ---
-2. Algoritma "[[Calorie Counting]]" (Pengaturan Kelaparan)
+2. Algoritma " [Calorie Counting-Pengaturan Kelaparan](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Calorie-Counting--(Pengaturan-Kelaparan))
 
 Sejarah intelijen Israel menunjukkan penggunaan kalkulasi kalori untuk membatasi makanan yang masuk ke Gaza. Dengan Orion dan LLM Unit [[8200]], proses ini menjadi otomatis:
 
