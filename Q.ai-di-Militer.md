@@ -1,5 +1,5 @@
-## Q.ai di Militer
-- **Militer** → Q.ai dipakai untuk pengawasan intensif, bagian dari arsitektur algoritmik perang.  
+ 
+## **Militer** → Q.ai dipakai untuk pengawasan intensif, bagian dari arsitektur algoritmik perang.  
 - **Apple** → Q.ai diubah jadi fitur konsumen, tapi membawa risiko privasi global.  
 - **Inti**: Q.ai adalah contoh nyata **dual-use technology**: lahir dari militer, lalu masuk ke ekosistem konsumen, dengan dampak etis yang jauh lebih luas.  
 
