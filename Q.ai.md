@@ -1,5 +1,5 @@
-## Q.ai: The Stealth Tech (Ex-Israeli Intelligence Roots)
-Status: Startup "Stealth" (rahasia) asal Israel yang baru dicomot Apple.
+## Q.ai: The Stealth Tech (Ex-Israeli Intelligence Roots), Status: Startup "Stealth" (rahasia) asal Israel yang baru dicomot Apple. Baca >> [[ Q.ai   dan AR visors]] 
+
 
 Fungsi: Audio enhancement & Facial micro-movement analysis.
 ---
@@ -248,7 +248,7 @@ Dalam era AI militer dan pengawasan massal,
 **pertanyaan terpenting bukan “apakah bisa dipakai”,  
 melainkan “siapa yang berani menghentikan jika disalahgunakan.”**
  
-## [[ Q.ai   dan AR visors]] 
+
  
 ---
 ## Cross-Link
