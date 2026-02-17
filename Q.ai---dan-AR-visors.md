@@ -1,6 +1,6 @@
 ## Hubungan **AR visors** dengan **Q.ai** muncul lewat akuisisi besar yang dilakukan Apple pada Januari 2026. 
----
-[[Q.ai]] adalah startup Israel yang mengembangkan teknologi **AI vision dan pengenalan wajah/mikro‑ekspresi**, awalnya dikembangkan dalam konteks **pengawasan militer dan asimetris**. Apple membeli Q.ai dengan nilai sekitar **$1.6–2 miliar**, dan ini dianggap sebagai langkah untuk membawa teknologi yang lahir dari “crucible of occupation” ke ranah konsumen global   [The Postil Magazine](https://thepostil.com/q-ai-apple-and-the-weaponization-of-intimate-surveillance/).  
+ 
+### [[Q.ai]] adalah startup Israel yang mengembangkan teknologi **AI vision dan pengenalan wajah/mikro‑ekspresi**, awalnya dikembangkan dalam konteks **pengawasan militer dan asimetris**. Apple membeli Q.ai dengan nilai sekitar **$1.6–2 miliar**, dan ini dianggap sebagai langkah untuk membawa teknologi yang lahir dari “crucible of occupation” ke ranah konsumen global   [The Postil Magazine](https://thepostil.com/q-ai-apple-and-the-weaponization-of-intimate-surveillance/).  
 
 ---
 
@@ -24,8 +24,7 @@
 
 Berdasarkan informasi terbaru tentang akuisisi Apple terhadap Q.ai, berikut jalur evolusi teknologi ini:  
 
-```markdown
-# 📜 Timeline Evolusi Q.ai
+  
 
 | Tahun / Tahap        | Peristiwa / Sistem                        | Detail Utama | Dampak Etis / Sosial |
 |-----------------------|-------------------------------------------|--------------|----------------------|
@@ -34,8 +33,7 @@ Berdasarkan informasi terbaru tentang akuisisi Apple terhadap Q.ai, berikut jalu
 | **Jan 2026**          | Apple akuisisi Q.ai (≈ $2 miliar)   [TechCrunch](https://techcrunch.com/2026/01/29/apple-buys-israeli-startup-q-ai-as-the-ai-race-heats-up/)  [Dataconomy](https://dataconomy.com/2026/01/30/apple-acquires-q-ai-for-nearly-2b/)  [MacRumors](https://www.macrumors.com/2026/01/29/apple-second-biggest-acquisition-ever/) | Akuisisi terbesar kedua Apple setelah Beats; target integrasi audio & vision | Membawa teknologi pengawasan ke ekosistem Apple |
 | **2026**              | Integrasi ke Vision Pro & AirPods         | Fitur: live translation, deteksi mikro‑ekspresi, silent speech | Normalisasi algoritmik surveillance dalam perangkat sehari‑hari |
 | **Setelah 2026**      | Algoritmik surveillance global            | Kombinasi satelit ISR, AI vision, AR visors, consumer AR | Risiko privasi global: wajah & ekspresi jadi data konsumsi |
-```
-
+ 
 ---
 
 ## 🧩 Analisa  
@@ -49,4 +47,4 @@ Berdasarkan informasi terbaru tentang akuisisi Apple terhadap Q.ai, berikut jalu
 
 
 🦁 **Notes:**  
-### [[Q.ai]] adalah algoritma yang membaca wajah; AR visor adalah layar yang menampilkan hasil bacaan itu. Bersama‑sama, mereka mengubah ruang hidup menjadi grid data intim—baik di medan perang maupun di kehidupan sehari‑hari.”  wajib baca >> [Game-Online dan AR Visors]https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Unity-(Game-Online)---AR-visors--(Agresi-Militer)
+### [[Q.ai]] adalah algoritma yang membaca wajah; AR visor adalah layar yang menampilkan hasil bacaan itu. Bersama‑sama, mereka mengubah ruang hidup menjadi grid data intim—baik di medan perang maupun di kehidupan sehari‑hari.”  wajib baca >> [Game-Online dan AR Visors](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Unity-(Game-Online)---AR-visors--(Agresi-Militer))
