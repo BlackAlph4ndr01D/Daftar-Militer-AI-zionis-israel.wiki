@@ -9,7 +9,7 @@
 |-------------------------|--------------------------|----------------------------------------------------------|----------------------|
 | **Apex Legends (Mobile)** | Mobile (Unity)           | Insting bertahan hidup, sinkronisasi data cross-platform | Data perilaku pemain jadi simulasi militer |
 | **Rust**               | PC (Unity)               | Pola membangun pertahanan, sabotase, survival brutal     | AI belajar strategi manusia dalam konflik |
-| **Escape from Tarkov** | PC (Unity)               | Simulasi militer presisi, detail senjata & gerakan       | Laboratorium taktis untuk algoritma militer |
+| **[Escape from Tarkov](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Tarkov--jadi-Simulator-Paling-Mirip-Lapangan-Palestina)** | PC (Unity)               | Simulasi militer presisi, detail senjata & gerakan       | Laboratorium taktis untuk algoritma militer |
 
 ## 2. Genre MOBA & Strategy
 | Judul Game                 | Platform / Engine Detail | Basis Data Perilaku yang Dipanen                  | Catatan Risiko Etis |
