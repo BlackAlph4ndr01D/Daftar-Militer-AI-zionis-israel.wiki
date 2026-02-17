@@ -6,7 +6,8 @@
 
 * Keuntungan bagi pelaku (Israel) adalah hilangkan bukti perlawanan, tapi risiko hilangnya warisan manusiawi global. 
 
-*  Hubungan dengan Palestina adalah Gaza/Tepi Barat sebagai contoh utama genosida epistemik, di mana Israel hancurkan 100% universitas Gaza (seperti Al-Israa dan Al-Azhar) dan 350+ sekolah sejak 2023, sebabkan migrasi paksa 1,9 juta orang dan normalisasi pendudukan dengan hapus pengetahuan Palestina. * Israel klaim serangan defensif, tapi laporan UN/HRW sebut ini bagian genosida, dengan hancurnya pengetahuan sebagai "epistemic violence" untuk hilangkan saksi sejarah.
+*  Hubungan dengan Palestina adalah Gaza/Tepi Barat sebagai contoh utama genosida epistemik, di mana Israel hancurkan 100% universitas Gaza (seperti Al-Israa dan Al-Azhar) dan 350+ sekolah sejak 2023, sebabkan migrasi paksa 1,9 juta orang dan normalisasi pendudukan dengan hapus pengetahuan Palestina.
+ * Israel klaim serangan untuk "membela diri", tapi laporan UN/HRW sebut ini bagian genosida, dengan hancurnya pengetahuan sebagai "epistemic violence" untuk hilangkan saksi sejarah.
 
 #### Definisi dan Mekanisme Genosida Epistemik
 Genosida epistemik adalah bentuk kekerasan epistemik (Dotson, 2011) yang "refusal to reciprocate linguistic exchanges" untuk hilangkan suara korban, buat pengetahuan mereka "tak terdengar". Di Palestina, ini melibatkan:
@@ -22,11 +23,13 @@ Genosida epistemik adalah bentuk kekerasan epistemik (Dotson, 2011) yang "refusa
 >> Hancurnya universitas dan sekolah (350+ dihancurkan) bukan kolateral, tapi sengaja untuk hapus generasi Palestina terdidik, dukung genosida dengan hilangkan saksi sejarah. 
 
 * Ini bagian "ongoing genocide" sejak Nakba, di mana epistemic violence hilangkan narasi Palestina, sebabkan 72.000+ korban sipil dan 90% infrastruktur hancur—dunia pura-pura gak tahu karena bukti "dihapus". 
+
 * ICJ (2024) akui plausibilitas genosida, tapi epistemic side buat bukti sulit dibuktikan.
 
 #### Hubungan dengan Pencaplokan Tepi Barat
 Di Tepi Barat, genosida epistemik dukung pencaplokan dengan hapus pengetahuan tanah/identitas Palestina. 
 >> Serangan sekolah dan arsip (1.000+ insiden 2025) sengaja untuk hilangkan bukti hak Palestina, dukung pemukiman naik 20% luas dengan normalisasi pendudukan. 
+
 * Ini "spatial politics" di mana epistemic stakes hilangkan narasi Palestina, sebabkan trauma kolektif dan migrasi paksa untuk "bersihkan" wilayah. 
 * Amnesty sebut ini "apartheid epistemic", langgar hak pendidikan.
 
@@ -36,6 +39,7 @@ Kritik: Genosida epistemik buat Palestina kehilangan suara, sebabkan dunia abaik
 ### Ini bagian Anaconda Protocol—lilit pelan pengetahuan Palestina untuk dukung genosida tanpa disadari dunia. 
 *  Implikasi global adalah hilangnya keadilan epistemik, buat genosida jadi "tak terlihat".
 
+## [[Moderasi Platform]]
 
 Source : 
 [socialtextjournal](https://socialtextjournal.org/periscope_article/epistemic-debilitation-and-the-erasure-of-genocide) >> [middleeasteye](https://www.middleeasteye.net/opinion/gaza-not-natural-disaster-zone-it-victim-political-crime)
