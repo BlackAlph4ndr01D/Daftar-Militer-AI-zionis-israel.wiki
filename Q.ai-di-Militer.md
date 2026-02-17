@@ -67,6 +67,6 @@
 ---
 
 🦁 **Notes:**  
-### Di militer, [[Q.ai]] [[Q.ai dan AR Visors]] membaca wajah untuk kontrol. Di Apple, Q.ai membaca wajah untuk kenyamanan. Tapi di keduanya, wajah manusia tetap jadi data—dan itulah garis tipis antara teknologi dan pengawasan.”  
+### Di militer, [[Q.ai]]  [Q.ai dan AR Visors](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Q.ai---dan-AR-visors) membaca wajah untuk kontrol. Di Apple, Q.ai membaca wajah untuk kenyamanan. Tapi di keduanya, wajah manusia tetap jadi data—dan itulah garis tipis antara teknologi dan pengawasan.”  
 
  
