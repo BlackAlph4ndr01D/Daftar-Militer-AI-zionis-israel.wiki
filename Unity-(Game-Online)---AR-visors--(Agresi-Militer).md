@@ -14,13 +14,29 @@
 ---
 
 ## 🧩 Analisa  
-- **Unity** adalah “mesin” yang membuat AR visors bisa menampilkan dunia digital di atas dunia nyata.  
-- **AR visors** adalah “layar” yang menampilkan hasil kerja Unity langsung ke mata prajurit.  
-- **Inti**: Unity + AR visors = **ruang latihan dan ruang perang berbasis augmented reality**.  
+- **Unity** adalah “mesin” yang membuat AR visors bisa menampilkan dunia digital di atas dunia nyata, yang membuat simulasi AR/VR realistis, dari senjata hingga peta taktis. 
+- **AR visors** adalah “layar” yang menampilkan simulasi >> hasil kerja Unity langsung ke mata prajurit.  
+- **Inti**: Unity + AR visors = **ruang latihan dan ruang perang digital berbasis augmented reality**. 
+ 
+---
+### Berikut beberapa **contoh konkret simulasi militer berbasis Unity** yang sudah dikembangkan untuk AR/VR training:  
+
+ 
+
+### 📊 Contoh Simulasi Militer dengan Unity
+| Proyek / Sistem | Fitur Utama | Fungsi Militer |
+|-----------------|-------------|----------------|
+| **Immersive Army Combat Training (India)**   [IOSR Journals](https://www.iosrjournals.org/manuscript_paper/170007.pdf) | Simulasi VR berbasis Unity untuk senjata, gerakan taktis, dan pengambilan keputusan | Melatih prajurit dalam skenario tempur realistis tanpa risiko nyata |
+| **VRATS – Virtual Reality Army Training Simulator**   [IJRASET](https://www.ijraset.com/research-paper/virtual-reality-driven-army-training-simulator) | AI‑driven opponents, feedback instan, data analytics | Meningkatkan kesiapan, kepemimpinan, dan adaptasi prajurit dengan biaya lebih rendah |
+| **Unity Simulation & Training Speaker Series**   [Unity](https://unity.com/resources/simulation-training-speaker-series-ar-mr-vr) | Showcase AR/MR/VR untuk industri pertahanan | Menunjukkan bagaimana Unity dipakai untuk simulasi kompleks, termasuk tactical overlays dan mixed‑reality battlefield |
+ 
+ 
+
 
 ---
-
+ 
 🦁 **Notes:**  
-“Unity adalah panggung, AR visor adalah layar. Bersama‑sama, mereka mengubah dunia nyata menjadi simulasi perang digital—baik untuk latihan maupun eksekusi algoritmik.”  
+### [[Unity]] adalah panggung, [[AR visor]] adalah layar. Bersama‑sama, mereka mengubah dunia nyata menjadi  cermin bagaimana perang bisa diproyeksikan sebagai simulasi  medan perang digital  untuk tempat prajurit berlatih maupun eksekusi algoritmik,     
+   
 
  
