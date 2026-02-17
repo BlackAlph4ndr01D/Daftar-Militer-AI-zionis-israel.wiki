@@ -1,6 +1,6 @@
 ## Hubungan **AR visors** dengan **Q.ai** muncul lewat akuisisi besar yang dilakukan Apple pada Januari 2026. 
  
-### [[Q.ai]] adalah startup Israel yang mengembangkan teknologi **AI vision dan pengenalan wajah/mikro‑ekspresi**, awalnya dikembangkan dalam konteks **pengawasan militer dan asimetris**. Apple membeli Q.ai dengan nilai sekitar **$1.6–2 miliar**, dan ini dianggap sebagai langkah untuk membawa teknologi yang lahir dari “crucible of occupation” ke ranah konsumen global   [The Postil Magazine](https://thepostil.com/q-ai-apple-and-the-weaponization-of-intimate-surveillance/).  
+### [[Q.ai]] adalah startup Israel yang mengembangkan teknologi **AI vision dan pengenalan wajah/mikro‑ekspresi**, awalnya dikembangkan dalam konteks **pengawasan militer dan asimetris**. Apple membeli [[Q.ai di Militer]] dengan nilai sekitar **$1.6–2 miliar**, dan ini dianggap sebagai langkah untuk membawa teknologi yang lahir dari “crucible of occupation” ke ranah konsumen global   [The Postil Magazine](https://thepostil.com/q-ai-apple-and-the-weaponization-of-intimate-surveillance/).  
 
 ---
 
