@@ -36,7 +36,7 @@
 ---
  
 🦁 **Notes:**  
-### [[Unity]] adalah panggung, [[AR visor]] adalah layar. Bersama‑sama, mereka mengubah dunia nyata menjadi  cermin bagaimana perang bisa diproyeksikan sebagai simulasi  medan perang digital  untuk tempat prajurit berlatih maupun eksekusi algoritmik,     
+### [[Unity]] adalah panggung, [[AR visors]] adalah layar. Bersama‑sama, mereka mengubah dunia nyata menjadi  cermin bagaimana perang bisa diproyeksikan sebagai simulasi  medan perang digital  untuk tempat prajurit berlatih maupun eksekusi algoritmik,     
    
 
  
