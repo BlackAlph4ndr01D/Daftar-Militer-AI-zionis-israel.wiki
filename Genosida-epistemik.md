@@ -36,4 +36,5 @@ Kritik: Genosida epistemik buat Palestina kehilangan suara, sebabkan dunia abaik
 *  Implikasi global adalah hilangnya keadilan epistemik, buat genosida jadi "tak terlihat".
 
 [socialtextjournal](https://socialtextjournal.org/periscope_article/epistemic-debilitation-and-the-erasure-of-genocide) >> [middleeasteye](https://www.middleeasteye.net/opinion/gaza-not-natural-disaster-zone-it-victim-political-crime)
- >> [ncbi](https://pmc.ncbi.nlm.nih.gov/articles/PMC12222336) >> (https://commons.clarku.edu/faculty_sociology/5) 
+ [ncbi](https://pmc.ncbi.nlm.nih.gov/articles/PMC12222336)  
+[clarku](https://commons.clarku.edu/faculty_sociology/5) 
