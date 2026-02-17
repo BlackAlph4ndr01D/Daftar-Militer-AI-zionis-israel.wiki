@@ -36,12 +36,12 @@ Dimensi | Saat Ini (ANI) | Potensi AGI | Dampak ke Palestina
 Targeting Militer | AI pilih target (Lavender, Habsora) | AGI rancang strategi perang otomatis | Pembersihan etnis skala besar
 Pengawasan Data | Unit 8200 kumpulkan data warga | AGI analisis & prediksi perilaku sosial | Hilangnya privasi total
 Propaganda Digital | Bot serang narasi pro-Palestina | AGI buat propaganda adaptif & deepfake | Suara dibungkam global
-Moderasi Platform | AI hapus konten Palestina | AGI bias makin kuat, hapus sejarah digital | Dokumentasi hilang
+[[Moderasi Platform]] | AI hapus konten Palestina | AGI bias makin kuat, hapus sejarah digital | Dokumentasi hilang
 
 
 <hr>
 <p>🦁 <strong>  commentary:</strong>  <br>
-“AGI bukan hanya soal masa depan teknologi, tapi juga masa depan keadilan. Kalau arah pengembangannya dikuasai militer dan Big Tech, Palestina bisa jadi contoh paling nyata bagaimana AGI dipakai untuk represi, bukan pembebasan.”</p> 
+### “AGI bukan hanya soal masa depan teknologi, tapi juga masa depan keadilan. Kalau arah pengembangannya dikuasai militer dan [[BigTech]], Palestina bisa jadi contoh paling nyata bagaimana AGI dipakai untuk represi, bukan pembebasan.”</p> 
 
 # 🔗 Alur Evolusi AI dan Dampaknya ke Palestina
 
