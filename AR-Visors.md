@@ -1,5 +1,7 @@
 ## 🥽 Augmented Reality (AR) Visors – Teknologi Militer  
 
+### ***AR visor bukan sekadar helm, tapi layar perang yang mengubah kota menjadi grid data. Palestina dipandang bukan sebagai rumah manusia, melainkan sebagai "koordinat dalam algoritma".***  
+---
 AR visors adalah **helm atau kaca pelindung dengan tampilan digital overlay** yang memungkinkan prajurit melihat data taktis langsung di bidang pandang mereka. Teknologi ini sedang berkembang pesat di militer, dengan beberapa sistem terbaru sudah dipamerkan.  
 
 ---
