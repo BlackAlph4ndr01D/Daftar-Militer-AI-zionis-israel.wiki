@@ -12,7 +12,42 @@
 | **Efisiensi** | Mengurangi biaya latihan, meningkatkan situational awareness, dan memungkinkan prajurit berlatih dalam “ruang augmented reality perang” sebelum terjun ke lapangan.  [Unity Asset Store](https://assetstore.unity.com/packages/3d/environments/realistic-modern-military-training-complex-asset-package-178363)  [LinkedIn](https://www.linkedin.com/pulse/template-integrating-vr-ar-technologies-military-exercises-hyder--xt9zc)  [kompanions.com](https://www.kompanions.com/blog/ar-vr-in-military-training/) |
 
 ---
+## 🥽 Diagram Alur – Dari Unity Engine ke Operasi Nyata  
 
+Berikut   alur visual dalam bentuk tabel/diagram, biar jelas bagaimana jalurnya dari simulasi digital ke deployment lapangan:  
+
+```markdown
+# 🥽 Alur Simulasi → Operasi Nyata
+
+1. **Unity Engine**
+   - Platform pengembangan AR/VR
+   - Membuat simulasi taktis, peta digital, dan skenario tempur
+
+        ↓
+
+2. **AR Visors**
+   - Helm/kacamata prajurit dengan overlay data
+   - Menampilkan hasil simulasi Unity langsung di mata prajurit
+
+        ↓
+
+3. **Tactical Overlay**
+   - Peta digital, status tim, target, sensor
+   - Dunia nyata diproyeksikan sebagai grid augmented reality
+
+        ↓
+
+4. **Training**
+   - Prajurit berlatih dalam simulasi realistis
+   - Mengurangi biaya & risiko, meningkatkan kesiapan
+
+        ↓
+
+5. **Deployment**
+   - Data & pengalaman simulasi dibawa ke operasi nyata
+   - AR visors menampilkan overlay real‑time dari satelit, AI vision, dan algoritma targeting
+```
+---
 ## 🧩 Analisa  
 - **Unity** adalah “mesin” yang membuat AR visors bisa menampilkan dunia digital di atas dunia nyata, yang membuat simulasi AR/VR realistis, dari senjata hingga peta taktis. 
 - **AR visors** adalah “layar” yang menampilkan simulasi >> hasil kerja Unity langsung ke mata prajurit.  
