@@ -21,4 +21,6 @@
 - **Kritik**: HRW/Amnesty sebut Apple complicit di "digital apartheid", dengan boikot naik karena akuisisi Israel. Tajam: Donasi ADL dukung IOF, normalisasi genosida.
 - **Risiko**: Bias AI sebabkan false positive (sipil sebagai ancaman), overreliance tingkatkan error fatal. Lugas: Risiko global—eksport tech Apple-I Israel normalisasi surveillance AI.
 ---
- ## [Meta](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Meta-(WhatsApp-&-Instagram-sebagai-Sumber-Data))
+
+## [[Apple Ecosystems]]
+ ## [Meta](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Meta-(WhatsApp-&-Instagram-sebagai-Sumber-Data)) 
