@@ -24,20 +24,20 @@
 
 ---
 
-## 🧩 Analisa  
+### 🧩 Analisa  
 - **Mata manusia** → terbatas, bisa lelah.  
 - **Mata AI computer vision** → tidak lelah, melihat pola besar dan detail kecil sekaligus.  
 - **Inti**: AI computer vision adalah **mata algoritmik**, yang mengubah citra menjadi data target.  
 
 ---
-# 👁️‍🗨️ AI Computer Vision – Rantai Pengawasan
+## 👁️‍🗨️ AI Computer Vision – Rantai Pengawasan
 
 | Lapisan              | Sistem / Teknologi                          | Fungsi Utama                                   | Dampak di Gaza |
 |-----------------------|---------------------------------------------|------------------------------------------------|----------------|
 | **Mata Orbital**      | Satelit ISR (Ofek, TecSAR, AMOS/Orion)      | Menyediakan citra optik, radar, sinyal         | Populasi dipantau dari orbit, komunikasi disadap |
 | **Mata Digital**      | UAV EO/IR, CCTV, sensor thermal             | Menangkap detail visual realistis di lapangan  | Wajah, rutinitas, aktivitas warga terekam langsung |
 | **AI Computer Vision**| Algoritma analisis citra & video            | Deteksi objek, identifikasi individu, klasifikasi bangunan | Warga & bangunan diproses sebagai data visual |
-| **AR Visors**         | Helm/kacamata AR dengan overlay data        | Menampilkan hasil analisis langsung di visor   | Prajur
+| **[[AR Visors]]**         | Helm/kacamata AR dengan overlay data        | Menampilkan hasil analisis langsung di visor   | Prajur
 ---
 🦁 **Notes:**  
 ## [[9900]] >> “AI computer vision adalah mata digital yang tak pernah berkedip. Di Gaza, ia berarti setiap wajah, rumah, dan jalan bisa berubah menjadi ikon data dalam algoritma perang.”  
