@@ -42,8 +42,8 @@ Pathfinding Analytics: AI mempelajari rute gerak manusia saat terdesak melalui d
 
 Predictive Instinct: Algoritma menggunakan database "kreativitas gamer" untuk memprediksi manuver pelarian yang mungkin dilakukan oleh target (seperti Komandan) di dunia nyata.
 ---
-### III. HARDWARE FINGERPRINTING & TRACKING
-Integrasi SDK Unity dalam aplikasi mobile memungkinkan akses ke identitas perangkat yang sangat dalam.
+### III. HARDWARE FINGERPRINTING & TRACKING >> [[Unity (Game Online) AR visors (Agresi Militer)]]
+Integrasi SDK Unity dalam aplikasi mobile memungkinkan akses ke identitas perangkat yang sangat dalam. 
 
 Device Profiling: Pengambilan ID Hardware, IMEI, dan SSID Wi-Fi yang kemudian disinkronkan dengan database intelijen Unit 8200.
 
