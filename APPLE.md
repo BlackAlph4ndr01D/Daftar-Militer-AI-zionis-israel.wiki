@@ -22,5 +22,5 @@
 - **Risiko**: Bias AI sebabkan false positive (sipil sebagai ancaman), overreliance tingkatkan error fatal. Lugas: Risiko global—eksport tech Apple-I Israel normalisasi surveillance AI.
 ---
 
-## [[Apple Ecosystems]]
+## [[Apple Ecosystem]]
  ## [Meta](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Meta-(WhatsApp-&-Instagram-sebagai-Sumber-Data)) 
