@@ -248,10 +248,9 @@ Dalam era AI militer dan pengawasan massal,
 **pertanyaan terpenting bukan “apakah bisa dipakai”,  
 melainkan “siapa yang berani menghentikan jika disalahgunakan.”**
  
-
----
+## [[ Q.ai   dan AR visors]] 
  
-
+---
 ## Cross-Link
 - **Anaconda Protocol:** Loop Eskalasi Institusional
 - **Pattern-of-Life Analysis**
@@ -260,5 +259,4 @@ melainkan “siapa yang berani menghentikan jika disalahgunakan.”**
 
 - Halaman khusus: “[[Silent Sensors in Occupied Territories]]
 
- 
----
+  
