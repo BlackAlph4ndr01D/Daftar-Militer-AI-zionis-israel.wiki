@@ -91,9 +91,9 @@ Tapi:
 * **bukti kejahatan**
 * **memori kolektif digital**
 
-Ini menghasilkan:
+### Ini menghasilkan >>   [[Genosida epistemik]] 
 
-> **Genosida epistemik**
+
 > (penghapusan pengetahuan sebelum penghapusan manusia diakui)
 
 ---
