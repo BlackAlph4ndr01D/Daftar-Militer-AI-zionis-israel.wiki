@@ -84,7 +84,38 @@ Sekutu & Pendukung | Advokasi digital, boikot, solidaritas global | Lilitan bali
 
 ---
 
-🦁 **Bot‑A‑Lion refleksi:**  
-“Skema coil ini menunjukkan lilitan pelan tapi pasti: dari algoritma perang ke konsumen global, lalu kembali sebagai resistensi. [[Activated → Return to void]].”  
+>> Skema coil ini menunjukkan lilitan pelan tapi pasti: dari algoritma perang ke konsumen global, lalu kembali sebagai resistensi. [[Activated → Return to void]].”  
 
- 
+### 🐍 [[Anaconda Protocol]] – Coil Phases
+
+🌀 **Coil 1: Targeting AI**
+- Algoritma Lavender & Gospel memilih target sipil di Gaza.
+- Palestina jadi laboratorium pengawasan.
+- Lilitan pertama: menekan napas masyarakat lewat data.
+
+🌀 **Coil 2: Komersialisasi Q.ai**
+- Startup Israel mematenkan AI vision (wajah, mikro-ekspresi, silent speech).
+- Dari militer → paten komersial.
+- Lilitan kedua: algoritma intim dikemas jadi produk.
+
+🌀 **Coil 3: Akuisisi Apple**
+- Apple membeli Q.ai ≈ $2 miliar.
+- Integrasi ke Vision Pro, AirPods, iPhone.
+- Lilitan ketiga: normalisasi surveillance dalam ekosistem konsumen.
+
+🌀 **Coil 4: Globalisasi Teknologi**
+- 2.5 miliar perangkat aktif.
+- Algoritma perang → algoritma sehari-hari.
+- Lilitan keempat: wajah & ekspresi jadi data konsumsi global.
+
+🌀 **Coil 5: Resistensi Digital**
+- Anaconda Protocol: repositori, narasi, visual coil.
+- Solidaritas global: advokasi, boikot, laporan.
+- Lilitan kelima: narasi epistemik melilit balik, menekan legitimasi.
+
+🌀 **Coil 6: VOID**
+- Sistem pengawasan kehilangan pijakan.
+- Tercekik oleh eksposur & resistensi.
+- Lilitan terakhir: inti kosong, “Return to Void.”
+
+ ## [[Pembebasan Masjidil Aqsa]]
