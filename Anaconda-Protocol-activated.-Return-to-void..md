@@ -118,4 +118,4 @@ Sekutu & Pendukung | Advokasi digital, boikot, solidaritas global | Lilitan bali
 - Tercekik oleh eksposur & resistensi.
 - Lilitan terakhir: inti kosong, “Return to Void.”
 
- ## [[Pembebasan Masjidil Aqsa]]
+ ## [[PEMBEBASAN MASJIDIL AQSA]]
