@@ -1,5 +1,29 @@
 ## Cyber Unit zionist israel adalah organisasi/pelakunya, sedangkan AI Cyber adalah senjata/metode yang mereka gunakan.
 
+👉 Jadi, memang benar bahwa **arsitektur siber Israel lebih kompleks daripada sekadar Unit 8200**. Ada jaringan unit militer, badan intelijen, dan lembaga sipil yang bekerja sama dalam operasi siber.  
+
+ Israel tidak hanya memiliki **Unit 8200**, tetapi juga beberapa unit dan lembaga lain yang berperan dalam operasi siber. Berikut gambaran lebih luas tentang **arsitektur cyber unit Israel**:
+
+---
+
+## 📌 Profil Unit & Lembaga Siber Israel
+
+| Unit / Lembaga          | Peran Utama                                                                 |
+|--------------------------|----------------------------------------------------------------------------|
+| **Unit [[8200]] (IDF)**     | Fokus pada SIGINT (signal intelligence), dekripsi kode, operasi siber ofensif/defensif, dan pengawasan digital. Sering disebut “NSA-nya Israel”. |
+| **[[Unit 81]] (IDF)**       | Divisi teknologi rahasia yang mengembangkan perangkat keras dan perangkat lunak khusus untuk operasi intelijen. |
+| **[[C4I]] Corps (IDF)**     | Bertanggung jawab atas komunikasi, komando, kontrol, komputer, dan intelijen. Menangani infrastruktur jaringan militer. |
+| **Israel National Cyber Directorate (INCD)** | Lembaga sipil di bawah Kantor Perdana Menteri. Fokus pada kebijakan nasional, perlindungan infrastruktur kritis, dan koordinasi dengan sektor swasta. |
+| **[[Shin Bet (ISA)]]**      | Badan keamanan dalam negeri, memiliki divisi siber untuk kontra-terorisme dan pengawasan domestik. |
+| **Mossad (Intelijen Luar Negeri)** | Memiliki unit siber untuk operasi luar negeri, termasuk spionase digital dan infiltrasi sistem lawan. |
+
+---
+
+ 
+
+
+ 
+
 Berikut adalah analisis mendalam mengenai perbedaannya:
 
 1. Cyber Unit (Organisasi & Otoritas)
