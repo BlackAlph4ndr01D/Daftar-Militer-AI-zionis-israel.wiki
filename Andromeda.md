@@ -34,13 +34,13 @@ Ada tiga poin utama mengapa sistem Andromeda dan kebijakan [[DOI Meta]] dianggap
 
 Meta secara resmi menyatakan bahwa kebijakan mereka didasarkan pada standar hukum internasional (terutama hukum AS mengenai organisasi teroris). Namun, laporan independen dari BSR (Business for Social Responsibility) yang dipesan oleh Meta sendiri pada tahun 2021 mengonfirmasi bahwa tindakan Meta selama Genosida Gaza:
 
-# Memiliki dampak negatif terhadap hak asasi manusia bagi pengguna Palestina.
-# Mencederai hak atas kebebasan berekspresi dan berkumpul.
-# Menunjukkan bias yang tidak disengaja namun nyata dalam sistem AI mereka.
+#### Memiliki dampak negatif terhadap hak asasi manusia bagi pengguna Palestina.
+#### Mencederai hak atas kebebasan berekspresi dan berkumpul.
+#### Menunjukkan bias yang tidak disengaja namun nyata dalam sistem AI mereka.
 
 Kesimpulan
  Andromeda adalah "pedang bermata dua". Di satu sisi, ia adalah alat keamanan untuk mencegah konten terorisme. Namun secara objektif, dalam konteks Palestina, sistem ini terbukti menjadi instrumen sensor digital massal akibat daftar entitas yang tidak seimbang dan algoritma yang gagal membedakan antara dukungan terhadap kekerasan dengan pelaporan realitas di lapangan. 
 
 
 
->> [[Cyabra 1]] -- [[Morpheus SocMed]] <<
+# [[Cyabra 1]] -- [[Morpheus SocMed]] <<
