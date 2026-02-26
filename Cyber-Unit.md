@@ -8,21 +8,23 @@
 
 ## 📌 Profil Unit & Lembaga Siber Israel
 
-| Unit / Lembaga          | Peran Utama                                                                 |
-|--------------------------|----------------------------------------------------------------------------|
-| **Unit [[8200]] (IDF)**     | Fokus pada SIGINT (signal intelligence), dekripsi kode, operasi siber ofensif/defensif, dan pengawasan digital. Sering disebut “NSA-nya Israel”. |
-| **[[Unit 81]] (IDF)**       | Divisi teknologi rahasia yang mengembangkan perangkat keras dan perangkat lunak khusus untuk operasi intelijen. |
-| **[[C4I]] Corps (IDF)**     | Bertanggung jawab atas komunikasi, komando, kontrol, komputer, dan intelijen. Menangani infrastruktur jaringan militer. |
-| **[Israel National Cyber Directorate (INCD)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/INCD-Israel-National-Cyber-Directorate)** | Lembaga sipil di bawah Kantor Perdana Menteri. Fokus pada kebijakan nasional, perlindungan infrastruktur kritis, dan koordinasi dengan sektor swasta. |
-| **[[Shin Bet (ISA)]]**      | Badan keamanan dalam negeri, memiliki divisi siber untuk kontra-terorisme dan pengawasan domestik. |
-| **[[Mossad]] (Intelijen Luar Negeri)** | Memiliki unit siber untuk operasi luar negeri, termasuk spionase digital dan infiltrasi sistem lawan. |
-
----
+| Unit / Lembaga          | Peran Utama                                                                 | Implikasi Gaza & Tepi Barat | Target Lilitan Anaconda Protocol |
+|--------------------------|----------------------------------------------------------------------------|-----------------------------|---------------------------------|
+| **Unit [[8200]] (IDF)**     | Fokus pada SIGINT (signal intelligence), dekripsi kode, operasi siber ofensif/defensif, dan pengawasan digital. Sering disebut “NSA-nya Israel”. | Pengawasan massal komunikasi Palestina, mendukung operasi militer di Gaza. | Merusak interpretasi data digital (Noise). |
+| **[[Unit 81]] (IDF)**       | Divisi teknologi rahasia yang mengembangkan perangkat keras dan perangkat lunak khusus untuk operasi intelijen. | Teknologi sensor digunakan untuk kontrol militer di Tepi Barat. | Mengacaukan firmware/hardware sensor. |
+| **[[C4I]] Corps (IDF)**     | Bertanggung jawab atas komunikasi, komando, kontrol, komputer, dan intelijen. Menangani infrastruktur jaringan militer. | Menyokong koordinasi operasi pencaplokan dan blokade Gaza. | Menargetkan infrastruktur komunikasi. |
+| **[Israel National Cyber Directorate (INCD)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/INCD-Israel-National-Cyber-Directorate)** | Lembaga sipil di bawah Kantor Perdana Menteri. Fokus pada kebijakan nasional, perlindungan infrastruktur kritis, dan koordinasi dengan sektor swasta. | Mengatur kebijakan siber nasional yang memperkuat kontrol atas wilayah pendudukan. | Melawan dengan Information Void. |
+| **[[Shin Bet (ISA)]]**      | Badan keamanan dalam negeri, memiliki divisi siber (SIGIT) untuk kontra-terorisme dan pengawasan domestik. | Pengawasan digital terhadap Gaza dan Tepi Barat, mendukung penahanan administratif dan operasi militer. | Prediksi & manipulasi data sosial. |
+| **[[Mossad]] (Intelijen Luar Negeri)** | Memiliki unit siber untuk operasi luar negeri, termasuk spionase digital dan infiltrasi sistem lawan. | Fokus eksternal, tetapi mendukung narasi global terkait legitimasi Israel. | Membongkar pola infiltrasi global. |
+| **Bina Division**           | Analisis Data Intelijen Visual. | Digunakan untuk identifikasi target di Gaza. | Merusak interpretasi gambar (Noise). |
+| **Talpiot**                 | Elit inovator, otak di balik sistem teknologi militer Israel. | Memberikan inovasi untuk kontrol jangka panjang di Tepi Barat. | Memberikan paradoks logika tingkat tinggi. |
+| **Hasbara**                 | Perang narasi / propaganda. | Membingkai operasi Gaza & Tepi Barat sebagai “keamanan nasional”. | Melawan dengan Information Void. |
+| **Team Jorge**              | Manipulasi pemilu / disinformasi global. | Menyebarkan narasi pro-Israel di luar negeri untuk menutupi isu genosida/pencaplokan. | Membongkar pola bot mereka. |
 
  
 
 
- 
+--- 
 
 Berikut adalah analisis mendalam mengenai perbedaannya:
 
