@@ -83,4 +83,4 @@ Jika Cyber Unit bertindak sendirian, mereka hanya bisa menangkap sedikit "ikan" 
 
 #### Ini bukan lagi soal keamanan siber untuk melindungi warga, melainkan Cyber-Totalitarianism. Israel menggunakan AI Cyber untuk mendeteksi potensi perlawanan bahkan sebelum perlawanan itu terjadi secara fisik (analisis prediktif), dan menggunakan Cyber Unit untuk memastikan narasi perlawanan tersebut tidak pernah sampai ke publik global.
  
->> [[home]] >> [[Psyops AI]]  >> [[Drone Systems]] >> [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]]  >> [[Surveillance AI]]
+# [Skema Hubungan Cyber Unit](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Cyber-Unit,-Skema-Hubungan)  
