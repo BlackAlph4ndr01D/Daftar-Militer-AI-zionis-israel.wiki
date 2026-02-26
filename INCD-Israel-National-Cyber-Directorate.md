@@ -1,8 +1,5 @@
-Lembaga sipil di bawah Kantor Perdana Menteri. Fokus pada kebijakan nasional, perlindungan infrastruktur kritis, dan koordinasi dengan sektor swasta.
+## Profil **Israel National Cyber Directorate (INCD)**, lembaga sipil yang menjadi tulang punggung kebijakan siber Israel:
  
-</body></html>Berikut adalah profil **Israel National Cyber Directorate (INCD)**, lembaga sipil yang menjadi tulang punggung kebijakan siber Israel:
-
----
 
 ## 📌 Profil INCD
 
