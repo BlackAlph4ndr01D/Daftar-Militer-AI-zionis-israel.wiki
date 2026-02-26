@@ -1,4 +1,4 @@
-Istilah "Andromeda" dalam ekosistem Meta (Facebook, Instagram, WhatsApp) merujuk pada sistem internal yang sangat spesifik dan teknis, bukan sebuah produk AI publik seperti ChatGPT. Dalam konteks Palestina, Andromeda sering disebut dalam laporan investigasi terkait moderasi konten dan penyensoran.
+### Istilah "Andromeda" dalam ekosistem Meta (Facebook, Instagram, WhatsApp) merujuk pada sistem internal yang sangat spesifik dan teknis, bukan sebuah produk AI publik seperti ChatGPT. Dalam konteks Palestina, Andromeda sering disebut dalam laporan investigasi terkait moderasi konten dan penyensoran.
 
 Berikut adalah penjelasan detail, tajam, dan objektif mengenai hal tersebut:
 
@@ -22,9 +22,15 @@ Penindasan Suara Digital: Investigasi internal Meta yang bocor menunjukkan bahwa
 
 3. Kritik Objektif terhadap Sistem Ini
 
-Ada tiga poin utama mengapa sistem Andromeda dan kebijakan DOI Meta dianggap bermasalah dalam konteks Palestina:
+Ada tiga poin utama mengapa sistem Andromeda dan kebijakan [[DOI Meta]] dianggap bermasalah dalam konteks Palestina:
 
-AspekMasalah UtamaBias AlgoritmaAI cenderung mengklasifikasikan ekspresi perlawanan atau duka warga Palestina sebagai "dukungan terhadap terorisme" karena batasan kaku dalam database Andromeda.Intervensi PemerintahAdanya unit siber khusus (seperti Israel Cyber Unit) yang dilaporkan memiliki akses atau jalur khusus untuk meminta Meta menghapus konten tertentu melalui sistem otomatisasi ini.Efek "Chilling Effect"Pengguna Palestina atau pendukungnya merasa diawasi secara digital, menyebabkan ketakutan untuk menyuarakan kondisi di lapangan karena risiko akun dihapus secara permanen.4. Respons Meta
+| Aspek                  | Masalah Utama                                                                 |
+|-------------------------|-------------------------------------------------------------------------------|
+| Bias Algoritma          | AI cenderung mengklasifikasikan ekspresi perlawanan atau duka warga Palestina sebagai "dukungan terhadap terorisme" karena batasan kaku dalam database Andromeda. |
+| Intervensi Pemerintah   | Adanya unit siber khusus (seperti Israel Cyber Unit) yang dilaporkan memiliki akses atau jalur khusus untuk meminta Meta menghapus konten tertentu melalui sistem otomatisasi ini. |
+| Efek "Chilling Effect"  | Pengguna Palestina atau pendukungnya merasa diawasi secara digital, menyebabkan ketakutan untuk menyuarakan kondisi di lapangan karena risiko akun dihapus secara permanen. |
+| Respons Meta            | Belum ada respons yang jelas atau transparan terkait tuduhan bias dan intervensi pemerintah dalam sistem moderasi konten. |
+
 
 Meta secara resmi menyatakan bahwa kebijakan mereka didasarkan pada standar hukum internasional (terutama hukum AS mengenai organisasi teroris). Namun, laporan independen dari BSR (Business for Social Responsibility) yang dipesan oleh Meta sendiri pada tahun 2021 mengonfirmasi bahwa tindakan Meta selama Genosida Gaza:
 
@@ -37,4 +43,4 @@ Kesimpulan
 
 
 
->> [[Psyops AI]] -- [[home]] <<
+>> [[Cyabra 1]] -- [[Morpheus SocMed]] <<
