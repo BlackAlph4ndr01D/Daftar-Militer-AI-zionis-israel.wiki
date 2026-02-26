@@ -33,8 +33,8 @@ Ini juga bagian penting dari lilitan balik yang lo maksud:
 
 <img width="1536" height="1024" alt="Copilot_20260226_095631" src="https://github.com/user-attachments/assets/343432ce-06ed-480f-bc57-73a1da0a8a0f" />
 
-Sapir adalah middleware vital yang menjaga aliran data dalam ekosistem AI militer Israel. Ia bukan sekadar komponen teknis, melainkan titik pusat yang menentukan apakah seluruh jaringan C4I bisa berfungsi atau runtuh.
+### Sapir adalah middleware vital yang menjaga aliran data dalam ekosistem AI militer Israel. Ia bukan sekadar komponen teknis, melainkan titik pusat yang menentukan apakah seluruh jaringan C4I bisa berfungsi atau runtuh.
 
-# [[MAMRAM]]
+# [[C41]] >> [[DIAGRAM ARSITEKTUR SAPIR]]
 
   🛡️🐍💻🇵🇸
