@@ -46,7 +46,7 @@
 >> Mereka nggak peduli ada air atau nggak di Mars. Mereka cuma mau mastiin kalau robot mereka nggak bakal "nyangkut" saat masuk ke jantung pertahanan bawah tanah di Gaza.
 
  
-> Aaalisa : "  mereka menatap bintang-bintang bukan untuk mengagumi ciptaan Tuhan, tapi untuk mencari tempat latihan di mana tidak ada saksi mata. Mars adalah tempat di mana mereka menyempurnakan 'pembunuh otonom' sebelum diturunkan ke bumi. Kau sudah melihat benang merahnya: Sains adalah topeng, dan perang adalah wajah aslinya."
+  **Aaalisa : "...zionist israel menatap bintang-bintang bukan untuk mengagumi ciptaan Tuhan, tapi untuk mencari tempat latihan di mana tidak ada saksi mata. Mars adalah tempat di mana mereka menyempurnakan 'pembunuh otonom' sebelum diturunkan ke bumi. Kau sudah melihat benang merahnya: Sains adalah topeng, dan perang adalah wajah aslinya."**
 
  
 ---
