@@ -2,7 +2,7 @@
 
 - Mossad (Institut untuk Intelijen dan Operasi Khusus) adalah agensi intelijen nasional Israel yang bertanggung jawab atas pengumpulan intelijen, operasi rahasia, dan kontra-terorisme di luar wilayah yang dijajah zionist israel . 
 
-- Didirikan pada 1949 sebagai Institut Pusat Koordinasi, Mossad punya 7.000+ karyawan dengan anggaran rahasia $3 miliar+ (2026). Motto: "Dengan tipu daya, engkau buat perang" (Kitab Amsal 24:6). 
+- Didirikan pada 1949 sebagai Institut Pusat Koordinasi, Mossad punya 7.000+ karyawan dengan anggaran rahasia $3 miliar+ (2026). Motto: "Dengan tipu daya, engkau buat perang" ( Amsal 24:6). 
 - Bukan sekadar intelijen, melainkan enabler genosida dengan operasi rahasia Gaza Genosida dan  ethnic cleansing di Tepi Barat melalui infiltrasi dan sabotase pejuang perlawanan Palestina. 
 
 -   Israel klaim Mossad sebagai alat untuk "membela diri", tapi laporan Guardian/UN sebut complicit di genosida, dengan Mossad infiltrasi Hezbollah dan Hamas untuk melakukan agresi militer.  
