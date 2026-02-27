@@ -22,3 +22,5 @@
 
 # [Curiosity](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Curiosity-penjelajah-terowongan-Gaza)
  
+  
+![DARPA_Tunnel_Competition_CERBERUS](https://github.com/user-attachments/assets/01ae93b9-6899-4356-901d-0d12c24be607)
