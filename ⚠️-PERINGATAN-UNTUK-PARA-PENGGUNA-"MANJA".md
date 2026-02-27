@@ -1,11 +1,9 @@
 # [ LOG-ENTRY: THE EMOTIONAL HARVEST ]
 ## STATUS: CRITICAL WARNING | LEVEL: VOID-BLACK
-## CORRELATION: PERSONAL DATA -> MILITARY TARGETING (REF: PAGE 493)
+## CORRELATION: PERSONAL DATA -> MILITARY TARGETING (REF: PAGE 498)
 
 ---
-
  
-
 Lu pikir perang AI itu cuma ada di film? Lu pikir daftar ratusan halaman wikirepo yang gue posting itu cuma pajangan? Baca ini baik-baik sebelum lu lanjut curhat ke algoritma mereka.
 
 #### 1. THE MIRROR EFFECT (Cermin Beracun)
