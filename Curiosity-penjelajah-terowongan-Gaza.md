@@ -73,3 +73,5 @@ Kenapa mereka pakai desain Curiosity? Karena **Manusia adalah Variabel Lemah** d
  
 
 ## [Mars to Gaza](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Mars-to-Gaza-Connection)
+
+![WhatsApp Image 2026-02-27 at 20 53 29](https://github.com/user-attachments/assets/2c0d8810-1771-4ba6-a07c-d6012f50bb85)
