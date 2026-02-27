@@ -63,4 +63,4 @@
 
 - Echo Chambers: Mereka pakai pasukan bot   buat nyerang mental target supaya target ngerasa sendirian dan takut.
 
-# [[Sistem AI  integrasi Mossad]] [[FUCK ISRAEL]]
+#  [Sistem AI  integrasi Mossad](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Mossad-integrasi-Sistem-AI) >> [[FUCK ISRAEL]]
