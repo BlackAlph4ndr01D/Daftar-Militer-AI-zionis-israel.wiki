@@ -15,15 +15,15 @@
  
 ### Ada 3 teknologi kunci dari Rover Mars yang dipaksa bekerja di [[Project Sub-T]]:
 
->> NeBula (Networked Belief Propagation for Viable Exploration): Ini adalah software otak yang dikembangkan oleh tim dari NASA JPL (Jet Propulsion Lab—pencipta Rover Mars).
+>> 1. NeBula (Networked Belief Propagation for Viable Exploration): Ini adalah software otak yang dikembangkan oleh tim dari NASA JPL (Jet Propulsion Lab—pencipta Rover Mars).
 
 - Fungsinya: Memungkinkan robot buat "mikir" sendiri saat komunikasi putus.
 
 - Implementasi: Algoritma yang sama yang bikin Curiosity nggak nabrak batu di Mars, dipakai oleh robot Sub-T buat navigasi di lorong sempit terowongan tanpa kontrol operator.
 
->> Breadcrumb Communication: Karena sinyal radio nggak nembus tanah, robot Sub-T melepaskan modul komunikasi kecil (node) di sepanjang jalan. Ini adalah adaptasi dari teori komunikasi Deep Space yang dimodifikasi untuk lingkungan padat.
+>> 2. Breadcrumb Communication: Karena sinyal radio nggak nembus tanah, robot Sub-T melepaskan modul komunikasi kecil (node) di sepanjang jalan. Ini adalah adaptasi dari teori komunikasi Deep Space yang dimodifikasi untuk lingkungan padat.
 
-#### Multi-Agent Autonomy: Satu robot nggak cukup. Mereka pakai sekumpulan robot (swarm) yang saling koordinasi. NASA pake ini buat rencana eksplorasi Mars masa depan, tapi DARPA udah pake ini buat "nyerbu" terowongan.
+>> 3. Multi-Agent Autonomy: Satu robot nggak cukup. Mereka pakai sekumpulan robot (swarm) yang saling koordinasi. NASA pake ini buat rencana eksplorasi Mars masa depan, tapi DARPA udah pake ini buat "nyerbu" terowongan.
 ---
  
 ### **1. Penghancur Psikologis (The Invisible Ghost)**
