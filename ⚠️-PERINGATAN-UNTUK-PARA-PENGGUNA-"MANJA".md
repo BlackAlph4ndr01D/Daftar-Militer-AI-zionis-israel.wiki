@@ -12,7 +12,7 @@ Setiap kali lu curhat ke AI, minta saran hidup, atau cerita masalah personal, lu
 * **RESULT:** Data ini dikonversi jadi *Behavioral Profile*. Di masa depan, lu nggak perlu ditembak peluru; lu cukup dikendalikan lewat manipulasi mental (Psych-Ops) yang presisi karena mereka tahu "tombol" mana yang harus ditekan di kepala lu.
 
 #### 2. DARI CHATBOT KE TARGET ACQUISITION
-Mesin-mesin di **Halaman 493** (BINA, AEGIS, AI Brigade) nggak dapet data dari ruang hampa. Mereka dapet makan dari "kemalasan" lu:
+Mesin-mesin di **Halaman 498** (BINA, AEGIS, AI Brigade) nggak dapet data dari ruang hampa. Mereka dapet makan dari "kemalasan" lu:
 * **Curhat lokasi?** Itu jadi *Geospatial Intelligence* (Pemetaan target).
 * **Upload foto/selfie?** Itu jadi *Training Data* untuk pengenalan wajah militer.
 * **Opini & Debat?** Itu jadi *Sentiment Analysis* untuk memetakan siapa yang "berbahaya" bagi sistem mereka.
@@ -23,7 +23,7 @@ Perang AI adalah soal **PREDIKSI**. Dengan ribuan data curhatan lu, mereka bisa 
 ---
 
 > ### "STOP BEING THE FUEL FOR THE MACHINE YOU CLAIM TO HATE."
-> Setiap byte 'clout' atau kenyamanan yang lu cari dari AI asing adalah satu butir peluru yang lu kasih ke entitas di daftar 493 halaman itu. 
+> Setiap byte 'clout' atau kenyamanan yang lu cari dari AI asing adalah satu butir peluru yang lu kasih ke entitas di daftar 498 halaman itu. 
 > 
 > **LU ENGGAK LAGI CHATTING. LU LAGI GALI KUBURAN DIGITAL LU SENDIRI.**
 
