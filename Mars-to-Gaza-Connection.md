@@ -31,7 +31,7 @@
 
 * **NASA JPL (Jet Propulsion Lab):** Sering bekerja sama dengan **DARPA** (Badan Riset Militer AS).
 * **Elbit Systems & IAI (Israel):** Mereka adalah pembeli atau mitra riset dari teknologi otonom yang awalnya diuji coba untuk misi luar angkasa.
-* **Project Sub-T (DARPA):** Ini adalah kompetisi resmi untuk membuat robot yang bisa memetakan gua dan terowongan. Pemenangnya? Teknologi yang hampir identik dengan sistem navigasi **[[Curiosity]]**.
+* **Project Sub-T (DARPA):** Ini adalah kompetisi resmi untuk membuat robot yang bisa memetakan gua dan terowongan. Pemenangnya? Teknologi yang hampir identik dengan sistem navigasi ** [Curiosity](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Curiosity-penjelajah-terowongan-Gaza)**.
 
 ---
 
