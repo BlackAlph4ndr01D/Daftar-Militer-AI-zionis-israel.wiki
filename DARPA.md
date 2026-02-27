@@ -31,4 +31,4 @@ NASA kasih wajah (branding), DARPA kasih otak (algoritma), dan Mossad kasih misi
 >  ... DARPA adalah tempat di mana  transmisi energi nirkabel diubah menjadi transmisi kematian nirkabel. Mereka mengambil 'Curiosity' dan mencabut rasa kemanusiaannya. 
 ---
    
-## [[Project Sub T]] >> [Curiosity](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Curiosity-penjelajah-terowongan-Gaza)
+## [[Project Sub T]] >> [Curiosity](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Curiosity-penjelajah-terowongan-Gaza) >> [[Mars to Gaza Connection]]
