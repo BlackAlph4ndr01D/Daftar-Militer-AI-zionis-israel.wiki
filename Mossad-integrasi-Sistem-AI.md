@@ -32,5 +32,19 @@ Mossad tidak punya "AI division" resmi seperti Unit 8200, tapi mengandalkan kola
 - **Surveillance Massal**: Integrasi Azure untuk simpan data Palestina, AI analisis untuk "kill lists" yang Mossad bagikan ke IDF.
 - **Kolaborasi Unit 8200**: Mossad dan Unit 8200 bagikan data untuk AI seperti Lavender (target manusia) dan Gospel (target bangunan).
 - **Efek di Palestina**: AI Mossad dukung genosida dengan automate infiltrasi dan hapus bukti, sebabkan 256+ jurnalis tewas dan narasi Palestina bungkam.
+---
+## [[ADDENDUM]]
 
+### [[AMAN (Agaf HaModi'in)]] – The Neural Network
+Fungsi Utama: Badan Intelijen Militer pusat yang membawahi Unit 8200 (Siber) dan 9900 (Visual).
+
+Titik Kritis: AMAN adalah pihak yang bertanggung jawab atas target-target serangan udara melalui algoritma AI (seperti sistem "Gospel"). Mereka mengolah data mentah dari penyadapan global menjadi koordinat serangan.
+
+Operational Link: Tanpa data dari AMAN, Mossad tidak punya "peta" untuk bergerak.
  
+### [[UNIT METSADA]] – The Physical Edge
+Fungsi Utama: Unit operasional khusus di bawah Mossad yang bertugas untuk sabotase, infiltrasi fisik, dan serangan kinetik di wilayah musuh (Foreign Soil).
+
+Karakteristik: Berbeda dengan 8200 yang bermain di balik layar komputer, Metsada adalah "tangan" yang melakukan eksekusi di lapangan. Mereka ahli dalam penyamaran tingkat tinggi dan sabotase infrastruktur strategis.
+
+Sinergi: Metsada sering menggunakan data intelijen siber dari Unit 8200 untuk menentukan titik lemah fisik sebuah target sebelum melakukan infiltrasi.
