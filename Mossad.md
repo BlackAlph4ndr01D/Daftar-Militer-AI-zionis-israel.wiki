@@ -1,8 +1,8 @@
 ##  Mossad: Institut untuk Intelijen dan Operasi Khusus Israel  
 
- [[AMAN (Agaf HaModi'in)]] - Raksasa di Balik Layar
+ [[AMAN (Agaf HaModi'in)]] - Raksasa di Balik Layar Ini bukan Mossad, tapi sering dianggap Mossad oleh orang awam. AMAN adalah intelijen militer (IDF) dan mereka punya unit-punit spesialis yang  di dunia siber   
 
-Ini bukan Mossad, tapi sering dianggap Mossad oleh orang awam. AMAN adalah intelijen militer (IDF) dan mereka punya unit-punit spesialis yang paling ngeri di dunia siber  
+
 ---
 - Mossad (Institut untuk Intelijen dan Operasi Khusus) adalah agensi intelijen nasional Israel yang bertanggung jawab atas pengumpulan intelijen, operasi rahasia, dan kontra-terorisme di luar wilayah yang dijajah zionist israel . 
 
