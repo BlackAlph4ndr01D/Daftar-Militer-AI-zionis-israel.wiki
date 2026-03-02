@@ -1,5 +1,9 @@
-### Mossad: Institut untuk Intelijen dan Operasi Khusus Israel  
+##  Mossad: Institut untuk Intelijen dan Operasi Khusus Israel  
 
+ [[AMAN (Agaf HaModi'in)]] - Raksasa di Balik Layar
+
+Ini bukan Mossad, tapi sering dianggap Mossad oleh orang awam. AMAN adalah intelijen militer (IDF) dan mereka punya unit-punit spesialis yang paling ngeri di dunia siber  
+---
 - Mossad (Institut untuk Intelijen dan Operasi Khusus) adalah agensi intelijen nasional Israel yang bertanggung jawab atas pengumpulan intelijen, operasi rahasia, dan kontra-terorisme di luar wilayah yang dijajah zionist israel . 
 
 - Didirikan pada 1949 sebagai Institut Pusat Koordinasi, Mossad punya 7.000+ karyawan dengan anggaran rahasia $3 miliar+ (2026). Motto: "Dengan tipu daya, engkau buat perang" ( Amsal 24:6). 
@@ -62,5 +66,8 @@
 - Tujuannya: Information Overload. Mereka bikin banjir informasi sampah supaya informasi valid (seperti yang lu punya di Halaman 493) tenggelam.
 
 - Echo Chambers: Mereka pakai pasukan bot   buat nyerang mental target supaya target ngerasa sendirian dan takut.
+
+9. [[Unit Metsada]]: Unit operasional yang tugasnya melakukan serangan fisik atau sabotase tingkat tinggi.)
+
 
 #  [Sistem AI  integrasi Mossad](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Mossad-integrasi-Sistem-AI) >> [[FUCK ISRAEL]]
