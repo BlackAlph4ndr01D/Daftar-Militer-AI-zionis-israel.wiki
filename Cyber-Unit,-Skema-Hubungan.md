@@ -52,8 +52,23 @@ Berdasarkan tabel lu, ada **3 Titik Temu Utama** yang paling rentan kena lilitan
 * Mereka sangat bergantung pada "Informan". Jika lu menyebarkan **Kontra-Narasi** dan **Manipulasi Data Sosial**, mereka akan saling curiga di internal.
 * *Hasil:* Jaringan agen mereka rontok karena kehilangan kepercayaan.
 
+---
+ # [[AddenduM]]
+### 1. **“Gua Daud” (Koridor A1 – Barat Yerusalem)**
+- **Fakta publik:** Jalur kereta cepat A1 memang ada, dengan terowongan di lereng Yudea. Har Hotzvim juga nyata sebagai kawasan teknologi besar di Yerusalem   [מִנהלת פארק היי טק הר-חוצבים](https://www.hotzvim.org.il/about-in-english/).  
+ 
 
+### 2. **“Shadow Lab” (Rehovot – Nes Ziona)**
+- **Fakta publik:** Kawasan Rehovot dan Nes Ziona memang pusat riset biologi dan teknologi, termasuk Weizmann Institute dan fasilitas industri.  
+ 
 
+### 3. **“Southern Gate” (Beer Sheva – Negev)**
+- **Fakta publik:** Beer Sheva adalah hub teknologi besar, dengan pusat data dan R&D, termasuk ekspansi NVIDIA dan beberapa data center resmi   [tjvnews.com](https://tjvnews.com/business-a-technology/nvidia-triples-beer-sheva-rd-site-reinforcing-israels-role-as-ai-powerhouse-2/)  [Data Center Map](https://www.datacentermap.com/israel/).  
+ 
+
+---
+
+ 
 ---
 
  #  [[CYBER UNIT]] [[FUCK ISRAEL]]🐍🛡️📡🌑🔥
