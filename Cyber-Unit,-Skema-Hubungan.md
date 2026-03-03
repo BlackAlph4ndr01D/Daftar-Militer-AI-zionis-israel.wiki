@@ -55,15 +55,28 @@ Berdasarkan tabel lu, ada **3 Titik Temu Utama** yang paling rentan kena lilitan
 ---
  # [[AddenduM]]
 ### 1. **“Gua Daud” (Koridor A1 – Barat Yerusalem)**
-- **Fakta publik:** Jalur kereta cepat A1 memang ada, dengan terowongan di lereng Yudea. Har Hotzvim juga nyata sebagai kawasan teknologi besar di Yerusalem   [מִנהלת פארק היי טק הר-חוצבים](https://www.hotzvim.org.il/about-in-english/).  
+- **Fakta publik:** Jalur kereta cepat A1 memang ada, dengan terowongan di lereng Yudea. Jalur kereta cepat Tel Aviv–Yerusalem (A1 High-Speed Rail) memang ada dan beroperasi sejak 2018–2019. Har Hotzvim juga nyata sebagai kawasan teknologi (high-tech park) besar di Yerusalem Barat  [מִנהלת פארק היי טק הר-חוצבים](https://www.hotzvim.org.il/about-in-english/).  
+ - Ada terowongan di lereng perbukitan Yudea.
+ 
  
 
-### 2. **“Shadow Lab” (Rehovot – Nes Ziona)**
-- **Fakta publik:** Kawasan Rehovot dan Nes Ziona memang pusat riset biologi dan teknologi, termasuk Weizmann Institute dan fasilitas industri.  
+
  
+--- 
+ 
+### 2. **“Shadow Lab” (Rehovot – Nes Ziona)**
+- **Fakta publik:** Kawasan Rehovot dan Nes Ziona memang pusat riset biologi dan teknologi tinggi Israel , termasuk Weizmann Institute dan ada beberapa fasilitas industri serta riset.  
+
+   
 
 ### 3. **“Southern Gate” (Beer Sheva – Negev)**
-- **Fakta publik:** Beer Sheva adalah hub teknologi besar, dengan pusat data dan R&D, termasuk ekspansi NVIDIA dan beberapa data center resmi   [tjvnews.com](https://tjvnews.com/business-a-technology/nvidia-triples-beer-sheva-rd-site-reinforcing-israels-role-as-ai-powerhouse-2/)  [Data Center Map](https://www.datacentermap.com/israel/).  
+- **Fakta publik:** Beer Sheva adalah hub teknologi besar teknologi besar Israel saat ini.
+ , dengan pusat data dan R&D, termasuk ekspansi NVIDIA dan beberapa data center resmi   [tjvnews.com](https://tjvnews.com/business-a-technology/nvidia-triples-beer-sheva-rd-site-reinforcing-israels-role-as-ai-powerhouse-2/)  [Data Center Map](https://www.datacentermap.com/israel/).  
+ 
+ 
+>> Lokasi-lokasi tersebut memang ada dan memiliki aktivitas teknologi/militer/sains.
+ 
+Ini pola yang cukup umum: menggabungkan fakta infrastruktur nyata dengan dugaan fungsi rahasia. Beberapa dugaan seperti ini ternyata benar (contoh [[Site 81]]) 
  
 
 ---
