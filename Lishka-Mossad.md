@@ -30,6 +30,10 @@ Karena Lishka adalah **otak operasional** Mossad.
 Unit 8200 dan Unit 81 menyediakan teknologinya, tapi **Lishka** yang memutuskan kapan, di mana, dan terhadap siapa teknologi itu digunakan.
 
   “Lishka Mossad”, yang dimaksud biasanya adalah **biro operasional rahasia** yang mengendalikan eksekusi lapangan — termasuk penggunaan AI untuk genosida di Gaza dan operasi pencaplokan di Tepi Barat.
+---
+Unit 'L' (Mossad’s Cyber Division)
 
+Ini adalah unit elit Mossad yang tugasnya khusus infiltrasi siber global.
+---
   # [[Mossad]]
  
