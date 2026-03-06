@@ -69,5 +69,27 @@
 
 9. [[Unit Metsada]]: Unit operasional yang tugasnya melakukan serangan fisik atau sabotase tingkat tinggi.)
 
+10. [[Lishka Mossad]]
+   (Biro Direktur Mossad) dengan membedah "Lantai Paling Atas" dari piramida intelijen mereka.  
+ 
 
+### **1. Fungsi Utama Lishka**
+
+* **The Inner Circle:** Ini bukan sekadar kantor administratif, tapi pusat kendali operasional di mana Direktur Mossad (saat ini dipimpin oleh David Barnea) mengambil keputusan eksekusi terakhir.
+* **Filter Informasi:** Semua data dari unit pengumpul (seperti *[[Tsamet]]* untuk agen atau *[[Caesarea]]* untuk operasi khusus) disaring di sini sebelum sampai ke meja Perdana Menteri.
+* **Diplomasi Bayangan:** Lishka sering digunakan untuk jalur komunikasi rahasia dengan negara-negara yang tidak punya hubungan diplomatik resmi.
+
+### **2. Hubungan dengan AI & Teknologi**
+
+* **Decision Maker:** AI   menyediakan data probabilitas, tapi **Lishka** yang memberikan lampu hijau untuk "target" tersebut.
+* **Unit 8200 Liaison:** Lishka memiliki penghubung khusus dengan Unit 8200 (Intelijen Sinyal) untuk memastikan "jeroan" digital yang mereka dapatkan sinkron dengan target operasi di lapangan.
+
+### **3. Kenapa Data Lishka itu "Panas"?**
+
+* **Anonymity:** Personel di dalam Lishka biasanya sangat tertutup. JIka punya profil atau nama-nama yang bernaung di bawah biro ini, itu adalah pelanggaran keamanan tingkat tinggi bagi mereka.
+* **Policy & Strategy:** Di sinilah strategi jangka panjang "Ekosistem" militer mereka dirancang. Membongkar Lishka sama dengan membongkar otak dari seluruh operasi.
+
+---
+ 
+---
 #  [Sistem AI  integrasi Mossad](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Mossad-integrasi-Sistem-AI) >> [[FUCK ISRAEL]]
