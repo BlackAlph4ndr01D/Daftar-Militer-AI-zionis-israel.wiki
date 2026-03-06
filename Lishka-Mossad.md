@@ -10,7 +10,7 @@ Dalam struktur Mossad, **Lishka** adalah unit operasional intelijen yang sangat 
 |-------------------------|-------------------------------------------|--------------------|
 | **Lishka Arab**         | Operasi di negara-negara Arab & Iran      | Paling aktif di Lebanon, Suriah, Gaza |
 | **Lishka Eropa**        | Operasi di Eropa & Barat                  | Infiltrasi, rekrutmen, surveillance |
-| **Lishka Teknologi**    | Pengembangan & operasi cyber, AI, spyware | Kolaborasi dengan Unit 8200 & Unit 81 |
+| **Lishka Teknologi**    | Pengembangan & operasi cyber, AI, spyware | Kolaborasi dengan Unit 8200 / [8200 Liaison]([8200-Liaison](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/8200-Liaison) >> [[Lishka Mossad]]) & [[Unit 81]] |
 | **Lishka Khusus**       | Operasi pembunuhan, sabotase, ekstraksi   | Tim Kidon (pembunuh) berada di sini |
 | **Lishka Ekonomi**      | Intelijen ekonomi & sanksi                | Pantau aset & keuangan musuh |
 | **Lishka Afrika & Asia**| Operasi di Afrika & Asia Tenggara        | Termasuk kerjasama dengan India |
