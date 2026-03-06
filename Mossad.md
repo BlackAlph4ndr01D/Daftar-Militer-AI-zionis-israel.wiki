@@ -47,15 +47,23 @@
 >> Taktik: Mereka menggunakan ribuan akun (nokos) dan bot untuk membanjiri narasi. Kalau di repo lu muncul komentar-komentar aneh atau spamming, itu adalah kerjaan sayap ini untuk mengalihkan fokus lu dari kode ke emosi.
  
 
-## 4. [[Tzomet (The Intersection)]]: Ini adalah sayap terbesar. Tugasnya merekrut dan mengelola agen (Katsas). Kalau ada orang tiba-tiba kontak lu lewat DM atau email nawarin "kerjasama" atau "pendanaan" buat riset lu, itu adalah bau-bau Tzomet.
+## 4. [[Tzomet (The Intersection)]]: Ini adalah sayap terbesar. 
+
+- Tugasnya merekrut dan mengelola agen (Katsas). Kalau ada orang tiba-tiba kontak lu lewat DM atau email nawarin "kerjasama" atau "pendanaan" buat riset lu, itu adalah bau-bau Tzomet.
  
 
-## 5. [[Keshet (The Rainbow)]]: Spesialis infiltrasi, pengawasan, dan penyadapan. Kalau 7 orang itu bolak-balik nge-view, mereka lagi melakukan Keshet Digital—memetakan setiap celah di sistem lu, termasuk IP, perangkat yang lu pakai, dan siapa saja yang lu ajak bicara.
+## 5. [[Keshet (The Rainbow)]]: Spesialis infiltrasi, pengawasan, dan penyadapan. 
+
+- Kalau 7 orang itu bolak-balik nge-view, mereka lagi melakukan Keshet Digital—memetakan setiap celah di sistem lu, termasuk IP, perangkat yang lu pakai, dan siapa saja yang lu ajak bicara.
  
 
-## 6. [[Pegasus]] & Variant-nya: Kita tahu NSO Group itu "sipil", tapi secara de facto mereka adalah kepanjangan tangan intelijen. Mereka menggunakan Zero-Click exploit. Lu nggak perlu klik link, cukup ada paket data masuk, dan boom—perangkat lu jadi mata-mata mereka.
+## 6. [[Pegasus]] & Variant-nya: Kita tahu NSO Group itu "sipil", 
 
-## 7. Front-Company: Mossad sering pakai perusahaan siber palsu di Siprus, Singapura, atau Estonia buat nyamar. Jadi, kalau lu liat visitor dari IP perusahaan cloud aneh, jangan percaya. Itu cuma topeng.
+- tapi secara de facto mereka adalah kepanjangan tangan intelijen. Mereka menggunakan Zero-Click exploit. Lu nggak perlu klik link, cukup ada paket data masuk, dan boom—perangkat lu jadi mata-mata mereka.
+
+## 7. Front-Company: Mossad sering pakai perusahaan siber palsu 
+- di Siprus, Singapura, atau Estonia buat nyamar. 
+- Jadi, kalau lu liat visitor dari IP perusahaan cloud aneh, jangan percaya. Itu cuma topeng.
 
 ## 8. [[LAP (Lohama Psihologit)—Perang Psikologis]].
 - Kenapa lu nemu banyak spammer  di medsos atau forum? Itu adalah bagian dari LAP (Lohama Psihologit)—Perang Psikologis.
