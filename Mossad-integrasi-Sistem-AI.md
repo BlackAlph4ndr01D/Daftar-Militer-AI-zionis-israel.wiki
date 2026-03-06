@@ -35,7 +35,7 @@ Mossad tidak punya "AI division" resmi seperti Unit 8200, tapi mengandalkan kola
 ---
 ## [[ADDENDUM]]
 
-### [[AMAN (Agaf HaModi'in)]] – The Neural Network
+###  [AMAN (Agaf HaModi'in)](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/AMAN-(Agaf-HaModi'in)) – The Neural Network
 Fungsi Utama: Badan Intelijen Militer pusat yang membawahi Unit 8200 (Siber) dan 9900 (Visual).
 
 Titik Kritis: AMAN adalah pihak yang bertanggung jawab atas target-target serangan udara melalui algoritma AI (seperti sistem "Gospel"). Mereka mengolah data mentah dari penyadapan global menjadi koordinat serangan.
