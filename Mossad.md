@@ -76,7 +76,7 @@
 ### **1. Fungsi Utama Lishka**
 
 * **The Inner Circle:** Ini bukan sekadar kantor administratif, tapi pusat kendali operasional di mana Direktur Mossad (saat ini dipimpin oleh David Barnea) mengambil keputusan eksekusi terakhir.
-* **Filter Informasi:** Semua data dari unit pengumpul (seperti *[[Tsamet]]* untuk agen atau *[[Caesarea]]* untuk operasi khusus) disaring di sini sebelum sampai ke meja Perdana Menteri.
+* **Filter Informasi:** Semua data dari unit pengumpul (seperti *[[Tsamet]]* untuk agen atau * [Caesarea](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Caesarea-(Operasi-Khusus-Siber-Field))* untuk operasi khusus) disaring di sini sebelum sampai ke meja Perdana Menteri.
 * **Diplomasi Bayangan:** Lishka sering digunakan untuk jalur komunikasi rahasia dengan negara-negara yang tidak punya hubungan diplomatik resmi.
 
 ### **2. Hubungan dengan AI & Teknologi**
