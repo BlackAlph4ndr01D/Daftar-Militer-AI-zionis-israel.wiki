@@ -1,12 +1,12 @@
-Team Jorge atau Mossad-linked groups)
+## Team Jorge atau Mossad-linked groups) 
 * Analisis mengenai Team Jorge membawa kita ke bagian paling gelap dari industri manipulasi opini publik global. Jika Unit 8200 adalah "universitas"-nya, maka Team Jorge adalah "tentara bayaran" yang menjual keahlian intelijen tersebut kepada siapa pun yang mampu membayar untuk menghancurkan demokrasi atau memanipulasi narasi.
  
 
 Poin Kritis: Masalah terbesarnya bukan hanya kebohongan yang mereka sebar, tapi bagaimana mereka merusak kepercayaan masyarakat global terhadap informasi apa pun. Jika semua orang ragu akan kebenaran, maka pihak yang memiliki kekuatan militer paling besarlah yang akan menang.
 ---
-Team Jorge adalah tim kontraktor swasta Israel yang dipimpin oleh Tal Hanan (mantan anggota pasukan khusus Israel), yang terungkap pada Februari 2023 oleh investigasi Forbidden Stories dan The Guardian. Tim ini terlibat dalam operasi disinformasi, hacking, sabotase, dan manipulasi pemilu di lebih dari 30 negara, menggunakan bot, akun palsu, dan tool seperti AIMS (Advanced Impact Media Solutions) untuk menyebarkan berita palsu dan memengaruhi opini publik.
+Team Jorge adalah tim kontraktor swasta Israel yang dipimpin oleh [Tal Hanan](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Tal-Hanan)  (mantan anggota pasukan khusus Israel), yang terungkap pada Februari 2023 oleh investigasi Forbidden Stories dan The Guardian. Tim ini terlibat dalam operasi disinformasi, hacking, sabotase, dan manipulasi pemilu di lebih dari 30 negara, menggunakan bot, akun palsu, dan tool seperti AIMS (Advanced Impact Media Solutions) untuk menyebarkan berita palsu dan memengaruhi opini publik.
 
-### Hubungan dengan Mossad
+###  [Hubungan Team Jorge dengan Mossad](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Team-Jorge-dengan-Mossad)
 Tidak ada bukti langsung bahwa Team Jorge adalah bagian resmi Mossad (agen intelijen luar negeri Israel). Namun, ada link tidak langsung melalui:
 - **Background Personil**: Tal Hanan dan anggota tim memiliki latar belakang militer/intelijen Israel, termasuk hubungan dengan Unit 8200 (unit siber IDF) dan mantan agen Mossad. Hanan sendiri mengklaim koneksi dengan agensi intelijen Israel dalam pitch undercover.
 - **Operasi Selaras**: Aktivitas Team Jorge (hacking, disinformasi) mirip dengan operasi Mossad, seperti campur tangan pemilu atau sabotase terhadap musuh Israel (e.g., Iran). Laporan Haaretz menunjukkan banyak kontraktor Israel seperti ini punya ikatan tidak resmi dengan Mossad untuk "deniable operations" (operasi yang bisa disangkal).
