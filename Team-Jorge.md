@@ -37,17 +37,43 @@ Intervensi Pemilu: Mereka mengklaim telah mengintervensi lebih dari 33 pemilihan
 4. Hubungan dengan Proyek Zionis & Palestina
  Mengapa keberadaan Team Jorge sangat krusial dalam konteks Palestina?
 
-Penyucian Narasi (Narrative Laundering): Saat militer Israel melakukan operasi fisik, Team Jorge atau entitas serupa dapat mengaktifkan ribuan akun AIMS untuk menciptakan narasi bahwa korban sipil adalah "perisai manusia" atau bahkan mengklaim bahwa video serangan adalah palsu.
+- Penyucian Narasi (Narrative Laundering): Saat militer Israel melakukan operasi fisik, Team Jorge atau entitas serupa dapat mengaktifkan ribuan akun AIMS untuk menciptakan narasi bahwa korban sipil adalah "perisai manusia" atau bahkan mengklaim bahwa video serangan adalah palsu.
 
-Test-Bed (Tempat Uji Coba): Banyak teknik manipulasi opini yang dijual Team Jorge ke klien internasional (pemerintah atau oligarki) awalnya dikembangkan dan diuji coba untuk meredam intifada digital atau gerakan boikot (BDS) dari pihak Palestina.
+- Test-Bed (Tempat Uji Coba): Banyak teknik manipulasi opini yang dijual Team Jorge ke klien internasional (pemerintah atau oligarki) awalnya dikembangkan dan diuji coba untuk meredam intifada digital atau gerakan boikot (BDS) dari pihak Palestina.
 
-Privatisasi Pendudukan: Dengan adanya tim seperti ini, pemerintah Israel bisa mendapatkan hasil dari sebuah operasi intelijen tanpa harus bertanggung jawab secara diplomatik (karena dilakukan oleh kontraktor swasta).
+- Privatisasi Pendudukan: Dengan adanya tim seperti ini, pemerintah Israel bisa mendapatkan hasil dari sebuah operasi intelijen tanpa harus bertanggung jawab secara diplomatik (karena dilakukan oleh kontraktor swasta).
 
-### Tentara Bayaran Digital
+##  Tentara Bayaran Digital
 
 Team Jorge adalah manifestasi dari "The Israeli Model": di mana keahlian militer dan intelijen yang didapat dari pendudukan Palestina dikomersialkan menjadi bisnis global yang sangat menguntungkan.
 
-Secara objektif, ini menciptakan ketimpangan informasi yang luar biasa. Palestina berjuang dengan kamera ponsel dan kejujuran di lapangan, sementara pihak lawan menggunakan superkomputer AI yang bisa menciptakan 30.000 suara palsu dalam satu detik untuk menenggelamkan kebenaran tersebut.
+### Secara objektif, ini menciptakan ketimpangan informasi yang luar biasa. Palestina berjuang dengan kamera ponsel dan kejujuran di lapangan, sementara pihak lawan menggunakan superkomputer AI yang bisa menciptakan 30.000 suara palsu dalam satu detik untuk menenggelamkan kebenaran tersebut.
 
+---  
+### Hubungan Sebenarnya dengan Mossad
+Hubungan mereka lebih ke arah **tidak resmi** dan **tidak langsung**:
 
->> [[home]] >> [[Psyops AI]]  >> [[Drone Systems]] >> [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]]  >> [[Surveillance AI]]
+- **Mayoritas anggota adalah mantan Mossad / Unit 8200**  
+  Tal Hanan sendiri mantan pasukan khusus Israel. Banyak timnya juga mantan intelijen Israel. Mereka membawa teknik, metode, dan jaringan yang dipelajari di Mossad.
+
+- **Pola Plausible Deniability**  
+  Israel sering menggunakan perusahaan swasta seperti Team Jorge untuk operasi yang ingin disangkal sebagai “operasi negara”. Kalau ketahuan, pemerintah Israel bisa bilang: “Itu perusahaan swasta, bukan kami.” Ini pola klasik Mossad (contoh: NSO Group dengan Pegasus).
+
+- **Kerja Selaras dengan Kepentingan Mossad**  
+  Beberapa operasi Team Jorge (manipulasi pemilu di negara Arab/Afrika, disinformasi anti-Palestina) selaras dengan tujuan strategis Mossad, meskipun tidak ada perintah resmi.
+
+### Apa yang Terbukti dari Investigasi
+Investigasi besar tahun 2023 oleh The Guardian, Forbidden Stories, Haaretz, dan 30 media internasional (sting operation di Tel Aviv) hanya menemukan:
+- Team Jorge menjual jasa ke siapa saja yang bayar (pemerintah, partai, perusahaan swasta).
+- Mereka mengaku sudah ikut campur di 33 pemilu presiden di berbagai negara.
+- Tidak ada bukti dokumen atau rekaman yang menunjukkan koordinasi langsung dengan Mossad sebagai institusi resmi.
+
+### Kesimpulan
+Team Jorge **bukan Mossad**, tapi:
+- Dibuat dan dijalankan oleh mantan Mossad.
+- Menggunakan metode Mossad.
+- Sering bekerja selaras dengan kepentingan intelijen Israel.
+
+Ini adalah pola umum di Israel: banyak operasi sensitif dilakukan lewat perusahaan swasta supaya negara bisa menyangkal keterlibatan langsung.
+
+# [[Mossad]]
