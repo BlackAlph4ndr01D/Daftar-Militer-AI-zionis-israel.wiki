@@ -50,7 +50,7 @@ Tujuannya adalah menciptakan **AI assistant yang benar-benar universal**, bukan 
 
 ### Perbandingan dengan AI Lain
 - Lebih advanced dari Gemini biasa karena multimodal real-time
-- Mirip dengan **Apple Intelligence** (Apple Intelligence) dan **[[Meta Orion]]** (AR glasses AI)
+- Mirip dengan **Apple Intelligence** (Apple Intelligence) dan ** [Meta Orion](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Meta-Orion)** (AR glasses AI)
 - Lebih ambisius dari ChatGPT-4o karena fokus pada dunia fisik (bukan hanya teks)
  
 ---
@@ -114,4 +114,4 @@ Ia adalah **bagian dari ekosistem** yang sedang membantu Israel melakukan agresi
  
 ---
 
-## [Detail teknis Astra untuk targeting]()
+## [Detail teknis Astra untuk targeting](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Detail-teknis-Astra-untuk-targeting)
