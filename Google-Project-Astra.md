@@ -1,5 +1,30 @@
 ✅ **Google Project Astra** adalah proyek AI ambisius dari Google yang diumumkan pada Google I/O 2024.
+---
+### Comparison Table: Project Astra vs Project Nimbus vs Lavender
 
+| Aspect                        | Project Astra (Google DeepMind)                                      | Project Nimbus (Google + Amazon)                                      | Lavender (IDF / Unit 8200)                                           |
+|-------------------------------|----------------------------------------------------------------------|-----------------------------------------------------------------------|----------------------------------------------------------------------|
+| **Entity Type**               | Multimodal AI Agent (consumer/enterprise prototype)                  | Military Cloud Infrastructure Contract ($1.2 billion)                 | AI Targeting System (kill-list generator)                            |
+| **Developer**                 | Google DeepMind                                                      | Google Cloud + Amazon Web Services (AWS)                              | Unit 8200 + IDF Intelligence Corps                                   |
+| **Main Purpose**              | Universal AI assistant that sees, hears, remembers, and acts in real-time | Provide cloud computing, AI, and data storage for Israeli military    | Automatically generate human targets for assassination               |
+| **Core Technology**           | Gemini 2.5 Pro (multimodal transformer)                              | Google Cloud + AWS infrastructure (Ironwood TPUs)                     | Custom machine learning model trained on Palestinian data            |
+| **Key Capabilities**          | Real-time video analysis, facial recognition, long-term memory (10+ min video), agentic actions, AR overlay | Massive data storage, AI training, real-time processing for IDF systems | Pattern-of-life analysis, risk scoring, target recommendation (37,000+ targets) |
+| **Real-Time Vision**          | Yes (live camera feed <300 ms latency)                               | Supports real-time processing for drones & surveillance               | Limited (mostly static data from social media & sensors)             |
+| **Memory & Context**          | Short-term (10 min video) + long-term cross-device memory            | Unlimited cloud storage for historical data                           | Limited to training data (no real-time memory of individuals)        |
+| **Action-Taking**             | Can control apps, send commands, give AR instructions                | Backend infrastructure only (no direct action)                        | Recommends targets; humans must approve (Pillar of Fire)             |
+| **Direct Targeting Role**     | Not officially used for targeting (but technically capable)          | Provides cloud backbone for all IDF AI systems                        | Primary targeting engine (generates kill lists)                      |
+| **Connection to Palestine**   | Potential future use via Nimbus (real-time drone & glasses targeting)| Core cloud for Lavender, Gospel, Wolf Pack, and all IDF AI            | Used daily in Gaza for 37,000+ human targets (2023-2025)             |
+| **Integration**               | Can connect to Nimbus cloud for military adaptation                  | Backbone for Lavender, Gospel, Red Wolf, Pillar of Fire               | Runs on Nimbus cloud; integrates with Gospel & Wolf Pack             |
+| **Exposure / Controversy**    | Criticized by Google workers (No Tech for Apartheid)                 | $1.2B contract protested as "complicit in genocide"                   | Exposed by +972 Magazine (2024): 90% civilian collateral             |
+| **Current Status (2026)**     | Still prototype / consumer version; military potential high          | Fully operational for IDF since 2023                                  | Actively used; partially scaled back after scandals                  |
+| **Risk Level for Palestine**  | High (future real-time targeting via glasses/drone)                  | Extremely High (enables all other systems)                            | Extremely High (already caused mass civilian targeting)              |
+
+**References**  
+- Project Astra: Google I/O 2024 & DeepMind technical papers  
+- Project Nimbus: Google internal documents & No Tech for Apartheid reports (2023-2025)  
+- Lavender: +972 Magazine investigation (April 2024)  
+ 
+---
 ### Apa itu Project Astra?
 Project Astra adalah **AI agent universal multimodal** yang dirancang sebagai asisten AI masa depan yang bisa:
 - Melihat apa yang Anda lihat (melalui kamera ponsel)
