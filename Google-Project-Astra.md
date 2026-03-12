@@ -43,3 +43,50 @@ Google Project Astra: [[Q.ai]] bukan cuma kacamata biasa. Dia punya "mata" yang 
 | **Contoh Penggunaan**   | - Menemukan kunci yang lupa ditaruh (koordinat tepat) <br> - Analisa perilaku (“Kenapa orang itu lari?”) |
 | **Hardware Terkait**    | Kacamata **Android XR** (kolaborasi Google × Samsung × Gentle Monster)   |
 | **Kaitan Strategis**    | Menjadi lapisan sensorik universal: input multimodal untuk ekosistem AI  |
+
+---
+## **Hubungan Project Astra dengan Palestina**
+
+Di balik tampilan “asisten masa depan yang keren”, ada hubungan langsung dan berbahaya dengan agresi militer zionist Israel di Palestina.
+
+###  Hubungan Langsung dengan Palestina: Project Nimbus
+ 
+
+>> Google (bersama Amazon) punya kontrak **Project Nimbus** senilai **$1,2 miliar** dengan pemerintah Israel dan Kementerian Pertahanan Israel (IDF).
+
+- Nimbus adalah cloud AI utama yang dipakai IDF.
+- Astra dibangun di atas infrastruktur **Gemini + Google Cloud** yang sama dengan Nimbus.
+- Artinya: teknologi yang sama yang membuat Astra bisa “melihat dunia nyata” melalui kamera ponsel, sedang digunakan IDF untuk:
+  - Analisis video drone real-time
+  - Pengenalan wajah massal (mirip Corsight)
+  - Targeting otomatis (Lavender-style)
+  - Pengawasan di Gaza dan Tepi Barat
+---
+###   Potensi Penggunaan Militer di Palestina
+Meskipun Astra belum secara resmi diumumkan dipakai IDF, para ahli dan aktivis (termasuk No Tech for Apartheid) sudah memperingatkan:
+
+- Astra bisa jadi “mata” baru untuk **Gospel** dan **Lavender** → AI bisa scan video live dari drone atau ponsel tentara, lalu langsung kasih rekomendasi target.
+- Kemampuan “mengingat konteks” (memory) sangat cocok untuk **Wolf Pack** dan **Pillar of Fire** → ingat wajah, rumah, dan pola hidup warga Palestina.
+- Real-time vision + action → bisa dipakai untuk koordinasi serangan otomatis (mirip Fire Weaver atau The Alchemist).
+
+Dengan kata lain: Astra adalah **versi consumer** dari teknologi yang sedang dipakai untuk genosida di Gaza.
+
+### 4. Kritik Keras dari Aktivis
+- Google karyawan sendiri (2024–2025) protes keras karena Nimbus dipakai untuk “AI genocide”.
+- Amnesty International & Human Rights Watch sebut Google “complicit in war crimes” karena menyediakan cloud dan AI untuk IDF.
+- Di Palestina, Astra-type technology (multimodal AI) sudah digunakan untuk:
+  - Pengawasan massal di checkpoint Tepi Barat
+  - Analisis video dari drone di Gaza
+  - Prediksi lokasi “target” (termasuk rumah sipil)
+
+###   Hubungan dengan Anaconda Protocol (Konsep penyusun Daftar miilter AI zionist )
+- **Phase 2 (Dependency Coil)**: IDF semakin ketergantungan pada Google Cloud + Gemini (Nimbus) → tanpa Google, sistem targeting mereka lumpuh.
+- **Phase 3 (Operational Suffocation)**: Operator IDF hanya validasi output dari AI Google → human-as-signature.
+- **Phase 4 (Cognitive Asphyxiation)**: Astra bisa jadi “otak” baru yang membuat komandan IDF tidak bisa lagi berpikir tanpa AI Google.
+
+## Jadi Astra bukan sekadar “asisten pintar”.  
+Ia adalah **bagian dari ekosistem** yang sedang membantu Israel melakukan agresi militer dan genosida di Palestina.
+ 
+---
+
+## [Detail teknis Astra untuk targeting]()
