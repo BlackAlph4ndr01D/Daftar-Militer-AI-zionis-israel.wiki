@@ -72,3 +72,4 @@ Sinergi: Metsada sering menggunakan data intelijen siber dari Unit 8200 untuk me
 - Unit 8200: +972 Magazine, Haaretz, dan laporan eks-8200  
 - Caesarea/Kidon: Investigasi Guardian & buku “Rise and Kill First” (Bergman)  
  
+# [[MOSSAD]]
