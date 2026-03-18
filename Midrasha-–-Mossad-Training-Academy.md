@@ -76,3 +76,4 @@ Training duration is typically **2–3 years**, depending on specialization. The
 - Victor Ostrovsky – *By Way of Deception* (former katsa account)  
 - Various 8200/Mossad alumni interviews (Haaretz, +972 Magazine, 2020–2025)
  
+# [[MOSSAD]]
