@@ -2,6 +2,8 @@
 
 Mossad (Institut untuk Intelijen dan Operasi Khusus Israel) mengintegrasikan AI secara mendalam dalam operasi intelijen eksternal, terutama untuk pengumpulan data, prediksi ancaman, dan operasi rahasia. Integrasi ini bekerja sama erat dengan Unit 8200 (cyber intelligence) dan [[Unit 81]] (tech spesial), dengan dukungan cloud dari Microsoft Azure dan tools seperti Pegasus (NSO Group). 
 
+# Read this >> [NANOBOTS](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Nanobots)
+
 #### Sistem AI Utama yang Diintegrasikan Mossad
 Mossad tidak punya "AI division" resmi seperti Unit 8200, tapi mengandalkan kolaborasi dengan Unit 8200 dan perusahaan Israel untuk integrasi AI. Berikut sistem kunci:
 
