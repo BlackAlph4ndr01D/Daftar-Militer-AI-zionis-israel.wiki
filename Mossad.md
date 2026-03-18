@@ -73,7 +73,7 @@
 
 - Echo Chambers: Mereka pakai pasukan bot   buat nyerang mental target supaya target ngerasa sendirian dan takut.
 
-## 9. [[Unit Metsada]]: Unit operasional yang tugasnya melakukan serangan fisik atau sabotase tingkat tinggi.)
+## 9.  [Unit Metsada](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Metsada-Mossad): Unit operasional yang tugasnya melakukan serangan fisik atau sabotase tingkat tinggi.)
 
 ## 10. [[Lishka Mossad]]
    (Biro Direktur Mossad) dengan membedah "Lantai Paling Atas" dari piramida intelijen mereka.  
