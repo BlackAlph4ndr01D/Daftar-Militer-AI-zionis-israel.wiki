@@ -48,3 +48,27 @@ Fungsi Utama: Unit operasional khusus di bawah Mossad yang bertugas untuk sabota
 Karakteristik: Berbeda dengan 8200 yang bermain di balik layar komputer, Metsada adalah "tangan" yang melakukan eksekusi di lapangan. Mereka ahli dalam penyamaran tingkat tinggi dan sabotase infrastruktur strategis.
 
 Sinergi: Metsada sering menggunakan data intelijen siber dari Unit 8200 untuk menentukan titik lemah fisik sebuah target sebelum melakukan infiltrasi.
+---
+# Perbandingan Unit 'L' vs Unit 8200 vs Caesarea
+
+| Aspek                          | Unit 'L' (Mossad Cyber Division)                              | Unit 8200 (IDF SIGINT & Cyber)                                | Caesarea (Mossad Special Ops)                                 |
+|--------------------------------|---------------------------------------------------------------|---------------------------------------------------------------|---------------------------------------------------------------|
+| **Status Organisasi**          | Unit khusus di dalam Mossad (intelijen eksternal)             | Unit militer IDF (bawah AMAN – intelijen militer)             | Unit operasional khusus di dalam Mossad                       |
+| **Fokus Utama**                | Offensive cyber global (infiltrasi, eksploitasi, sabotage)    | SIGINT, cyber defense + offense, pengumpulan data massal      | Operasi fisik & hybrid (pembunuhan, sabotase, ekstraksi)      |
+| **Skala Operasi**              | Global, rahasia, non-attributable                             | Regional (Timur Tengah) + global SIGINT                       | Global, high-risk, sering fisik                               |
+| **Ukuran Personel (est.)**     | 300–500 (2026)                                                | 5.000–10.000 (termasuk cadangan)                              | Ratusan (elit, sangat kecil & tertutup)                       |
+| **Rekrutmen Utama**            | Eks-8200 + talenta cyber muda                                 | Wajib militer + rekrutmen khusus remaja gifted                | Eks-pasukan khusus IDF + pelatihan Mossad                     |
+| **Offensive Cyber**            | Sangat tinggi (malware custom, zero-day exploits)             | Tinggi (Stuxnet, Olympic Games, dll.)                         | Sedang (cyber sebagai pendukung operasi fisik)                |
+| **Defensive Cyber**            | Rendah (fokus offense)                                        | Sangat tinggi (lindungi Israel dari serangan siber)           | Rendah (tidak fokus cyber defense)                            |
+| **Hubungan dengan AI**         | Pengembang & operator tool AI cyber internal Mossad           | Pengembang AI intelijen (Lavender, Gospel, Wolf Pack, dll.)   | Pengguna akhir AI (untuk targeting & planning operasi)        |
+| **Contoh Operasi Terkenal**    | Infiltrasi jaringan Iran/Hezbollah, tool eksploitasi rahasia  | Stuxnet (2010), Operation Olympic Games, serangan cyber 2020-an | Pembunuhan ilmuwan nuklir Iran, operasi Hamas/Hezbollah       |
+| **Ekspor Teknologi**           | Tinggi (banyak eks-L ke NSO, Intellexa, Team Jorge)           | Sangat tinggi (eks-8200 mendirikan NSO, Cognyte, Cyabra, dll.)| Rendah (fokus operasional, bukan komersial)                   |
+| **Visibilitas Publik**         | Sangat rendah (hampir tidak ada leak nama)                    | Sedang (banyak eks-8200 jadi CEO startup cyber)               | Sangat rendah (Kidon bahkan tidak diakui resmi)               |
+| **Hubungan dengan Genosida Palestina** | Dukung infiltrasi digital untuk AI targeting Gaza/Tepi Barat  | Otak teknis AI Lavender/Gospel/Wolf Pack (targeting massal)  | Eksekusi fisik (assassination, sabotage) berdasarkan data AI  |
+| **Anaconda Phase Mapping**     | Phase 2–3 (dependency coil → operational suffocation)         | Phase 1–4 (grip → asphyxiation penuh)                         | Phase 3–4 (suffocation → cognitive asphyxiation)              |
+
+**Referensi Utama**  
+- Unit 'L': Bocoran internal Mossad & analisis cyber threat (2023–2025)  
+- Unit 8200: +972 Magazine, Haaretz, dan laporan eks-8200  
+- Caesarea/Kidon: Investigasi Guardian & buku “Rise and Kill First” (Bergman)  
+ 
