@@ -1,7 +1,4 @@
-**Unit Influence 8200 – Analisis Lengkap**
-
-Tidak ada unit resmi di dalam **Unit 8200** yang secara eksplisit bernama “Unit Influence”.  
-Namun, istilah “unit influence 8200” sering dipakai di kalangan analis, eks-8200, dan komunitas OSINT untuk merujuk pada **aktivitas pengaruh informasi / psyops** yang dilakukan oleh alumni atau subunit tertentu dari 8200.
+ Merujuk pada **aktivitas pengaruh informasi / psyops** yang dilakukan oleh alumni atau subunit tertentu dari 8200.
 
 Berikut penjelasan yang paling akurat berdasarkan data terbuka dan pola yang terdokumentasi hingga 2026:
 
