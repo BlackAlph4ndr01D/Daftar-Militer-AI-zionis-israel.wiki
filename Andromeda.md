@@ -1,4 +1,7 @@
-### Istilah "Andromeda" dalam ekosistem Meta (Facebook, Instagram, WhatsApp) merujuk pada sistem internal yang sangat spesifik dan teknis, bukan sebuah produk AI publik seperti ChatGPT. Dalam konteks Palestina, Andromeda sering disebut dalam laporan investigasi terkait moderasi konten dan penyensoran.
+#### Istilah "Andromeda" dalam ekosistem Meta (Facebook, Instagram, WhatsApp) merujuk pada sistem internal yang sangat spesifik dan teknis, bukan sebuah produk AI publik seperti ChatGPT. Dalam konteks Palestina, Andromeda sering disebut dalam laporan investigasi terkait moderasi konten dan penyensoran.
+
+***baca juga : [Kolaborasi Cyabra Morpheus  Andromeda](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Cyabra-Morpheus--dan-Andromeda)***
+
 
 Berikut adalah penjelasan detail, tajam, dan objektif mengenai hal tersebut:
 
