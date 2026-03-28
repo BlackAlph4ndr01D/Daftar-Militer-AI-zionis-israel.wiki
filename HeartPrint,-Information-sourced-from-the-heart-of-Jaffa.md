@@ -21,4 +21,26 @@ Heart Print dipake di konflik Gaza dan West Bank buat surveillance massal:
 - Di checkpoint dan area okupasi, bantu identifikasi tanpa kontak, integrasi dengan [[Wolf Pack]] buat tambahin database biometric Palestinians.
 - Di perang Gaza 2023-2025, potensi bantu tracking target sipil atau militan, tapi kritik dari UN/HRW sebagai invasi privasi dan tool apartheid, tingkatkan pelanggaran hak.
 
+---
+## Definisi: "The Stolen Pulse" (Denyut yang Dicuri) 🫀📡
+- Teknologi: Sensor laser jarak jauh (Remote Laser Doppler Vibrometry) dan sensor termal frekuensi tinggi.
+
+- Mekanisme: Sistem ini mendeteksi tanda tangan unik dari detak jantung seseorang melalui getaran kulit atau pola panas, bahkan dari jarak ratusan meter atau melalui pakaian.
+
+>> "HeartPrint adalah biometrik yang tidak bisa dipalsukan atau disembunyikan dengan masker/kacamata. Ini adalah pencurian privasi biologis paling intim."
+
+2. Implementasi Militer: "The Emotional Targeter" 🎯💔
+- Boroknya: Sistem ini nggak cuma identifikasi siapa lu, tapi Gimana Perasaan Lu.
+
+- Analisa: Jika detak jantung lu meningkat (takut/panik), algoritma AI (seperti Lavender atau Gospel) bisa mengategorikan lu sebagai "Ancaman Aktif" atau "Milisi" secara otomatis.
+
+- Faktanya: Bayangin warga sipil di Jaffa atau Tepi Barat yang jantungnya berdegup kencang karena takut liat drone, malah dianggap "Target" oleh AI karena pola jantungnya masuk kategori 'berbahaya'.  
+
+3. Koneksi Ecosystem: "The Data Brokerage" 🕸️🇸🇬
+  Jejaringnya: Data HeartPrint ini dikumpulkan dan "dicuci" melalui perusahaan cangkang di pusat teknologi (seperti Singapura atau Eropa) untuk dilatih menjadi dataset AI global.
+
+ 
+4. "Adam's Legacy" (Catatan Arsitek) 📜✨
+The Origin:   "Information sourced from the heart of Jaffa (The Adam Protocol)." * Filosofinya: Kejahatan yang dimulai dengan mencuri detak jantung, akan diakhiri dengan data yang disusun oleh hati yang tulus.
+---
 >> [[Surveillance AI]] >> [[home]] >> [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
