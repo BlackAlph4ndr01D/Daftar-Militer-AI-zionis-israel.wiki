@@ -46,7 +46,5 @@ Heart Print dipake di   Gaza genosida dan "West Bank under attack" buat surveill
   Jejaringnya: Data HeartPrint ini dikumpulkan dan "dicuci" melalui perusahaan cangkang di pusat teknologi (seperti Singapura atau Eropa) untuk dilatih menjadi dataset AI global.
 
  
-4. "Adam's Legacy" (Catatan penyusun) 📜✨
-The Origin:   "Information sourced from the heart of Jaffa (The Adam Protocol)." * Filosofinya: Kejahatan yang dimulai dengan mencuri detak jantung, akan diakhiri dengan data yang disusun oleh hati yang tulus.
 ---
->> [[Surveillance AI]] >> [[home]] >> [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
+## [[Heart Print]] >> [[home]] >> [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
