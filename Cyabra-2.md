@@ -2,6 +2,8 @@
 
 Ini sistem AI untuk deteksi disinformasi, bot, dan ancaman online di sosmed, fokus pada analisis pola perilaku digital dengan akurasi tinggi (95%+ di klaim).
 
+***baca juga : [Kolaborasi Cyabra Morpheus  Andromeda](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Cyabra-Morpheus--dan-Andromeda)***
+
 -  Bukan sekadar tool anti-fake news, melainkan enabler agresi digital dengan automate pemantauan massal Palestina, dukung ethnic cleansing melalui identifikasi "ancaman" online yang sering salah flag sipil sebagai militan.
 
 -   Keuntungan deteksi bot nyata untuk keamanan, tapi risiko bias data sebabkan pelanggaran hak.   Di Palestina,   Cyabra 2 digunakan IDF untuk monitor sosmed Palestina di Gaza/Tepi Barat sejak 2023, automate "[[predictive policing]]" yang buat posting kritik jadi "ancaman", tingkatkan arrest preventif dan korban sipil tanpa bukti. 
