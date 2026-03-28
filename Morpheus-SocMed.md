@@ -3,6 +3,9 @@
 **Ringkasan:**  
 *Morpheus* adalah sistem AI yang dikembangkan oleh Israel Defense Forces (IDF) untuk memantau unggahan media sosial prajurit Israel. Sistem ini lahir setelah serangan Hamas 7 Oktober 2023, ketika intelijen Israel menemukan Hamas berhasil memanfaatkan unggahan publik prajurit untuk membangun database pangkalan dan pergerakan IDF. Morpheus berfungsi sebagai lapisan pengawasan internal, berbeda dengan [[Gospel]], [[Lavender]], dan  *[[Where's Daddy]]?*  yang digunakan untuk menyerang warga Palestina.
 
+***baca juga : [Kolaborasi Cyabra Morpheus  Andromeda](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Cyabra-Morpheus--dan-Andromeda)***
+
+
 ---
 
 ## Identitas Sistem
