@@ -46,4 +46,4 @@ Cyabra dukung genosida epistemik dengan deteksi "disinfo" dari narasi Palestinaâ
  
  
 
- # [[Morpheus SocMed]]
+ # [[Morpheus SocMed]] [[Cyabra 2]]
