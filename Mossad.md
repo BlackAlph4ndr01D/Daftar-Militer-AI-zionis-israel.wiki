@@ -12,6 +12,8 @@
 
 -   Israel klaim Mossad sebagai alat untuk "membela diri", tapi laporan Guardian/UN sebut complicit di genosida, dengan Mossad infiltrasi Hezbollah dan Hamas untuk melakukan agresi militer.  
 
+#### 👉🤦🏻‍♀️👉 [Mossad VS IDF](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki/Mossad-vs-IDF-(28-Maret-2026))
+
 #### Detail Teknis Utama Mossad
 - **Desain Sistem**: Mossad adalah agensi intelijen eksternal dengan divisi seperti Collections (pengumpulan data), Research (analisis), dan Operations (ops rahasia). Modular, dengan tech AI untuk analisis data massal Palestina. Cara kerja: Infiltrasi, sabotase, dan cyber ops untuk prediksi ancaman, dengan deep learning untuk analisis pola.
 - **Komponen Pendukung**: Integrasi dengan [Shin Bet](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Shin-Bet-(ISA)) (intelijen internal) dan Unit [[8200]] (cyber). Mossad rugged untuk ops global, dengan akses [Azure Microsoft](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Microsoft-(Azure-&-Penahanan-Data)) untuk cloud intelijen.
