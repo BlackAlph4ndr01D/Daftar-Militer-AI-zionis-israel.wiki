@@ -1,4 +1,11 @@
-Lavender adalah sistem kecerdasan buatan (AI) yang dikembangin oleh angkatan darat Israel (IDF) untuk identifikasi target di Gaza selama perang 2023-2025. Ini sistem database yang scan data massal (kayak sosmed, komunikasi, dan intel) buat bikin "kill lists" otomatis, fokus ke pria Palestina yang dicurigai afiliasi Hamas atau PIJ. Lavender kasih skor kesamaan (1-100) berdasarkan pola mirip operatif, tapi sering salah dengan error rate 10% (1 dari 10 target bisa sipil). IDF izinin collateral damage tinggi (sampe 15-20 sipil per target low-level), termasuk bombing rumah keluarga, yang disebut automate pembunuhan massal dan langgar hukum internasional.
+## Lavender adalah sistem kecerdasan buatan (AI) yang dikembangin oleh angkatan darat Israel (IDF) untuk identifikasi target di Gaza selama perang 2023-2025. 
+- Ini sistem database yang scan data massal (kayak sosmed, komunikasi, dan intel) buat bikin "kill lists" otomatis, fokus ke pria Palestina yang dicurigai afiliasi Hamas atau PIJ. 
+
+- [Bias Lavender >> Setiap Palestina adalah ancaman](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki/Bias-Lavender-:-A-Palestinian--adalah-ancaman)
+
+- Lavender kasih skor kesamaan (1-100) berdasarkan pola mirip operatif, tapi sering salah dengan error rate 10% (1 dari 10 target bisa sipil). 
+
+- IDF izinin collateral damage tinggi (sampe 15-20 sipil per target low-level), termasuk bombing rumah keluarga, yang disebut automate pembunuhan massal dan langgar hukum internasional.
 
 #### Detail Teknis Utama
 - **Desain Sistem**: AI yang analisis data besar buat identifikasi target manusia, pakai machine learning buat skor kesamaan dengan operatif Hamas. Sistem ini "cold" dan minim oversight manusia (komandan cuma approve detik).
