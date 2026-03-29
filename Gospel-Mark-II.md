@@ -1,8 +1,11 @@
-  Jika [[Habsora]] (The Gospel) versi awal adalah sebuah "pabrik target", maka Gospel Mark II adalah evolusi yang lebih mematikan karena ia mengintegrasikan Generative AI dan Real-time Tactical Feedback.
+## Jika [[Habsora]] (The Gospel) versi awal adalah sebuah "pabrik target", maka Gospel Mark II adalah evolusi yang lebih mematikan karena ia mengintegrasikan Generative AI dan Real-time Tactical Feedback.
  
-Gospel Mark II: The Generative Warfare Engine
+- Gospel Mark II: The Generative Warfare Engine
 
-Gospel Mark II adalah pemutakhiran sistem yang tidak lagi hanya mengandalkan database statis, melainkan menggunakan algoritma yang lebih dinamis untuk melakukan "penargetan prediktif" saat pertempuran sedang berlangsung (active combat).
+- Gospel Mark II adalah pemutakhiran sistem yang tidak lagi hanya mengandalkan database statis, melainkan menggunakan algoritma yang lebih dinamis untuk melakukan "penargetan prediktif" saat pertempuran sedang berlangsung (active combat).
+
+## [Bias Gospel AI](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki/Bias--Gospel-AI,-Bangunan-di-Gaza-adalah-Markas-Hamas)
+
 
 1. Apa yang Baru di Mark II?
 
