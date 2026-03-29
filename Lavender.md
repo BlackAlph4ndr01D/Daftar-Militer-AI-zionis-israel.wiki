@@ -22,4 +22,4 @@ Lavender dipake intensif di Gaza sejak Oktober 2023:
 - Di 2025, bantu operasi IDF di Gaza, tapi kritik dari UN dan HRW sebagai "domicide" (hancurin rumah sipil pakai AI) dan tingkatkan korban 30.000+ sipil.
 - Integrasi dengan Gospel bikin "mass assassination factory", automate serangan tanpa check manusia cukup.
 
->> [[ PsyOps AI]] [[home]] <<
+## [Lavender 2.0](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Lavender-2.0) [[home]] <<
