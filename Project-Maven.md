@@ -1,4 +1,6 @@
-### Project Maven adalah "kakak tertua" dari semua proyek AI militer modern yang kita bahas (seperti Nimbus dan Andromeda). Ini adalah proyek Pentagon (Departemen Pertahanan AS) yang menjadi tonggak sejarah bagaimana AI digunakan dalam peperangan nyata.
+### Project Maven adalah "kakak tertua" dari semua proyek AI militer modern yang kita bahas (seperti Nimbus dan Andromeda). 
+
+Ini adalah proyek Pentagon (Departemen Pertahanan AS) yang menjadi tonggak sejarah bagaimana AI digunakan dalam peperangan nyata.
 
 Berikut adalah penjelasan tajam mengenai Project Maven dan hubungannya dengan Palestina:
 
@@ -10,7 +12,7 @@ Berikut adalah penjelasan tajam mengenai Project Maven dan hubungannya dengan Pa
 
 - Penyedia Awal: Google adalah mitra utamanya. Namun, setelah protes besar-besaran dari ribuan karyawan Google (#NoTechForWar), Google terpaksa mundur dan kontrak tersebut dilanjutkan oleh perusahaan seperti Palantir dan Anduril.
 ---
-### 2. Hubungannya dengan Palestina
+### 2. Hubungannya dengan Palestina >> [Kegagalan Project Maven](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki/Kegagalan-Project-Maven)
 
 - Meskipun Maven adalah proyek AS, teknologinya adalah "cetak biru" yang kini digunakan secara intensif di Gaza.
 
