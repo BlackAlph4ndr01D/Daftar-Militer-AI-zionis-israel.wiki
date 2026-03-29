@@ -1,4 +1,10 @@
-**Gospel adalah sistem AI penentuan target yang digunakan Israel dalam perang Gaza. Ia secara otomatis menganalisis data pengawasan untuk merekomendasikan bangunan, peralatan, atau individu sebagai target serangan. Sistem ini dikaitkan langsung dengan tingginya korban sipil Palestina karena mempercepat proses bombardir tanpa transparansi penuh.**  
+### **Gospel adalah sistem AI penentuan target yang digunakan Israel dalam perang Gaza. 
+
+- Ia secara otomatis menganalisis data pengawasan untuk merekomendasikan bangunan, peralatan, atau individu sebagai target serangan. 
+
+- [Bias Gospel AI](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki/Bias--Gospel-AI,-Bangunan-di-Gaza-adalah-Markas-Hamas)
+
+- Sistem ini dikaitkan langsung dengan tingginya korban sipil Palestina karena mempercepat proses bombardir tanpa transparansi penuh.**  
 
 ---
 ### THE FAILURE OF "THE GOSPEL" (AI Incompetence)
@@ -44,4 +50,4 @@
 ## ✦ Kesimpulan Objektif
 Gospel adalah **contoh nyata pergeseran perang ke arah algoritma**. Ia mempercepat serangan, tapi juga memperbesar risiko korban sipil Palestina karena keputusan berbasis data tidak selalu akurat atau etis. Dokumentasi tentang Gospel penting untuk menunjukkan bagaimana teknologi AI digunakan bukan hanya untuk efisiensi militer, tetapi juga berdampak langsung pada kehidupan warga sipil di Gaza.  
 
- >> [[Targeting AI]] >> [[home]] >> [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
+ ## [[Gospel Mark II]] >> [[home]] >> [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
