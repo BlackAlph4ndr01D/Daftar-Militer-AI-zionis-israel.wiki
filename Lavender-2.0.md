@@ -1,5 +1,5 @@
 ##  Lavender 2.0: The Autonomous Death List
-  Jika Lavender versi awal adalah sistem yang bertugas menyusun "daftar target" individu, maka Lavender 2.0 adalah sistem yang telah berevolusi menjadi jauh lebih otonom dan mematikan.
+  Jika [[Lavender]] versi awal adalah sistem yang bertugas menyusun "daftar target" individu, maka Lavender 2.0 adalah sistem yang telah berevolusi menjadi jauh lebih otonom dan mematikan.
  
 Lavender 2.0 adalah pemutakhiran algoritma yang menggunakan Machine Learning tingkat tinggi dengan Menggunakan infrastruktur Cloud ( [[Project Nimbus]]) untuk melakukan [Visual Grounding](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/VGI-(Visual-Grounding-Intelligence)). AI tidak lagi cuma percaya pada sinyal HP, tapi   "melihat" lewat drone atau citra satelit untuk memastikan secara visual: "Apakah pria yang memegang HP ini adalah pria yang wajah/posturnya sesuai dengan profil target?"
   
@@ -45,9 +45,10 @@ Dengan VGI, Lavender 2.0 tidak perlu database foto terbaru setiap hari. Ia Mengg
 | **Training Data**| Melatih algoritma menggunakan data dari ribuan orang yang sudah terbunuh atau ditahan sebelumnya |
 | **Output**       | "Target Bank" yang siap dieksekusi kapan saja                              |
 
+# [Bias Lavender >> Setiap Palestina adalah Ancaman](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki/Bias-Lavender-:-A-Palestinian--adalah-ancaman)
 
 ## "Lavender 2.0: ini peringatan keras bagi dunia tentang bahaya Profiling AI.  Mesin Penghakim yang Tidak Mengenal Ampun.  Ia tidak mencari bukti, ia hanya mencari probabilitas. Di dalam sistem ini, kemanusiaan telah dihapus dan digantikan oleh kuota kematian yang dihitung oleh komputer. Lavender 2.0 adalah bukti nyata ketika AI berubah menjadi instrumen genosida massal yang efisien."
  
  
 
-[[Home]] >> [[Psyops AI]] >> [[Lavender]]
+# [[Home]] >> [[Psyops AI]] >>  
