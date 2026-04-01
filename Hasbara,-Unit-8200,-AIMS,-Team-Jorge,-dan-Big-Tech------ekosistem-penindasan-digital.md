@@ -20,7 +20,7 @@ Peran dalam Ethnic Cleansing: Saat terjadi pembantaian atau pengusiran paksa, AI
 
 Sabotase Aktivisme: Mereka meretas akun aktivis pro-Palestina, menyebarkan disinformasi untuk merusak reputasi mereka, dan menciptakan perpecahan di dalam gerakan solidaritas global.
 
-3. Hasbara: Orkestrasi Narasi
+3. [[Hasbara]]: Orkestrasi Narasi
 
 Hasbara adalah doktrin komunikasinya. Unit 8200 dan AIMS hanyalah alat; Hasbara adalah instruksinya.
 
@@ -42,7 +42,8 @@ Shadow Banning: Algoritma yang dirancang atau dipengaruhi oleh mantan personil i
 | 🟡 **Di Balik Layar**   | Unit 8200                    | Pengumpulan data perlawanan, penyusunan strategi serangan digital                | Aktivis dipantau, privasi dilanggar, strategi represi diperkuat |
 | 🔴 **Di Ruang Digital** | AIMS / Team Jorge            | Ribuan bot menyerang narasi kebenaran, membungkam aktivis, memalsukan opini publik global | Distorsi informasi, delegitimasi perjuangan, isolasi narasi    |
 | 🟡 **Di Platform**      | Big Tech (AI Moderasi Bias)  | Penghapusan konten asli Palestina secara otomatis oleh algoritma moderasi        | Suara Palestina dibungkam, dokumentasi lapangan hilang         |
-.
+[[PAGAN (Unit Propaganda & Psych Ops)]]
+
 
 HASIL AKHIR: Dunia menjadi ragu/apatis, aktivis merasa terisolasi (represi), dan Israel mendapatkan "waktu" serta "legitimasi" untuk menyelesaikan pembersihan etnis di dunia nyata.
 
