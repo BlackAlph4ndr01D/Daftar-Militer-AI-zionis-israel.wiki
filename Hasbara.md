@@ -2,7 +2,9 @@
 
 ## 🗣️ Hasbara – Diplomasi Publik Israel  
 
-**Hasbara** (הסברה, berarti “penjelasan” dalam bahasa Ibrani) adalah istilah yang digunakan untuk menggambarkan **upaya diplomasi publik dan propaganda Israel**. Tujuannya adalah membentuk opini internasional, membenarkan kebijakan Israel, dan mengalihkan perhatian dari kritik terhadap tindakan militer di Palestina.  
+**Hasbara** (הסברה, berarti “penjelasan” dalam bahasa Ibrani) adalah istilah yang digunakan untuk menggambarkan **upaya diplomasi publik dan propaganda Israel**. 
+
+Tujuannya adalah membentuk opini internasional, membenarkan kebijakan Israel, dan mengalihkan perhatian dari kritik terhadap tindakan militer di Palestina.  
 
 ---
 
@@ -87,6 +89,61 @@
 | **Grassroots Networks**| Komunitas global yang menyebarkan narasi tandingan | Solidaritas mahasiswa, NGO internasional |
 
 ---
+**Selain hasbara (narasi pro‑Israel di media), Israel juga dikenal menggunakan berbagai bentuk *psyops* (psychological operations) untuk memengaruhi opini publik, melemahkan lawan, dan mengontrol persepsi konflik.**  
+
+---
+
+## 📊 Bentuk Psyops & Propaganda Israel
+
+### 1. **Media & Narasi Publik**
+- **Hasbara:** kampanye diplomasi publik untuk membingkai Israel sebagai pihak “bertahan diri.”  
+- **Framing konflik:** menekankan “self‑defense” sambil menutupi konteks pendudukan.  
+- **Distribusi global:** lewat think‑tank, media internasional, dan influencer.  
+
+### 2. **Operasi Psikologis di Medan Perang**
+- **Selebaran & SMS:** IDF sering mengirim pesan teks ke warga Gaza untuk menakut‑nakuti atau memaksa evakuasi.  
+- **Rumor & disinformasi:** menyebarkan kabar palsu tentang jumlah korban atau posisi lawan untuk melemahkan moral.  
+- **Suara & siaran radio:** digunakan untuk menekan psikologis lawan dan warga sipil.  [Wikipedia](https://en.wikipedia.org/wiki/Propaganda_and_psychological_warfare_in_the_Gaza_Wars)  
+
+### 3. **Digital & Cyber Psyops**
+- **Manipulasi media sosial:** kampanye bot dan akun palsu untuk menyebarkan narasi pro‑Israel.  
+- **Spyware (Pegasus, Predator):** dipakai tidak hanya untuk intelijen, tapi juga untuk *psyops* dengan mengintimidasi lawan politik melalui kebocoran data.  
+- **Cyber warfare:** serangan siber yang dikemas sebagai “peringatan psikologis.”  
+
+### 4. **Propaganda Visual & Simbolik**
+- **Video & gambar “precision strikes”:** dipublikasikan untuk menunjukkan kekuatan militer sekaligus menakut‑nakuti lawan.  
+- **Label “battle‑proven”:** senjata yang dipakai di Gaza dipasarkan ke luar negeri sebagai produk unggulan, mengubah penderitaan sipil menjadi alat promosi.  
+
+### 5. **Soft Power & Diplomasi Budaya**
+- **Teknologi & startup:** Israel mengekspor software agrikultur, AI, dan keamanan dengan branding “innovation nation,” menutupi reputasi militer.  
+- **Event internasional:** festival budaya, olahraga, dan akademik dipakai untuk mengalihkan citra dari isu pendudukan.  
+
+---
+
+## 📌 Kesimpulan
+- **Hasbara hanyalah satu bagian dari spektrum psyops Israel.**  
+- Bentuk lain mencakup **disinformasi perang, manipulasi digital, spyware, propaganda visual, dan diplomasi budaya.**  
+- Tujuannya: **mengontrol narasi global, melemahkan lawan, dan menjual citra “battle‑proven”** untuk kepentingan politik maupun ekonomi.  
+- **Hasbara** → narasi publik.  
+- **Psyops militer** → operasi langsung di medan perang.  
+- **Psyops digital** → pengawasan & manipulasi media sosial.  
+- **Propaganda visual & soft power** → membentuk citra global dan menjual senjata.  
+
+
+
+### 📊 Spektrum Psyops Israel
+
+| Metode                  | Target                          | Tujuan                                                                 |
+|--------------------------|---------------------------------|------------------------------------------------------------------------|
+| **Hasbara (narasi publik)** | Opini global, media internasional, diplomasi | Membingkai Israel sebagai pihak “bertahan diri,” menutupi konteks pendudukan, membentuk citra positif |
+| **Psyops militer klasik**   | Warga sipil & lawan di Gaza/Lebanon | Menakut‑nakuti, memaksa evakuasi, melemahkan moral (selebaran, SMS, siaran radio, rumor disinformasi) |
+| **Psyops digital & cyber**  | Aktivis, jurnalis, oposisi politik | Manipulasi media sosial, kampanye bot, spyware (Pegasus/Predator) untuk intimidasi & kontrol data |
+| **Propaganda visual**       | Publik global & calon pembeli senjata | Menunjukkan video “precision strikes,” label *battle‑proven* untuk promosi senjata Israel |
+| **Soft power & budaya**     | Komunitas internasional, sektor sipil | Branding “innovation nation,” ekspor teknologi agrikultur/AI untuk menutupi reputasi militer |
+
+ 
+ 
+ ---
 
 🦁 ** Notes:**  
 ## [[Psyops AI Notes]] >> “Hasbara adalah seni menjelaskan, tapi juga seni menutupi. Gaza bukan hanya medan perang, tapi juga panggung narasi di mana suara propaganda bersaing dengan suara korban.”  
