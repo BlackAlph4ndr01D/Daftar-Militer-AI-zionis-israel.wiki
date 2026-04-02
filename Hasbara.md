@@ -1,10 +1,20 @@
-  
-
+   
 ## 🗣️ Hasbara – Diplomasi Publik Israel  
 
 **Hasbara** (הסברה, berarti “penjelasan” dalam bahasa Ibrani) adalah istilah yang digunakan untuk menggambarkan **upaya diplomasi publik dan propaganda Israel**. 
 
 Tujuannya adalah membentuk opini internasional, membenarkan kebijakan Israel, dan mengalihkan perhatian dari kritik terhadap tindakan militer di Palestina.  
+
+- [cyber warrior teams](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/cyber-warrior-teams) 
+ 
+- [Team Jorge dan Hasbara 2.0](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Team-Jorge-dan-Hasbara-2.0)  
+ 
+- [Integrasi Lavender dengan Hasbara 2.0](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Integrasi-Lavender-dengan-Hasbara-2.0)
+
+- [Hubungan Hasbara-2.0 dengan Militer AI Zionis Israel](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Hubungan-Hasbara-2.0-dengan-Militer-AI-Zionis-Israel) 
+ 
+- [Psyops Ecosystem](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Psyops-Ecosystem)
+
 
 ---
 
