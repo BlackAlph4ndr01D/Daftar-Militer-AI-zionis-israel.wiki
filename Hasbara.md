@@ -89,7 +89,7 @@ Tujuannya adalah membentuk opini internasional, membenarkan kebijakan Israel, da
 | **Grassroots Networks**| Komunitas global yang menyebarkan narasi tandingan | Solidaritas mahasiswa, NGO internasional |
 
 ---
-**Selain hasbara (narasi pro‑Israel di media), Israel juga dikenal menggunakan berbagai bentuk  [psyops (psychological operations)]((https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Hasbara,-Unit-8200,-AIMS,-Team-Jorge,-dan-Big-Tech------ekosistem-penindasan-digital)) untuk memengaruhi opini publik, melemahkan lawan, dan mengontrol persepsi konflik.**  
+**Selain hasbara (narasi pro‑Israel di media), Israel juga dikenal menggunakan berbagai bentuk  [PSYOPS (psychological operations)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Hasbara,-Unit-8200,-AIMS,-Team-Jorge,-dan-Big-Tech------ekosistem-penindasan-digital)  untuk memengaruhi opini publik, melemahkan lawan, dan mengontrol persepsi konflik.**  
 
 ---
 
