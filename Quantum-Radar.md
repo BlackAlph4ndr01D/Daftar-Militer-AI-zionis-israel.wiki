@@ -94,4 +94,4 @@ Ini memperkuat **kanibalisme algoritmik**: semakin banyak data kematian yang dim
 Quantum Radar bukan inti dari EDGE 360-OMEGA, tapi **sensor premium** yang memberi makanan berkualitas tinggi bagi mesin recursive learning-nya. Hasilnya: pre-crime AI yang semakin rakus dan sulit dihentikan.
  
 ---
- ##  [EDGE 360 OMEGA Predator Algoritmik](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki/EDGE-360-OMEGA-adalah-predator-algoritmik) >>  [Korban Tewas di Gaza dan Palestina menjadi data   EDGE 360 OMEGA untuk pembunuhan masa depan](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki/Data--Recursive-Biometrik-di-EDGE-360%E2%80%90OMEGA) | 
+ ##  [EDGE 360 OMEGA Predator Algoritmik](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki/EDGE-360-OMEGA-adalah-predator-algoritmik) >>  [Korban Tewas di Gaza dan Palestina menjadi data   EDGE 360 OMEGA untuk pembunuhan masa depan](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki/Data--Recursive-Biometrik-di-EDGE-360%E2%80%90OMEGA) |  [Quantum Radar Layer]()
