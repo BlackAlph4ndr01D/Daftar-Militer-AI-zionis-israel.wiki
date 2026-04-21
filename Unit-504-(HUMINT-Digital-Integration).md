@@ -90,9 +90,26 @@ Kaitan ke "[[Where's Daddy]]?": Unit 504 seringkali memberikan "konfirmasi manus
 
  
  >> Unit 504 adalah **lapisan HUMINT** yang dipadukan dengan AI, berfungsi sebagai **jembatan antara output algoritma dan legitimasi manusia**.  Mereka bukan sekadar agen lapangan, tapi juga “aktor digital” yang menyusup lewat avatar. Dan dalam rantai eksekusi, mereka berfungsi dan memastikan ada “konfirmasi manusia” meski sebenarnya keputusan sudah sangat bergantung pada AI (sebelum sistem otomatis mengeksekusi target ).  
- 
- 
+  
+---
 
+## 📊 **Tabel Risiko Ekosistem AI → HUMINT → Executor**
+
+| **Layer** | **Entitas / Sistem** | **Fungsi** | **Potensi Bias & Error** | **Big Tech Terlibat** |
+|-----------|----------------------|------------|--------------------------|------------------------|
+| **AI Systems** | Lavender, Gospel, Fire Factory, Meta Orion | Klasifikasi & prioritisasi target, penjadwalan serangan | - Bias dataset (warga sipil ditandai combatants) <br> - Concept drift (data lapangan berubah, model tetap statis) <br> - Error propagation (kesalahan labeling menyebar) | Google (Project Nimbus), Microsoft Azure, Amazon AWS, NVIDIA (GPU) |
+| **HUMINT (Unit 504)** | Agen & avatar digital, infiltrasi WhatsApp/Telegram | Validasi manusia terakhir (“Where’s Daddy?”), infiltrasi sosial | - Validasi bias (informan bisa salah atau manipulatif) <br> - Persona palsu terbongkar <br> - NLP gagal meniru dialek lokal → kecurigaan | Meta (Facebook/Instagram/WhatsApp), Telegram API, Apple (device ecosystem) |
+| **Executor Units** | Air Force, Artillery, Infantry, Cyber Warrior Teams | Eksekusi serangan berdasarkan output AI + HUMINT | - Oversight minim → eksekusi otomatis tanpa verifikasi ulang <br> - Friendly fire (potensi target IDF sendiri) <br> - Eskalasi korban sipil | Defense contractors (Lockheed Martin, Boeing, Raytheon), Anduril (drone AI), Palantir (data fusion) |
+
+---
+
+## 🌱 Inti Risiko
+- **AI Layer** → cacat teknis (bias, drift, error propagation).  
+- **HUMINT Layer** → konfirmasi manusia tetap bias, bisa salah atau manipulatif.  
+- **Executor Layer** → eksekusi cepat tanpa oversight, risiko korban sipil dan *friendly fire*.  
+- **Big Tech** → menyediakan infrastruktur cloud, GPU, platform sosial, dan hardware yang membuat sistem ini bisa berjalan dan diekspor.  
+
+  
 ---
 
 ## [[CYBER UNIT]]
