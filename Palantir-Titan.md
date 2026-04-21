@@ -1,4 +1,7 @@
- **Palantir TITAN adalah sistem AI militer yang dikembangkan Palantir untuk integrasi intelijen dan targeting, digunakan oleh militer AS dan Israel. Ia berfungsi sebagai *Tactical Intelligence Targeting Access Node* yang menggabungkan data sensor, komunikasi, dan pengawasan menjadi intelijen operasional. Dalam konteks Gaza 2026, TITAN disebut sebagai bagian dari “rantai pembunuhan digital” yang memungkinkan IDF mengeksekusi target secara otomatis.**   [Katadata.co.id](https://katadata.co.id/digital/teknologi/69ae7d0c5af75/palantir-openai-chatgpt-microsoft-starlink-diduga-bantu-israel-serang-gaza)   
+ **Palantir TITAN adalah sistem AI militer yang dikembangkan Palantir untuk integrasi intelijen dan targeting, digunakan oleh militer AS dan Israel. 
+
+- Ia berfungsi sebagai *Tactical Intelligence Targeting Access Node* yang menggabungkan data sensor, komunikasi, dan pengawasan menjadi intelijen operasional.
+- Dalam penggunaan di Gaza Genocide 2026, TITAN disebut sebagai bagian dari “rantai pembunuhan digital” yang memungkinkan IDF mengeksekusi target secara otomatis.**   [Katadata.co.id](https://katadata.co.id/digital/teknologi/69ae7d0c5af75/palantir-openai-chatgpt-microsoft-starlink-diduga-bantu-israel-serang-gaza)   
 ---
 
 ## 📌 Apa Itu Palantir TITAN
