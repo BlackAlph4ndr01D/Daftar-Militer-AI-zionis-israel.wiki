@@ -44,6 +44,8 @@
 - **Implikasi:** teknologi ini digadang sebagai keunggulan militer Israel dalam agresi militer di Palestina maupun diwilayah yang dianggap musuh oleh israel .  
 - **Kontroversi:** dikritik sebagai bagian dari penggunaan AI militer yang menciptakan **“perang curang”**, karena  menargetan terhadap sayap militer (pejuang perlawanan) Palestina yang  memiliki senjata sederhana.  
 
+## [Smartshooter SMASH ecosystem](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Senapan-SmartShooter-SMASH)
+
 ---
 
   📚 Sumber
