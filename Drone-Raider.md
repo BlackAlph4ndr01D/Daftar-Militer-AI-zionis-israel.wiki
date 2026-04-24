@@ -60,4 +60,4 @@ Drone Raider (Iron Drone Raider) adalah sistem pertahanan udara otonom yang dira
 - [Ondas Secures $3.4 Million Order for Iron Drone Raider Counter-UAS System](https://ir.ondas.com/press-releases/detail/202/ondas-secures-3-4-million-order-for-iron-drone-raider)  
 
 ---
->> [[home]]  >> [[Targeting AI]] >>  [[Ground Robots]] >> [[Air Defense Systems]] >> [[Strategic AI]] >> [[Psyops AI]] >> [[Surveillance AI]] >>  [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
+  ## [Big-Tech enabler Drone AI militer zionist israel](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Big-Tech-sebagai-enabler-Drone-AI-militer-zionist-israel) >> [Ekosistem Drone AI militer zionist](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Ekosistem-Drone-AI-militer-zionist-Israel) >> [[Drone Systems]] >> [[Home]]
