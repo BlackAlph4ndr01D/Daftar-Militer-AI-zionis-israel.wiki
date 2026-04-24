@@ -49,4 +49,4 @@ melainkan bagian dari proyek kolonial dan penghapusan etnis.
 
 
 
-## [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list) next [Ecosystem-Map-Military-AI-zionist-israel](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki)
+## [Kanibalisme Algoritma MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki) next [Ecosystem-Map-Military-AI-zionist-israel](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki)
