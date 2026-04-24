@@ -30,4 +30,4 @@ Kategori ini mencakup UAV, loitering munitions, dan sistem drone otonom yang dig
 
 >> [[home]] << [[Air Defense Systems]] >> [[Surveillance AI]] >> [[Strategic AI]] >> [[Psyops AI]]
 
-<img width="1024" height="1024" alt="Gemini_Generated_Image_9vr29x9vr29x9vr2" src="https://github.com/user-attachments/assets/02098160-589b-4d0e-ae5d-fe91f7398cd6" />
+<img width="100%" height="max" alt="Gemini_Generated_Image_9vr29x9vr29x9vr2" src="https://github.com/user-attachments/assets/02098160-589b-4d0e-ae5d-fe91f7398cd6" />
