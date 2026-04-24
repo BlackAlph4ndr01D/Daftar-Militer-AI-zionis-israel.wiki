@@ -32,4 +32,4 @@
 🦁 ** Notes:**  
 ## [[Autonomous Drone]] >> “Drone swarm adalah kawanan algoritmik: murah, banyak, dan sulit dihentikan. Di Gaza, kawanan ini bisa berarti langit penuh mesin kecil yang bergerak bersama, membawa perang ke skala baru.”  
 
- 
+ ## [Big-Tech enabler Drone AI militer zionist israel](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Big-Tech-sebagai-enabler-Drone-AI-militer-zionist-israel) >> [Ekosistem Drone AI militer zionist](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Ekosistem-Drone-AI-militer-zionist-Israel) >> [[Drone Systems]] >> [[Home]]
