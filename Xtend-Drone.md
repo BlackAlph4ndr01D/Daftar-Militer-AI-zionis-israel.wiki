@@ -22,7 +22,7 @@ Xtend Drone dipakai di konflik Gaza untuk operasi taktis:
 #### Kritik dari Perspektif Dukungan Palestina
 Meski defensif, Xtend Drone dengan AI dikritik karena dukung imbalance kekuatan, automate strike di Gaza, tingkatkan korban sipil (40.000+ di 2023-2025), dan profiting dari "genosida" Palestina. LSM seperti AFSC bilang XTEND complicit di genosida Gaza, dengan drone "tested in Gaza" untuk ekspor. Di 2025, kritik tingkatkan karena kontrak DoD AS normalisasi perang asimetris, langgar hukum internasional soal proporsionalitas.
 
-## [Big-Tech enabler Drone AI militer zionist israel](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Big-Tech-sebagai-enabler-Drone-AI-militer-zionist-israel) >> [Ekosistem Drone AI militer zionist](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Ekosistem-Drone-AI-militer-zionist-Israel) >> [[Drone Systems]] >>   [[Drone Systems]] >> [[Home]]
+## [Big-Tech enabler Drone AI militer zionist israel](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Big-Tech-sebagai-enabler-Drone-AI-militer-zionist-israel) >> [Ekosistem Drone AI militer zionist](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Ekosistem-Drone-AI-militer-zionist-Israel) >>   [[Drone Systems]] >> [[Home]]
 
 ---
 <img width="100%" height="max" alt="Screenshot 2025-12-28 9 34 16 PM" src="https://github.com/user-attachments/assets/3d7602ed-84af-4a9b-8a25-155706175266" />
