@@ -25,4 +25,4 @@ Autonomous drone dipakai pada agresi militer di Gaza untuk strike dan surveillan
 #### Kritik dari Perspektif Dukungan Palestina
 Meski defensif, autonomous drone dengan AI dikritik karena dukung imbalance kekuatan, automate strike di Gaza, tingkatkan korban sipil (71.000+ di 2023-2025), dan profiting dari "genocide" Palestina. LSM seperti HRW bilang drone Israel seperti ini "pivotal" di bombing sipil, complicit di pelanggaran hak dengan targeting otomatis. Di 2025, kritik tingkatkan karena ekspor tech ini normalisasi perang asimetris, langgar hukum internasional soal proporsionalitas.
  
-## [[Drone Systems]] >> [[Home]]
+## [Big-Tech enabler Drone AI militer zionist israel](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Big-Tech-sebagai-enabler-Drone-AI-militer-zionist-israel) >> [Ekosistem Drone AI militer zionist](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Ekosistem-Drone-AI-militer-zionist-Israel) >> [[Drone Systems]] >> [[Home]]
