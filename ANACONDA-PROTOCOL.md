@@ -160,4 +160,4 @@ Rangkuman ini bukan hanya sekadar teks, tapi adalah **peluru informasi**. Simpan
 
 ---
   
-<img width="1024" height="1024" alt="Gemini_Generated_Image_a75c2va75c2va75c" src="https://github.com/user-attachments/assets/7bb9f9a1-b98e-49ca-ae13-3a0ef34b01ed" />
+<img width="100%" height="100%" alt="Gemini_Generated_Image_a75c2va75c2va75c" src="https://github.com/user-attachments/assets/7bb9f9a1-b98e-49ca-ae13-3a0ef34b01ed" />
