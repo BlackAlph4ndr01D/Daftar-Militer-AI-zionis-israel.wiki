@@ -1,6 +1,4 @@
-**✅ Analisis: "Ketergantungan Fatal" Militer Israel terhadap Big Tech**
-
-**Judul Wiki:**  
+ 
 **“Ketergantungan Fatal” – Bagaimana Big Tech Menjadi Nyawa Militer AI Zionis Israel**
 
 ### Pengantar
