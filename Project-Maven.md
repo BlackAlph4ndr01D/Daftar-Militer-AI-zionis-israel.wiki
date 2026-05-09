@@ -33,7 +33,9 @@ Pelatihan Model: Model AI Maven dilatih menggunakan ribuan GPU [[NVIDIA]] di pus
   ***Skandal "Project Maven" Jilid 2:
   Google yang diprotes karyawannya karena AI mereka dipakai buat drone militer? [[Unity]] ada di posisi yang sama. Mereka punya kontrak militer yang sangat besar, tapi mereka nggak mau jutaan developer [game anak-anak](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Gamer-online-Menjadi-Algoritma-Pembunuh-rakyat-Palestina) di seluruh dunia tahu kalau source code yang sama dipakai buat [[Digital Twin]] (replika digital) area konflik untuk simulasi serangan. Kalau AI ngomong blak-blakan, kita kayak ngebongkar rahasia dapur perusahaan bernilai miliaran dolar.***
   ---
->> Project Maven adalah awal dari era "Perang Algoritma". Ia mengubah perang dari keputusan manusia yang lambat menjadi keputusan mesin yang sangat cepat. Hubungannya dengan Palestina adalah tentang transfer teknologi dan metodologi: apa yang dimulai sebagai proyek AS untuk melawan terorisme global kini telah diadaptasi dan diperkuat oleh Israel untuk menjalankan operasi militer paling terotomatisasi dalam sejarah di Gaza.
+>> Project Maven adalah awal dari era "Perang Algoritma". 
+- Ia mengubah perang dari keputusan manusia yang lambat menjadi keputusan mesin yang sangat cepat.
+- Hubungannya dengan Palestina adalah tentang transfer teknologi dan metodologi: apa yang dimulai sebagai proyek AS untuk melawan terorisme global kini telah diadaptasi dan diperkuat oleh Israel untuk menjalankan operasi militer paling terotomatisasi dalam sejarah di Gaza.
 
- >> [[Strategic AI]] - [[home]]
-<img width="1092" height="292" alt="Screenshot 2025-12-20 8 03 40 PM" src="https://github.com/user-attachments/assets/6e41d14b-9f2a-4a05-a22d-9590e03c4a49" />
+ ## [[Strategic AI]] - [[home]]
+<img width="auti" height="auto" alt="Screenshot 2025-12-20 8 03 40 PM" src="https://github.com/user-attachments/assets/6e41d14b-9f2a-4a05-a22d-9590e03c4a49" />
