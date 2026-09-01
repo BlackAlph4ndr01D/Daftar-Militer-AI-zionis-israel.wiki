@@ -26,9 +26,76 @@ Hardware (L4): Panda (CAT D9) mengeksekusi penghancuran fisik.
 
 ## ADDENDUM
 
-Berikut versi tabel yang sudah dirapikan dan diformat agar lebih mudah dibaca dan tetap mempertahankan detail teknisnya:  
+**D9 Bulldozer — spesifikasi (fokus IDF / Panda)**
+
+### 1. Basis: Caterpillar D9 (sipil)
+Mesin konstruksi berat AS. Model terkini yang relevan: **D9T**.
+
+| Parameter | Angka tipikal (D9T) |
+|-----------|---------------------|
+| Mesin | Cat C18 |
+| Daya neto | ~325–337 kW (~436–452 hp) |
+| Berat operasi (dengan blade + ripper) | ~48–50 ton |
+| Blade capacity | ~13,5–16,4 m³ (tergantung tipe 9SU/9U) |
+| Drawbar pull | ~71,6 ton |
+| Lebar track gauge | ~2,25 m |
+| Kecepatan | rendah (beberapa km/jam kerja; maju max ~11–12 km/jam kelas ini) |
+
+Ini versi komersial. IDF memakai varian yang **diperkeras dan dimodifikasi**.
 
 ---
+
+### 2. IDF Armored D9 (“Doobi”)
+Diperkuat armor oleh IDF / IAI / industri lokal. Generasi di dinas: D9L, D9N, D9R, D9T.
+
+| Parameter | Angka yang sering disebut |
+|-----------|---------------------------|
+| Daya | D9R ~405–410 hp; D9T ~410–436 hp |
+| Berat dengan armor | ~57–62+ ton (armor add-on ~8–15 ton) |
+| Dimensi kasar | panjang ~8 m, lebar ~4,5 m (dengan blade), tinggi ~4 m |
+| Awak (versi berawak) | 2 |
+| Proteksi | armor baja + sering **slat armor** anti-RPG; sebagian dilengkapi sistem proteksi aktif (kontrak Iron Fist pernah disebut) |
+| Misi tipikal | buka jalur, hancurkan IED/struktur, earthworks, demolition di bawah tembakan |
+
+Di IDF dijuluki **“Doobi”** (beruang). Sangat tahan ledakan belly charge dan tembakan ringan–menengah berkat massa + armor.
+
+---
+
+### 3. D9T **Panda** (robotik / remote)
+Versi remote-controlled berbasis D9T berarmor.
+
+| Aspek | Keterangan |
+|--------|------------|
+| Pengembang integrasi | **IAI (Elta / robotics)** — kontrak tambahan Panda sejak ~2018; masuk dinas reguler ~2022–2023 |
+| Kendali | Remote; jarak awal ~3–5 km, kemudian diperpanjang ke **puluhan km** |
+| Sensor | Kamera & sensor menggantikan operator di kabin |
+| Fungsi | Clearance jalur, IED, obstacle, engineering berisiko tinggi tanpa awak di mesin |
+| Status | Combat-proven di Gaza; bagian dari armada robotika yang sedang dilembagakan |
+
+IAI juga memasarkan konsep sejenis (RobDozer / autonomous combat engineering) dengan klaim misi fully robotic (clear path, bridge, counter-IED).
+
+---
+
+### 4. Perbandingan singkat
+
+| Varian | Berat kasar | Awak | Kendali |
+|--------|-------------|------|---------|
+| Cat D9T sipil | ~48–50 t | 1 | Onboard |
+| IDF armored D9 | ~57–62+ t | 2 | Onboard |
+| D9T Panda | sekelas armored + kit remote | 0 di mesin | Remote (operator jarak jauh) |
+
+---
+
+### 5. Konteks operasional (tanpa sugar coating)
+- Dipakai intensif di Gaza untuk **buka jalur**, hancurkan struktur, netralisasi IED, dan mengubah medan urban.
+- Armor membuatnya mampu terus bekerja di bawah tembakan dan ledakan yang akan menghancurkan alat biasa.
+- Versi **Panda** memindahkan risiko dari kabin ke operator jarak jauh — mengurangi korban IDF, tetap mengeksekusi pekerjaan engineering skala besar di zona padat.
+- Kontroversi lama: penjualan D9 Caterpillar ke IDF dan penggunaannya di wilayah Palestina sudah lama dikritik kelompok HAM dan kampanye divestasi.
+
+---
+
+**Ringkas:**  
+D9 IDF = Caterpillar D9 yang diarmor hingga ~60 ton, ~400+ hp, untuk engineering tempur. **Panda** = versi remote D9T oleh IAI, jarak kendali hingga puluhan km, dipakai massif di Gaza sebagai ujung tombak robotika berat sebelum/ bersama infanteri.---
 
 ## 🧩 **Technical Sheet & Komprehensif Ekosistem D9 “Panda”**
 
