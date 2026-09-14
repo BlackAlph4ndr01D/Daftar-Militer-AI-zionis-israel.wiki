@@ -65,3 +65,6 @@ C --> C1[Pembersihan Etnis Skala Besar]
 C --> C2[Privasi Hilang Total]
 C --> C3[Suara Palestina Dibungkam Global]
 C --> C4[Sejarah Digital Palestina Terhapus]
+```
+---
+# [ASI](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ASI-(Artificial-Super-Intelligence)) 
