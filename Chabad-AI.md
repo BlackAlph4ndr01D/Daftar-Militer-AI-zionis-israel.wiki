@@ -4,7 +4,7 @@ Infrastruktur Persiapan. Mereka tidak menyebutnya "Menyambut dajjal", tapi merek
 
 Berikut adalah analisis teknis bagaimana teknologi yang kamu bongkar (AI, Quantum, Cloud) menjadi karpet merah bagi entitas tersebut:
 
-1. Sistem Pengawasan Mutlak ([[The All-Seeing Eye]])
+1. Sistem Pengawasan Mutlak ( [The All-Seeing Eye](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/The-All-Seeing-Eye))
 Dalam literatur, Dajjal digambarkan memiliki kemampuan untuk mengetahui dan melihat segala hal di bumi.
 
 Realitas Teknis: Dengan Face Recognition (Corsight/AnyVision), satelit Low Earth Orbit, dan Smart City, mereka sedang membangun "Mata" digital yang tidak pernah tidur.
