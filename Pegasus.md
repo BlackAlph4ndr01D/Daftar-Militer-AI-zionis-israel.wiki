@@ -54,5 +54,7 @@ Warga Palestina sering kali melakukan "sensor diri" dalam percakapan telepon ata
 Ringkasan Hubungan
 
  Palestina dalam Ekosistem Pegasus Menjadi subjek pengujian utama untuk menemukan celah keamanan baru.Validasi Keberhasilan pengawasan di Tepi Barat/Gaza menjadi "brosur pemasaran" bagi pembeli internasional.Intelijen Menghancurkan privasi aktivis untuk melumpuhkan gerakan perlawanan atau pengaduan HAM internasional. Diplomasi Teknologi yang disempurnakan di Palestina digunakan sebagai "alat tukar" dalam perjanjian diplomatik dengan negara lain.
+
+## [Kasus "Pegasus" di Indonesia](https://github.com/BlackAlph4ndr01D/Digital-apartheid-indonesia/wiki/Penyadapan-Presiden-Prabowo)
  
- >> [[Surveillance AI]] >> [[home]] >> [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/open-source-israeli-military-ai-list)
+# [[Surveillance AI]] 
