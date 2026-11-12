@@ -3,6 +3,14 @@
 **Ro’im Rachok** adalah program Israel yang melatih **pemuda autistik** untuk berkontribusi dalam profesi yang relevan dengan kebutuhan militer (IDF) maupun pasar kerja sipil. Program ini dimulai sekitar 2012, bekerja sama dengan **Unit 9900** (unit intelijen geospasial IDF).  [roim-rachok.org](https://www.roim-rachok.org/english)  [Wikipedia](https://en.wikipedia.org/wiki/Ro%27im_Rachok)  
 
 ---
+Program dan unit militer yang mengintegrasikan individu dengan kebutuhan khusus (khususnya spektrum autisme) untuk tugas analisis data, pengolahan citra, dan teknologi intelijen di militer Israel dikenal dengan nama **Ro'im Rachok** (bahasa Ibrani: רואים רחוק, artinya *"Seeing Far"* atau "Menatap Jauh").
+
+Berikut beberapa poin kunci terkait program dan unit ini:
+
+* **Unit Penempatan Utama:** Personil dari program ini banyak yang ditempatkan di **Unit 9900** (Unit Intelijen Visual dan Geospasial IDF) serta berbagai unit teknologi dan intelijen siber lainnya.
+* **Fungsi Utama:** Mereka dilatih dan ditugaskan untuk melakukan analisis citra satelit, pemetaan visual, penguraian data intelijen berukuran besar (*big data*), serta memindai detail-detail mikroskopis pada foto udara yang membutuhkan konsentrasi tingkat tinggi dan daya tahan terhadap tugas repetitif—area di mana kelebihan spesifik dari sebagian penyandang autisme sering kali dimanfaatkan secara militer.
+* **Konteks Operasional:** Program ini awalnya dirintis untuk memanfaatkan kemampuan kognitif unik (seperti perhatian luar biasa pada detail dan pola) guna menjembatani celah kekurangan tenaga manusia dalam menganalisis laju data digital dan intelijen visual yang masif.
+---
 
 ### 📊 Profil Program Ro’im Rachok
 | Aspek | Detail |
