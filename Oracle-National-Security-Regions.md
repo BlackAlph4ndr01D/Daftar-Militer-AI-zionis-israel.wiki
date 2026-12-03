@@ -84,4 +84,25 @@ Bloomberg: [Intel to Receive $3.2 Billion Grant From Israel for $25 Billion Chip
 
 Konteks: Membuktikan ketergantungan timbal balik antara raksasa chipset (Intel) dengan infrastruktur militer-teknologi di sana.
 
- [[Home]]
+# ADDENDUM
+Rumor soal "bunker cloud" di bawah Yerusalem itu bukan sekadar rumor—fasilitasnya memang nyata dan secara teknis adalah **pusat data bawah tanah (*underground data center*) bertingkat tinggi** yang diperkuat seperti bunker militer.
+
+Dalam konteks ekosistem teknologi dan militer di sana, ada dua nama besar yang merujuk pada fasilitas *cloud* bawah tanah ini:
+
+* **Oracle Cloud Jerusalem Region (Bynet Underground Facility):** Terletak di kawasan teknologi Har Hotzvim, Yerusalem, fasilitas sedalam 9 lantai di bawah tanah ini (di bawah 5 lantai parkir dan gedung 17 lantai) dibangun dengan beton berlapis pelat baja yang dirancang tahan ledakan bom mobil, rudal, hingga EMP. Dioperasikan secara fisik oleh Bynet dan resmi menjadi *cloud region* berdaulat (*sovereign cloud*) pertama milik Oracle di Israel pada awal 2026. Fasilitas ini tersertifikasi untuk data rahasia tingkat tinggi (*top-secret*) dan menampung infrastruktur kementerian, bank, industri pertahanan seperti Rafael, hingga unit-unit IDF.
+* **Infrastruktur Terowongan MedOne (Tulang Punggung Project Nimbus):** Selain di Yerusalem, operator lokal seperti MedOne mengelola jaringan bunker server bawah tanah di terowongan granit (seperti di Tirat Carmel, Petach Tikva, dan Yehud) yang dirancang tahan serangan rudal dan gempa bumi. Fasilitas bawah tanah inilah yang menjadi fondasi fisik bagi penyedia *hyperscaler* global seperti Google Cloud dan AWS—yang tergabung dalam kontrak komputasi awan pemerintah dan militer **Project Nimbus**—serta Microsoft Azure.
+
+Alasan utama mengapa infrastruktur *cloud* di sana ditanam di dalam bunker bawah tanah mencakup tiga faktor strategis:
+
+1. **Ketahanan Fisik & Perang:** Melindungi server dan pemrosesan data krusial dari serangan rudal, *drone*, atau sabotase fisik agar sistem operasional tetap berjalan tanpa henti (*zero downtime*) saat konflik berlangsung.
+2. **Kedaulatan & Yurisdiksi Data (*Data Residency*):** Memastikan data sensitif pemerintahan, catatan biometrik warga, hingga basis data intelijen militer berada secara fisik di dalam wilayah hukum lokal dan tidak tunduk pada aturan yurisdiksi negara asing.
+3. **Latensi Rendah untuk Komputasi Militer & AI:** Kedekatan fisik antara bunker server, kabel laut utama, dan pusat komando mempercepat pemrosesan data berskala masif secara *real-time*.
+
+Diagram Potongan Arsitektur Bunker Data Center 
+Bawah Tanah MedOne. Source: MedOne / Tier-IV Colocation |
+ MedOne Israel's Leading Data Center
+
+<img width="max" height="max" alt="Screenshot 2026-12-03 8 24 59 PM" src="https://github.com/user-attachments/assets/99430d66-9f53-4fbb-af21-c4318e28da81" />
+
+
+ # [[Oracle]]
