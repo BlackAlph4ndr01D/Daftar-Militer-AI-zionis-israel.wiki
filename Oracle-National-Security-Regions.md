@@ -98,11 +98,25 @@ Alasan utama mengapa infrastruktur *cloud* di sana ditanam di dalam bunker bawah
 2. **Kedaulatan & Yurisdiksi Data (*Data Residency*):** Memastikan data sensitif pemerintahan, catatan biometrik warga, hingga basis data intelijen militer berada secara fisik di dalam wilayah hukum lokal dan tidak tunduk pada aturan yurisdiksi negara asing.
 3. **Latensi Rendah untuk Komputasi Militer & AI:** Kedekatan fisik antara bunker server, kabel laut utama, dan pusat komando mempercepat pemrosesan data berskala masif secara *real-time*.
 
-Diagram Potongan Arsitektur Bunker Data Center 
+> Diagram Potongan Arsitektur Bunker Data Center 
 Bawah Tanah MedOne. Source: MedOne / Tier-IV Colocation |
  MedOne Israel's Leading Data Center
 
 <img width="max" height="max" alt="Screenshot 2026-12-03 8 24 59 PM" src="https://github.com/user-attachments/assets/99430d66-9f53-4fbb-af21-c4318e28da81" />
 
+---
+Secara publik, informasi lokasi di sekitar Yerusalem mengarah ke kawasan **Har Hotzvim** di bagian barat laut kota tersebut (dengan beberapa catatan direktori teknis juga menyebut area seperti **Hartom St 19** terkait fasilitas Bynet di kawasan Har Hotzvim), sementara titik persis maupun alamat rinci bagian *bunker* bawah tanah tidak dipublikasikan secara terbuka demi keamanan operasional.
+
+Berdasarkan catatan dan publikasi yang beredar, gambaran konteks lokasinya mencakup beberapa poin berikut:
+
+* Kawasan induknya berada di taman teknologi **Har Hotzvim**, Yerusalem, yang memiliki formasi batuan kapur padat di kawasan perbukitan.
+* Fasilitas bawah tanah yang dikaitkan dengan Oracle dan Bynet digambarkan berada puluhan meter di bawah permukaan tanah di bawah struktur bangunan bertingkat.
+* Titik spesifik atau koordinat eksak ruang server/bunker rahasia tidak dibuka ke publik, dan beberapa basis data *data center* juga membatasi detail alamat atau koordinat tertentu karena alasan keamanan maupun situasi geopolitik.
+
+#### Disclaimer:  **"kawasan Har Hotzvim, Yerusalem (lokasi persis fasilitas bawah tanah tidak dipublikasikan secara terbuka)"**  
+
+<img width="max" height="max" alt="Gemini_Generated_Image_sflxsgsflxsgsflx" src="https://github.com/user-attachments/assets/7e1609b4-80e6-43fb-af29-f014fb85adb4" />
+
+> Gambar di atas merupakan ilustrasi konseptual yang merekonstruksi cara kerja arsitektur pusat data bawah tanah berdasarkan spesifikasi teknis terbuka—bukan foto dokumentasi lapangan maupun skema rahasia yang bocor.
 
  # [[Oracle]]
