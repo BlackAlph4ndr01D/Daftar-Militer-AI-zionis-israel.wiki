@@ -119,4 +119,5 @@ Berdasarkan catatan dan publikasi yang beredar, gambaran konteks lokasinya menca
 
 > Gambar di atas merupakan ilustrasi konseptual yang merekonstruksi cara kerja arsitektur pusat data bawah tanah berdasarkan spesifikasi teknis terbuka—bukan foto dokumentasi lapangan maupun skema rahasia yang bocor.
 
+>> https://share.google/aimode/whXDEIKwDGtQpiLTr
  # [[Oracle]]
